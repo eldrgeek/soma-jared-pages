@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Add an extension</title>
+<!-- One page to send a newcomer: ?ext=soma-guide, or ?name=Big%20Pointer&store=<Chrome Web Store link>.
+     Practice first, then the real store. Written by Claude (Opus 5.5) for Mike Wolf, 2026-11-28. -->
+<style>
+  body{margin:0;background:#f6f4ff;color:#1f2330;font:17px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+  main{max-width:980px;margin:0 auto;padding:32px 16px}
+  h1{font-size:28px;margin:0 0 20px}
+</style>
+</head>
+<body>
+<main>
+  <h1 id="title">Add an extension</h1>
+  <div id="flow"></div>
+</main>
+<script type="module">
+  import { mountExtensionInstall, extensionSpec } from './extension-install.js';
+  const q = new URLSearchParams(location.search);
+  const ext = q.get('name') ? { name: q.get('name'), storeUrl: q.get('store'), maker: q.get('maker') || '', can: q.get('can') || undefined, caution: q.get('caution') === '1' } : (q.get('ext') || 'soma-guide');
+  const spec = extensionSpec(ext);
+  document.getElementById('title').textContent = `Add ${spec.name} to Chrome`;
+  const speak = q.get('speak') === '1' && 'speechSynthesis' in window ? (t) => { speechSynthesis.cancel(); speechSynthesis.speak(new SpeechSynthesisUtterance(t)); } : undefined;
+  mountExtensionInstall(document.getElementById('flow'), { ext, speak, onDone: () => { const back = q.get('back'); if (back && back.startsWith('/')) location.href = back; } });
+</script>
+</body>
+</html>

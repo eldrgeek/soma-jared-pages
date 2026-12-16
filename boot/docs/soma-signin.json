@@ -1,0 +1,208 @@
+{
+ "app": "SOMA sign-in (SOMA Auth)",
+ "rev": 0,
+ "vars": {
+  "view": "signin"
+ },
+ "branches": {},
+ "steps": [
+  {
+   "id": "sign-in",
+   "title": "Sign in",
+   "person": {
+    "say": "Sign in any way you like: Google, or type an email and press Email me a sign-in link, then Open the link as if it came.",
+    "point": "signin"
+   },
+   "computer": {
+    "does": "Acts out SOMA Auth with no email sent, then sets auth=in and view=home.",
+    "advance": {
+     "on": "click",
+     "node": "signin"
+    }
+   }
+  },
+  {
+   "id": "signed-in",
+   "title": "Signed in",
+   "person": {
+    "say": "You are in the app. Press Sign out.",
+    "point": "home-out"
+   },
+   "computer": {
+    "does": "Back to the sign-in.",
+    "advance": {
+     "on": "click",
+     "node": "home-out"
+    }
+   }
+  }
+ ],
+ "states": [],
+ "notes": [
+  "The SOMA Auth sign-in as one part (somasignin), the same flow PlayMaker uses: Google first, the email link, then Other ways in (password, sign-up, forgot password).",
+  "Play acts it out with no email sent: after Email me a sign-in link, press Open the link as if it came. Signing in sets auth=in and then= (here view=home).",
+  "A real app imports boot/soma-signin.js and passes its Supabase client: mountSomaSignin(el, { auth: supabase.auth, config })."
+ ],
+ "root": {
+  "id": "root",
+  "type": "desktop",
+  "props": {
+   "w": 1440,
+   "h": 900,
+   "menubar": false,
+   "wallpaper": "#1b2230"
+  },
+  "children": [
+   {
+    "id": "app",
+    "type": "window",
+    "props": {
+     "x": 40,
+     "y": 20,
+     "w": 1360,
+     "h": 860,
+     "title": "Sign in \u00b7 SOMA",
+     "url": "https://your-soma-app.netlify.app/login",
+     "bg": "#0f1419",
+     "color": "#e8eaed"
+    },
+    "children": [
+     {
+      "id": "tabs",
+      "type": "row",
+      "props": {
+       "gap": 8,
+       "align": "start",
+       "pad": 4
+      },
+      "children": [
+       {
+        "id": "tab-signin",
+        "type": "button",
+        "props": {
+         "label": "The sign-in",
+         "variant": "ghost"
+        },
+        "on": {
+         "click": "view=signin"
+        }
+       },
+       {
+        "id": "tab-screens",
+        "type": "button",
+        "props": {
+         "label": "Its other screens",
+         "variant": "ghost"
+        },
+        "on": {
+         "click": "view=screens"
+        }
+       }
+      ]
+     },
+     {
+      "id": "signin-view",
+      "type": "column",
+      "when": "view=signin",
+      "props": {
+       "gap": 10,
+       "align": "center",
+       "pad": 40
+      },
+      "children": [
+       {
+        "id": "signin",
+        "type": "somasignin",
+        "props": {
+         "app": "SOMA",
+         "providers": [
+          "google"
+         ],
+         "magicLink": true,
+         "password": true,
+         "screen": "start",
+         "then": "view=home"
+        }
+       }
+      ]
+     },
+     {
+      "id": "home",
+      "type": "column",
+      "when": "view=home",
+      "props": {
+       "gap": 14,
+       "align": "center",
+       "pad": 120
+      },
+      "children": [
+       {
+        "id": "home-title",
+        "type": "text",
+        "props": {
+         "text": "You're in.",
+         "style": "h1"
+        }
+       },
+       {
+        "id": "home-text",
+        "type": "text",
+        "props": {
+         "text": "This is where the app starts once SOMA Auth has a session.",
+         "style": "muted"
+        }
+       },
+       {
+        "id": "home-out",
+        "type": "button",
+        "props": {
+         "label": "Sign out",
+         "variant": "secondary"
+        },
+        "on": {
+         "click": "view=signin,auth=out"
+        }
+       }
+      ]
+     },
+     {
+      "id": "screens",
+      "type": "row",
+      "when": "view=screens",
+      "props": {
+       "gap": 18,
+       "align": "center",
+       "pad": 24
+      },
+      "children": [
+       {
+        "id": "scr-sent",
+        "type": "somasignin",
+        "props": {
+         "screen": "magic-sent",
+         "side": false
+        }
+       },
+       {
+        "id": "scr-confirm",
+        "type": "somasignin",
+        "props": {
+         "screen": "signup-confirm",
+         "side": false
+        }
+       },
+       {
+        "id": "scr-recovery",
+        "type": "somasignin",
+        "props": {
+         "screen": "recovery",
+         "side": false
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

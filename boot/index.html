@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jared boot</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lexend:wght@500;700&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<link rel="stylesheet" href="boot.css">
+<script src="../config.js"></script>
+</head>
+<body data-mode="edit" data-view="screen" data-panel="graph">
+  <main id="stage" aria-label="The pretend screen"></main>
+  <section id="canvas" aria-label="Every state of the app, side by side"></section>
+
+  <section id="landing" aria-label="Start">
+    <h1>What shall we make?</h1>
+    <p class="hint">Tell Jared, or start from something that exists.</p>
+    <div id="starts"></div>
+  </section>
+
+  <header id="top">
+    <b>Jared</b>
+    <select id="doc" aria-label="Design"></select>
+    <span id="docname"></span>
+    <nav class="modes" aria-label="Mode">
+      <button data-mode-btn="edit" title="Click to select. Drag to move, corner handle to resize, double-click words to change them.">Edit</button>
+      <button data-mode-btn="point" title="Click things to point at them, then tell Jared">Point</button>
+      <button data-mode-btn="try" title="Click buttons and see the mock react">Try</button>
+      <button data-mode-btn="rehearse" title="Rehearsal: do each step yourself in the mock. Hints appear only if you need them.">Rehearse</button>
+      <button data-mode-btn="play" title="Walk the flow with the arrow showing each step">Play</button>
+      <button data-mode-btn="puppet" title="Play, and drive the real app in a window beside Jared: every click here clicks the same button there (needs Yeshie)">Puppet</button>
+      <button data-mode-btn="explore" title="Puppet on its own: Jared clicks through the real app and learns its screens and hovers. It never presses anything that saves, sends, buys, deletes or signs out (needs Yeshie)">Explore</button>
+    </nav>
+    <nav class="modes" aria-label="View">
+      <button data-view-btn="screen" title="One screen, full size">Screen</button>
+      <button data-view-btn="canvas" title="Every state of the app on one canvas">Canvas</button>
+    </nav>
+    <button id="undo" title="Undo (Cmd+Z)">↶</button>
+    <button id="redo" title="Redo (Shift+Cmd+Z)">↷</button>
+    <button id="side-toggle" title="Show or hide the graph, steps and model">Side</button>
+    <button id="brief" title="Download a build brief: the flow, both lanes, the tells, the doc">Build brief</button>
+    <button id="save" title="Download the doc as JSON">Save</button>
+    <button id="reset" title="Throw away local changes and reload the seed">Reset</button>
+  </header>
+
+  <section id="lanes" aria-live="polite">
+    <div id="lane-count"></div>
+    <div id="lane-person"></div>
+    <div id="lane-computer"></div>
+    <div id="lane-notes"></div>
+    <div class="lane-buttons">
+      <button id="lane-hint" hidden>Show me</button>
+      <button id="lane-done" hidden>Done</button>
+      <button id="lane-signal" hidden>Simulate</button>
+      <button id="lane-restart">Restart</button>
+      <label><input type="checkbox" id="fast" checked> short waits</label>
+      <span id="branches"></span>
+    </div>
+  </section>
+
+  <aside id="side">
+    <nav class="tabs" aria-label="Side panel">
+      <button data-panel-btn="graph" title="The flow and the app's states as graphs (the controller)">Graph</button>
+      <button data-panel-btn="steps" title="The flow as a list, both lanes">Steps</button>
+      <button data-panel-btn="model" title="The mock's variables (the model)">Model</button>
+      <button id="wide" title="Make the side panel wider or narrower">⇔</button>
+    </nav>
+    <div id="panel-graph" class="panel">
+      <div class="g-switch">
+        <label><input type="radio" name="gkind" value="flow" checked> Flow</label>
+        <label><input type="radio" name="gkind" value="app"> App states</label>
+      </div>
+      <div id="graph"></div>
+    </div>
+    <div id="panel-steps" class="panel"><ol id="steps"></ol></div>
+    <div id="panel-model" class="panel">
+      <p class="hint">What the mock remembers. <b>Now</b> is what you are looking at; <b>start</b> is where Try, Play and Rehearse begin.</p>
+      <table id="model"></table>
+    </div>
+    <form id="tell-side" class="side-tell">
+      <input id="say-side" autocomplete="off" placeholder="Tell Jared about the flow…">
+      <button type="submit">Tell</button>
+    </form>
+  </aside>
+
+  <footer id="bar">
+    <div id="thinking"></div>
+    <div id="talk"></div>
+    <div id="picked"></div>
+    <form id="tell">
+      <button type="button" id="mic" title="Say it">🎙</button>
+      <input id="say" autocomplete="off" placeholder="Click something, then tell Jared what you mean. Or drag it, resize it, double-click its words.">
+      <button type="submit">Tell</button>
+    </form>
+    <div id="status"></div>
+  </footer>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

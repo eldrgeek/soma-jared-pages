@@ -1,0 +1,620 @@
+{
+ "app": "Library parts",
+ "version": 2,
+ "rev": 0,
+ "vars": {
+  "tab": "basics"
+ },
+ "branches": {},
+ "steps": [],
+ "states": [],
+ "notes": [
+  "The parts added on 2026-11-30, one tab per group. Switch to Play to type, talk, tap rows and hear the scene.",
+  "Basics use the SOMA component catalog's words (field, list, table, card, composer, toast, badge, tabs), so a design built from them is what the Puppet runtime builds.",
+  "PlayMaker's parts are soma-platform's soma-play modules copied unchanged into boot/vendor/.",
+  "App chrome is PlayMaker's React chrome redrawn as DOM parts: menubar, commandpalette (⌘K Commands), usagechip, dropzone, rename, tooltip."
+ ],
+ "root": {
+  "id": "root",
+  "type": "desktop",
+  "props": {
+   "w": 1440,
+   "h": 900,
+   "menubar": false,
+   "wallpaper": "#1b2230"
+  },
+  "children": [
+   {
+    "id": "app",
+    "type": "window",
+    "props": {
+     "x": 30,
+     "y": 20,
+     "w": 1380,
+     "h": 860,
+     "title": "Library parts",
+     "url": "https://soma-jared.netlify.app/parts",
+     "bg": "#f6f7fb",
+     "color": "#1b1f24"
+    },
+    "children": [
+     {
+      "id": "tabs",
+      "type": "tabs",
+      "props": {
+       "var": "tab",
+       "items": [
+        {
+         "label": "Basics",
+         "value": "basics"
+        },
+        {
+         "label": "PlayMaker",
+         "value": "playmaker"
+        },
+        {
+         "label": "App chrome",
+         "value": "chrome"
+        }
+       ]
+      }
+     },
+     {
+      "id": "basics",
+      "type": "row",
+      "props": {
+       "gap": 16,
+       "align": "start",
+       "pad": 8
+      },
+      "children": [
+       {
+        "id": "c-form",
+        "type": "card",
+        "props": {
+         "title": "Sign up",
+         "text": "field, with the SOMA mic on the notes"
+        },
+        "children": [
+         {
+          "id": "f-name",
+          "type": "field",
+          "props": {
+           "label": "Name",
+           "placeholder": "Ada Lovelace",
+           "required": true
+          }
+         },
+         {
+          "id": "f-role",
+          "type": "field",
+          "props": {
+           "label": "Role",
+           "kind": "select",
+           "items": [
+            "Writer",
+            "Actor",
+            "Director"
+           ]
+          }
+         },
+         {
+          "id": "f-date",
+          "type": "field",
+          "props": {
+           "label": "First rehearsal",
+           "kind": "date"
+          }
+         },
+         {
+          "id": "f-notes",
+          "type": "field",
+          "props": {
+           "label": "Notes",
+           "kind": "multiline",
+           "placeholder": "Type or talk…",
+           "mic": true
+          }
+         },
+         {
+          "id": "b-save",
+          "type": "button",
+          "props": {
+           "label": "Save",
+           "variant": "primary"
+          },
+          "on": {
+           "click": "saved=yes"
+          }
+         },
+         {
+          "id": "t-saved",
+          "type": "toast",
+          "props": {
+           "text": "Saved. (toast, shown after Save)",
+           "tone": "ok"
+          },
+          "when": "saved=yes"
+         }
+        ]
+       },
+       {
+        "id": "c-msgs",
+        "type": "card",
+        "props": {
+         "title": "Messages",
+         "text": "list, badge, composer and toast"
+        },
+        "children": [
+         {
+          "id": "l-msgs",
+          "type": "list",
+          "props": {
+           "items": [
+            {
+             "title": "Eric",
+             "text": "Can we read Act 2 tonight?",
+             "badge": 2,
+             "set": "open=eric"
+            },
+            {
+             "title": "Diana",
+             "text": "Format notes are in.",
+             "set": "open=diana"
+            },
+            "Archive"
+           ],
+           "divided": true
+          }
+         },
+         {
+          "id": "t-open",
+          "type": "toast",
+          "props": {
+           "text": "A row was tapped: open the thread (list rows set variables).",
+           "tone": "info"
+          },
+          "when": "open!="
+         },
+         {
+          "id": "cmp",
+          "type": "composer",
+          "props": {
+           "placeholder": "Reply, or press the mic and talk…",
+           "send": "sent=yes"
+          }
+         },
+         {
+          "id": "t-sent",
+          "type": "toast",
+          "props": {
+           "text": "Sent.",
+           "tone": "ok"
+          },
+          "when": "sent=yes"
+         }
+        ]
+       },
+       {
+        "id": "c-table",
+        "type": "card",
+        "props": {
+         "title": "Cast",
+         "text": "table"
+        },
+        "children": [
+         {
+          "id": "tbl",
+          "type": "table",
+          "props": {
+           "columns": [
+            "Part",
+            "Actor",
+            "Status"
+           ],
+           "rows": [
+            [
+             "Maya",
+             "Ada",
+             "Confirmed"
+            ],
+            [
+             "Theo",
+             "Grace",
+             "Invited"
+            ]
+           ]
+          }
+         },
+         {
+          "id": "bdg-row",
+          "type": "row",
+          "props": {
+           "gap": 6
+          },
+          "children": [
+           {
+            "id": "bdg1",
+            "type": "badge",
+            "props": {
+             "text": "Draft",
+             "tone": "warn"
+            }
+           },
+           {
+            "id": "bdg2",
+            "type": "badge",
+            "props": {
+             "text": "2 parts",
+             "tone": "info"
+            }
+           },
+           {
+            "id": "bdg3",
+            "type": "badge",
+            "props": {
+             "text": "Live",
+             "tone": "ok"
+            }
+           }
+          ]
+         }
+        ]
+       }
+      ],
+      "when": "tab=basics"
+     },
+     {
+      "id": "playmaker",
+      "type": "row",
+      "props": {
+       "gap": 16,
+       "align": "start",
+       "pad": 8
+      },
+      "children": [
+       {
+        "id": "pm-side",
+        "type": "column",
+        "props": {
+         "gap": 14,
+         "w": 360
+        },
+        "children": [
+         {
+          "id": "pm-card",
+          "type": "card",
+          "props": {
+           "title": "PlayMaker parts",
+           "text": "From soma-platform soma-play, mounted unchanged. In Play the buttons work; voices are the browser's own."
+          },
+          "children": [
+           {
+            "id": "sr",
+            "type": "stage-read",
+            "props": {
+             "view": "pv",
+             "label": "Hear this scene"
+            }
+           },
+           {
+            "id": "lr",
+            "type": "line-run",
+            "props": {
+             "view": "pv",
+             "hint": "initials"
+            }
+           },
+           {
+            "id": "pp",
+            "type": "play-print",
+            "props": {
+             "view": "pv",
+             "title": "The Bench"
+            }
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": "pv-col",
+        "type": "column",
+        "props": {
+         "gap": 0,
+         "w": 760
+        },
+        "children": [
+         {
+          "id": "pv",
+          "type": "play-view",
+          "props": {}
+         }
+        ]
+       }
+      ],
+      "when": "tab=playmaker"
+     },
+     {
+      "id": "chrome",
+      "type": "column",
+      "props": {
+       "gap": 14,
+       "pad": 8
+      },
+      "children": [
+       {
+        "id": "ch-bar",
+        "type": "row",
+        "props": {
+         "gap": 12,
+         "align": "between"
+        },
+        "children": [
+         {
+          "id": "ch-menus",
+          "type": "menubar",
+          "props": {
+           "menus": []
+          }
+         },
+         {
+          "id": "ch-right",
+          "type": "row",
+          "props": {
+           "gap": 10,
+           "align": "end"
+          },
+          "children": [
+           {
+            "id": "ch-tip",
+            "type": "tooltip",
+            "props": {
+             "label": "Search everything (⌘K)",
+             "placement": "bottom"
+            },
+            "children": [
+             {
+              "id": "ch-k",
+              "type": "button",
+              "props": {
+               "label": "⌘K  Commands",
+               "variant": "secondary"
+              },
+              "on": {
+               "click": "palette=on"
+              }
+             }
+            ]
+           },
+           {
+            "id": "ch-usage",
+            "type": "usagechip",
+            "props": {
+             "mtd": 8.6,
+             "cap": 10,
+             "mode": "plan",
+             "plan": "writer",
+             "tts": 41200,
+             "tokens": 182000
+            }
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": "ch-title",
+        "type": "rename",
+        "props": {
+         "value": "The Bench, draft 3",
+         "style": "h1",
+         "label": "Rename play"
+        }
+       },
+       {
+        "id": "ch-row",
+        "type": "row",
+        "props": {
+         "gap": 16,
+         "align": "start"
+        },
+        "children": [
+         {
+          "id": "ch-c1",
+          "type": "card",
+          "props": {
+           "title": "Bring your play",
+           "text": "dropzone: a real file input that also takes drops"
+          },
+          "children": [
+           {
+            "id": "ch-drop",
+            "type": "dropzone",
+            "props": {
+             "label": "Bring your play",
+             "app": "PlayMaker",
+             "set": "imported=yes"
+            }
+           },
+           {
+            "id": "ch-imp",
+            "type": "toast",
+            "props": {
+             "text": "Imported (dropzone sets imported=yes).",
+             "tone": "ok"
+            },
+            "when": "imported=yes"
+           }
+          ]
+         },
+         {
+          "id": "ch-c2",
+          "type": "card",
+          "props": {
+           "title": "Usage chip states",
+           "text": "calm, near the cap, at the cap, own keys"
+          },
+          "children": [
+           {
+            "id": "ch-u-row",
+            "type": "row",
+            "props": {
+             "gap": 8
+            },
+            "children": [
+             {
+              "id": "u1",
+              "type": "usagechip",
+              "props": {
+               "mtd": 3.2,
+               "cap": 10
+              }
+             },
+             {
+              "id": "u2",
+              "type": "usagechip",
+              "props": {
+               "mtd": 8.6,
+               "cap": 10
+              }
+             },
+             {
+              "id": "u3",
+              "type": "usagechip",
+              "props": {
+               "mtd": 10,
+               "cap": 10
+              }
+             },
+             {
+              "id": "u4",
+              "type": "usagechip",
+              "props": {
+               "mode": "byok"
+              }
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "id": "ch-c3",
+          "type": "card",
+          "props": {
+           "title": "Tooltip",
+           "text": "hover or Tab to the button"
+          },
+          "children": [
+           {
+            "id": "ch-tip2",
+            "type": "tooltip",
+            "props": {
+             "label": "Hear every character in their own voice"
+            },
+            "children": [
+             {
+              "id": "ch-hear",
+              "type": "button",
+              "props": {
+               "label": "Hear this scene",
+               "variant": "primary"
+              }
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": "ch-pal-layer",
+        "type": "layer",
+        "props": {
+         "scrim": "#0006",
+         "escape": "palette=off"
+        },
+        "children": [
+         {
+          "id": "ch-pal-col",
+          "type": "column",
+          "props": {
+           "gap": 0,
+           "align": "center",
+           "pad": 80
+          },
+          "children": [
+           {
+            "id": "ch-pal",
+            "type": "commandpalette",
+            "props": {
+             "close": "palette=off",
+             "commands": [
+              {
+               "label": "Stage Read this scene",
+               "group": "Hear",
+               "hint": "Hear every character in their own voice",
+               "aliases": [
+                "read aloud",
+                "hear it",
+                "listen"
+               ],
+               "shortcut": "G R",
+               "set": "palette=off,tab=playmaker"
+              },
+              {
+               "label": "Run lines",
+               "group": "Hear",
+               "hint": "Practise your part; the others are read to you",
+               "aliases": [
+                "rehearse",
+                "learn lines"
+               ],
+               "set": "palette=off,tab=playmaker"
+              },
+              {
+               "label": "Import a document",
+               "group": "File",
+               "hint": "Word, PDF, Fountain and more",
+               "aliases": [
+                "upload",
+                "bring my play"
+               ],
+               "set": "palette=off"
+              },
+              {
+               "label": "Rename the play",
+               "group": "File",
+               "hint": "Change the title",
+               "aliases": [
+                "title"
+               ],
+               "set": "palette=off"
+              },
+              {
+               "label": "See usage",
+               "group": "Account",
+               "hint": "What this month has cost",
+               "aliases": [
+                "cost",
+                "billing",
+                "money"
+               ],
+               "set": "palette=off"
+              }
+             ]
+            }
+           }
+          ]
+         }
+        ],
+        "when": "palette=on"
+       }
+      ],
+      "when": "tab=chrome"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,24 @@
+puppet "Welcome sketch" version "0.1"
+theme: soma-sketch
+
+state "helloName" {
+  where: memory
+  value: "friend"
+}
+
+app "SOMA" {
+  logo: "SOMA"
+  items: ["Home", "About"]
+}
+
+screen "Home" {
+  hero { title: "A live sketch", subtitle: "Hello, {helloName}. Write intent. Jared supplies the familiar UI." }
+  field "Your name" bind: helloName placeholder: "Type a name"
+  text "The sketch now says hello to {helloName}." bind: helloName
+  button "Say hello" @primary -> opens dialog "Hello"
+}
+
+dialog "Hello" {
+  text "This is a standard dialog, including its close control."
+  button "Done" @primary -> closes self
+}

@@ -1,0 +1,6074 @@
+{
+ "app": "SOMA Rooms: My rooms (captured)",
+ "rev": 0,
+ "source": {
+  "url": "http://127.0.0.1:8899/room.html?app=soma-rooms",
+  "at": "2026-11-24T21:56:56.778Z",
+  "seconds": 62
+ },
+ "vars": {
+  "view": "home"
+ },
+ "escape": "view=home",
+ "branches": {},
+ "states": [
+  {
+   "id": "home",
+   "title": "Home",
+   "vars": {
+    "view": "home"
+   }
+  },
+  {
+   "id": "dock-beside-the-page",
+   "title": "Dock beside the page",
+   "vars": {
+    "view": "dock-beside-the-page"
+   },
+   "from": "dock-beside-the-page",
+   "whole": true
+  },
+  {
+   "id": "check",
+   "title": "check",
+   "vars": {
+    "view": "check"
+   },
+   "from": "check",
+   "whole": false
+  },
+  {
+   "id": "new",
+   "title": "+ New",
+   "vars": {
+    "view": "new"
+   },
+   "from": "new",
+   "whole": false
+  },
+  {
+   "id": "invited-0",
+   "title": "Invited 0",
+   "vars": {
+    "view": "invited-0"
+   },
+   "from": "invited-0",
+   "whole": true
+  },
+  {
+   "id": "select-all-shown",
+   "title": "Select all shown",
+   "vars": {
+    "view": "select-all-shown"
+   },
+   "from": "select-all-shown",
+   "whole": false
+  },
+  {
+   "id": "select-onboarding-mike",
+   "title": "Select Onboarding · Mike",
+   "vars": {
+    "view": "select-onboarding-mike"
+   },
+   "from": "select-onboarding-mike",
+   "whole": false
+  },
+  {
+   "id": "pin-to-top",
+   "title": "★",
+   "vars": {
+    "view": "pin-to-top"
+   },
+   "from": "pin-to-top",
+   "whole": false
+  },
+  {
+   "id": "more-for-onboarding-mike",
+   "title": "⋯",
+   "vars": {
+    "view": "more-for-onboarding-mike"
+   },
+   "from": "more-for-onboarding-mike",
+   "whole": true
+  },
+  {
+   "id": "select-second-breakfast-",
+   "title": "Select Second Breakfast Club",
+   "vars": {
+    "view": "select-second-breakfast-"
+   },
+   "from": "select-second-breakfast-",
+   "whole": false
+  },
+  {
+   "id": "pin-to-top-2",
+   "title": "★",
+   "vars": {
+    "view": "pin-to-top-2"
+   },
+   "from": "pin-to-top-2",
+   "whole": false
+  },
+  {
+   "id": "more-for-second-breakfas",
+   "title": "⋯",
+   "vars": {
+    "view": "more-for-second-breakfas"
+   },
+   "from": "more-for-second-breakfas",
+   "whole": true
+  },
+  {
+   "id": "select-keystone-compadre",
+   "title": "Select Keystone Compadres",
+   "vars": {
+    "view": "select-keystone-compadre"
+   },
+   "from": "select-keystone-compadre",
+   "whole": false
+  },
+  {
+   "id": "pin-to-top-3",
+   "title": "★",
+   "vars": {
+    "view": "pin-to-top-3"
+   },
+   "from": "pin-to-top-3",
+   "whole": false
+  },
+  {
+   "id": "more-for-keystone-compad",
+   "title": "⋯",
+   "vars": {
+    "view": "more-for-keystone-compad"
+   },
+   "from": "more-for-keystone-compad",
+   "whole": true
+  },
+  {
+   "id": "invite-someone-to-soma",
+   "title": "+ Invite someone to SOMA",
+   "vars": {
+    "view": "invite-someone-to-soma"
+   },
+   "from": "invite-someone-to-soma",
+   "whole": true
+  }
+ ],
+ "notes": [
+  "Captured from http://127.0.0.1:8899/room.html?app=soma-rooms by tools/abstract-app.mjs: 39 parts on the home screen, 15 states found by clicking 23 controls.",
+  "Onboarding · Mike goes to http://127.0.0.1:8899/room.html?app=soma-rooms&soma-room=yci84ni8wc",
+  "Keystone Compadres goes to http://127.0.0.1:8899/room.html?app=soma-rooms&soma-room=phes298ejf",
+  "Connect your AI in Onboarding goes to http://127.0.0.1:8899/room.html?app=soma-rooms&soma-room=4z6hg9khxd",
+  "Community room goes to http://127.0.0.1:8899/room.html?app=soma-rooms&soma-room=fbwgp6qj7d",
+  "Menus inside menus, typing, and native drop-downs are not followed yet."
+ ],
+ "steps": [],
+ "root": {
+  "id": "root",
+  "type": "desktop",
+  "props": {
+   "w": 1440,
+   "h": 900,
+   "menubar": false,
+   "wallpaper": "#000"
+  },
+  "children": [
+   {
+    "id": "page",
+    "type": "window",
+    "props": {
+     "x": 0,
+     "y": 0,
+     "w": 1440,
+     "h": 900,
+     "title": "SOMA Room",
+     "url": "http://127.0.0.1:8899/room.html?app=soma-rooms",
+     "bg": "rgb(14, 16, 20)",
+     "color": "rgb(0, 0, 0)",
+     "font": "\"Times New Roman\"",
+     "free": true
+    },
+    "children": [
+     {
+      "id": "layer-home",
+      "type": "layer",
+      "props": {},
+      "children": [
+       {
+        "id": "soma-rooms",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 16,
+         "y": 17,
+         "w": 125,
+         "h": 22,
+         "text": "SOMA Rooms",
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "weight": 650
+        }
+       },
+       {
+        "id": "dock-beside-the-page",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 1392,
+         "y": 12,
+         "w": 32,
+         "h": 32,
+         "radius": 8,
+         "color": "rgb(164, 156, 179)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "weight": 550,
+         "align": "center",
+         "text": "Dock beside the page",
+         "title": "Dock beside the page"
+        },
+        "on": {
+         "click": "view=dock-beside-the-page"
+        }
+       },
+       {
+        "id": "card",
+        "type": "shape",
+        "props": {
+         "role": "panel",
+         "x": 310,
+         "y": 178,
+         "w": 820,
+         "h": 459,
+         "bg": "rgb(26, 19, 40)",
+         "border": "rgb(51, 40, 74)",
+         "radius": 14
+        }
+       },
+       {
+        "id": "my-rooms",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 333,
+         "y": 209,
+         "w": 105,
+         "h": 26,
+         "text": "My rooms",
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 22,
+         "weight": 650
+        }
+       },
+       {
+        "id": "search-my-rooms",
+        "type": "shape",
+        "props": {
+         "role": "input",
+         "x": 524,
+         "y": 201,
+         "w": 246,
+         "h": 42,
+         "bg": "rgb(18, 13, 28)",
+         "border": "rgb(67, 54, 94)",
+         "radius": 10,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "text": "",
+         "placeholder": "Search rooms and tags",
+         "title": "Search my rooms"
+        }
+       },
+       {
+        "id": "sort-rooms",
+        "type": "shape",
+        "props": {
+         "role": "select",
+         "x": 779,
+         "y": 204,
+         "w": 143,
+         "h": 38,
+         "bg": "rgb(35, 26, 53)",
+         "border": "rgb(51, 40, 74)",
+         "radius": 10,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "text": "Latest activity",
+         "options": [
+          "Latest activity",
+          "Last used by me",
+          "Name"
+         ],
+         "title": "Sort rooms"
+        },
+        "when": "view!=select-all-shown & view!=select-onboarding-mike & view!=select-second-breakfast- & view!=select-keystone-compadre"
+       },
+       {
+        "id": "check",
+        "type": "shape",
+        "props": {
+         "role": "check",
+         "x": 936,
+         "y": 216,
+         "w": 13,
+         "h": 13,
+         "color": "rgb(255, 255, 255)",
+         "font": "Arial",
+         "size": 13,
+         "checked": false
+        },
+        "on": {
+         "click": "view=check"
+        }
+       },
+       {
+        "id": "all-studios",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 960,
+         "y": 214,
+         "w": 64,
+         "h": 16,
+         "text": "All studios",
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "new",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 1034,
+         "y": 202,
+         "w": 73,
+         "h": 40,
+         "bg": "rgb(255, 122, 182)",
+         "radius": 10,
+         "color": "rgb(22, 9, 31)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "weight": 550,
+         "align": "center",
+         "text": "+ New"
+        },
+        "on": {
+         "click": "view=new"
+        }
+       },
+       {
+        "id": "all-3",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 333,
+         "y": 254,
+         "w": 53,
+         "h": 30,
+         "bg": "rgb(255, 122, 182)",
+         "radius": 8,
+         "color": "rgb(22, 9, 31)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "All 3"
+        }
+       },
+       {
+        "id": "owned-3",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 392,
+         "y": 254,
+         "w": 80,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Owned 3"
+        }
+       },
+       {
+        "id": "invited-0",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 478,
+         "y": 254,
+         "w": 78,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Invited 0"
+        },
+        "on": {
+         "click": "view=invited-0"
+        }
+       },
+       {
+        "id": "select-all-shown",
+        "type": "shape",
+        "props": {
+         "role": "check",
+         "x": 348,
+         "y": 307,
+         "w": 13,
+         "h": 13,
+         "color": "rgb(255, 255, 255)",
+         "font": "Arial",
+         "size": 13,
+         "checked": false,
+         "title": "Select all shown"
+        },
+        "on": {
+         "click": "view=select-all-shown"
+        }
+       },
+       {
+        "id": "check-rooms-to",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 374,
+         "y": 306,
+         "w": 350,
+         "h": 15,
+         "text": "Check rooms to pin, hide, archive or delete several at once.",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        },
+        "when": "view!=select-all-shown & view!=select-onboarding-mike & view!=select-second-breakfast- & view!=select-keystone-compadre"
+       },
+       {
+        "id": "select-onboarding-mike",
+        "type": "shape",
+        "props": {
+         "role": "check",
+         "x": 336,
+         "y": 365,
+         "w": 18,
+         "h": 18,
+         "color": "rgb(255, 255, 255)",
+         "font": "Arial",
+         "size": 13,
+         "checked": false,
+         "title": "Select Onboarding · Mike"
+        },
+        "on": {
+         "click": "view=select-onboarding-mike"
+        }
+       },
+       {
+        "id": "pin-to-top",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 367,
+         "y": 361,
+         "w": 24,
+         "h": 26,
+         "radius": 10,
+         "color": "rgb(51, 40, 74)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 15,
+         "weight": 550,
+         "align": "center",
+         "text": "★",
+         "title": "Pin to top"
+        },
+        "on": {
+         "click": "view=pin-to-top"
+        }
+       },
+       {
+        "id": "onboarding-mike",
+        "type": "shape",
+        "props": {
+         "role": "link",
+         "x": 401,
+         "y": 355,
+         "w": 121,
+         "h": 17,
+         "color": "rgb(255, 122, 182)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "text": "Onboarding · Mike",
+         "href": "http://127.0.0.1:8899/room.html?app=soma-rooms&soma-room=9sem9ufmi4",
+         "title": "goes to http://127.0.0.1:8899/room.html?app=soma-rooms&soma-room=yci84ni8wc"
+        },
+        "when": "view!=pin-to-top-2 & view!=pin-to-top-3"
+       },
+       {
+        "id": "yours",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 401,
+         "y": 377,
+         "w": 33,
+         "h": 15,
+         "text": "yours",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        },
+        "when": "view!=check"
+       },
+       {
+        "id": "9-55-pm",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 1013,
+         "y": 366,
+         "w": 49,
+         "h": 15,
+         "text": "9:55 PM",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "more-for-onboarding-mike",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 1073,
+         "y": 359,
+         "w": 35,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "⋯",
+         "title": "More for Onboarding · Mike"
+        },
+        "on": {
+         "click": "view=more-for-onboarding-mike"
+        }
+       },
+       {
+        "id": "my-room",
+        "type": "shape",
+        "props": {
+         "role": "panel",
+         "x": 333,
+         "y": 404,
+         "w": 774,
+         "h": 62,
+         "border": "rgb(51, 40, 74)"
+        }
+       },
+       {
+        "id": "select-second-breakfast-",
+        "type": "shape",
+        "props": {
+         "role": "check",
+         "x": 336,
+         "y": 427,
+         "w": 18,
+         "h": 18,
+         "color": "rgb(255, 255, 255)",
+         "font": "Arial",
+         "size": 13,
+         "checked": false,
+         "title": "Select Second Breakfast Club"
+        },
+        "on": {
+         "click": "view=select-second-breakfast-"
+        }
+       },
+       {
+        "id": "pin-to-top-2",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 367,
+         "y": 423,
+         "w": 24,
+         "h": 26,
+         "radius": 10,
+         "color": "rgb(51, 40, 74)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 15,
+         "weight": 550,
+         "align": "center",
+         "text": "★",
+         "title": "Pin to top"
+        },
+        "on": {
+         "click": "view=pin-to-top-2"
+        }
+       },
+       {
+        "id": "second-breakfast-club",
+        "type": "shape",
+        "props": {
+         "role": "link",
+         "x": 401,
+         "y": 416,
+         "w": 152,
+         "h": 17,
+         "color": "rgb(255, 122, 182)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "text": "Second Breakfast Club",
+         "href": "http://127.0.0.1:8899/room.html?app=soma-rooms&soma-room=kv4znpeecx"
+        },
+        "when": "view!=pin-to-top-2 & view!=pin-to-top-3"
+       },
+       {
+        "id": "yours-2",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 401,
+         "y": 439,
+         "w": 33,
+         "h": 15,
+         "text": "yours",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        },
+        "when": "view!=check"
+       },
+       {
+        "id": "9-55-pm-2",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 1013,
+         "y": 428,
+         "w": 49,
+         "h": 15,
+         "text": "9:55 PM",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "more-for-second-breakfas",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 1073,
+         "y": 421,
+         "w": 35,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "⋯",
+         "title": "More for Second Breakfast Club"
+        },
+        "on": {
+         "click": "view=more-for-second-breakfas"
+        }
+       },
+       {
+        "id": "my-room-2",
+        "type": "shape",
+        "props": {
+         "role": "panel",
+         "x": 333,
+         "y": 466,
+         "w": 774,
+         "h": 62,
+         "border": "rgb(51, 40, 74)"
+        }
+       },
+       {
+        "id": "select-keystone-compadre",
+        "type": "shape",
+        "props": {
+         "role": "check",
+         "x": 336,
+         "y": 488,
+         "w": 18,
+         "h": 18,
+         "color": "rgb(255, 255, 255)",
+         "font": "Arial",
+         "size": 13,
+         "checked": false,
+         "title": "Select Keystone Compadres"
+        },
+        "on": {
+         "click": "view=select-keystone-compadre"
+        }
+       },
+       {
+        "id": "pin-to-top-3",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 367,
+         "y": 484,
+         "w": 24,
+         "h": 26,
+         "radius": 10,
+         "color": "rgb(51, 40, 74)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 15,
+         "weight": 550,
+         "align": "center",
+         "text": "★",
+         "title": "Pin to top"
+        },
+        "on": {
+         "click": "view=pin-to-top-3"
+        }
+       },
+       {
+        "id": "keystone-compadres",
+        "type": "shape",
+        "props": {
+         "role": "link",
+         "x": 401,
+         "y": 478,
+         "w": 142,
+         "h": 17,
+         "color": "rgb(255, 122, 182)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "text": "Keystone Compadres",
+         "href": "http://127.0.0.1:8899/room.html?app=soma-rooms&soma-room=ctyij3exa5",
+         "title": "goes to http://127.0.0.1:8899/room.html?app=soma-rooms&soma-room=phes298ejf"
+        },
+        "when": "view!=pin-to-top-3"
+       },
+       {
+        "id": "yours-3",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 401,
+         "y": 500,
+         "w": 33,
+         "h": 15,
+         "text": "yours",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        },
+        "when": "view!=check"
+       },
+       {
+        "id": "9-55-pm-3",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 1013,
+         "y": 489,
+         "w": 49,
+         "h": 15,
+         "text": "9:55 PM",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "more-for-keystone-compad",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 1073,
+         "y": 482,
+         "w": 35,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "⋯",
+         "title": "More for Keystone Compadres"
+        },
+        "on": {
+         "click": "view=more-for-keystone-compad"
+        }
+       },
+       {
+        "id": "invite-someone-to-soma",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 333,
+         "y": 542,
+         "w": 208,
+         "h": 40,
+         "border": "rgb(67, 54, 94)",
+         "radius": 10,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "weight": 550,
+         "align": "center",
+         "text": "+ Invite someone to SOMA"
+        },
+        "on": {
+         "click": "view=invite-someone-to-soma"
+        }
+       },
+       {
+        "id": "joining-someone-else-s",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 333,
+         "y": 597,
+         "w": 611,
+         "h": 15,
+         "text": "Joining someone else's room? Open the link they sent you. New here? ·",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "connect-your-ai-in-onboa",
+        "type": "shape",
+        "props": {
+         "role": "link",
+         "x": 751,
+         "y": 597,
+         "w": 182,
+         "h": 15,
+         "color": "rgb(255, 122, 182)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "text": "Connect your AI in Onboarding",
+         "href": "http://127.0.0.1:8899/onboarding/soma-rooms",
+         "title": "goes to http://127.0.0.1:8899/room.html?app=soma-rooms&soma-room=4z6hg9khxd"
+        }
+       },
+       {
+        "id": "community-room",
+        "type": "shape",
+        "props": {
+         "role": "link",
+         "x": 944,
+         "y": 597,
+         "w": 102,
+         "h": 15,
+         "color": "rgb(255, 122, 182)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "text": "Community room",
+         "href": "http://127.0.0.1:8899/community/soma-rooms/community",
+         "title": "goes to http://127.0.0.1:8899/room.html?app=soma-rooms&soma-room=fbwgp6qj7d"
+        }
+       },
+       {
+        "id": "feedback-under-construct",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 16,
+         "y": 784,
+         "w": 32,
+         "h": 32,
+         "bg": "rgb(31, 36, 48)",
+         "border": "rgba(255, 255, 255, 0.15)",
+         "radius": 999,
+         "shadow": true,
+         "color": "rgb(245, 245, 245)",
+         "font": "Arial",
+         "size": 14,
+         "weight": 600,
+         "align": "center",
+         "text": "Feedback",
+         "title": "Feedback — under construction, tell us what to change"
+        }
+       }
+      ],
+      "when": "view!=dock-beside-the-page & view!=invited-0 & view!=more-for-onboarding-mike & view!=more-for-second-breakfas & view!=more-for-keystone-compad & view!=invite-someone-to-soma"
+     },
+     {
+      "id": "layer-dock-beside-the-page",
+      "type": "layer",
+      "when": "view=dock-beside-the-page",
+      "props": {
+       "scrim": "rgb(14, 16, 20)"
+      },
+      "children": [
+       {
+        "id": "dock-beside-the-page--panel",
+        "type": "shape",
+        "props": {
+         "role": "panel",
+         "x": 1020,
+         "y": 0,
+         "w": 420,
+         "h": 832,
+         "shadow": true
+        }
+       },
+       {
+        "id": "dock-beside-the-page--wrap",
+        "type": "shape",
+        "props": {
+         "role": "panel",
+         "x": 1020,
+         "y": 0,
+         "w": 420,
+         "h": 832,
+         "bg": "radial-gradient(900px 520px at 0% 0%, rgba(123, 63, 228, 0.25), rgba(0, 0, 0, 0) 62%), radial-gradient(900px 520px at 100% 100%, rgba(255, 122, 89, 0.2), rgba(0, 0, 0, 0) 62%), none"
+        }
+       },
+       {
+        "id": "dock-beside-the-page--soma-rooms",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 1036,
+         "y": 17,
+         "w": 125,
+         "h": 22,
+         "text": "SOMA Rooms",
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "weight": 650
+        }
+       },
+       {
+        "id": "dock-beside-the-page--full-page",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 1392,
+         "y": 12,
+         "w": 32,
+         "h": 32,
+         "bg": "rgb(35, 26, 53)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "weight": 550,
+         "align": "center",
+         "text": "Full page",
+         "title": "Full page"
+        }
+       },
+       {
+        "id": "dock-beside-the-page--card",
+        "type": "shape",
+        "props": {
+         "role": "panel",
+         "x": 1036,
+         "y": 64,
+         "w": 388,
+         "h": 576,
+         "bg": "rgb(26, 19, 40)",
+         "border": "rgb(51, 40, 74)",
+         "radius": 14
+        }
+       },
+       {
+        "id": "dock-beside-the-page--my-rooms",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 1059,
+         "y": 94,
+         "w": 105,
+         "h": 26,
+         "text": "My rooms",
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 22,
+         "weight": 650
+        }
+       },
+       {
+        "id": "dock-beside-the-page--search-my-rooms",
+        "type": "shape",
+        "props": {
+         "role": "input",
+         "x": 1203,
+         "y": 87,
+         "w": 198,
+         "h": 42,
+         "bg": "rgb(18, 13, 28)",
+         "border": "rgb(67, 54, 94)",
+         "radius": 10,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "text": "",
+         "placeholder": "Search rooms and tags",
+         "title": "Search my rooms"
+        }
+       },
+       {
+        "id": "dock-beside-the-page--sort-rooms",
+        "type": "shape",
+        "props": {
+         "role": "select",
+         "x": 1059,
+         "y": 140,
+         "w": 143,
+         "h": 38,
+         "bg": "rgb(35, 26, 53)",
+         "border": "rgb(51, 40, 74)",
+         "radius": 10,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "text": "Latest activity",
+         "options": [
+          "Latest activity",
+          "Last used by me",
+          "Name"
+         ],
+         "title": "Sort rooms"
+        }
+       },
+       {
+        "id": "dock-beside-the-page--check",
+        "type": "shape",
+        "props": {
+         "role": "check",
+         "x": 1216,
+         "y": 153,
+         "w": 13,
+         "h": 13,
+         "color": "rgb(255, 255, 255)",
+         "font": "Arial",
+         "size": 13,
+         "checked": false
+        }
+       },
+       {
+        "id": "dock-beside-the-page--all-studios",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 1240,
+         "y": 151,
+         "w": 64,
+         "h": 16,
+         "text": "All studios",
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "dock-beside-the-page--new",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 1328,
+         "y": 139,
+         "w": 73,
+         "h": 40,
+         "bg": "rgb(255, 122, 182)",
+         "radius": 10,
+         "color": "rgb(22, 9, 31)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "weight": 550,
+         "align": "center",
+         "text": "+ New"
+        }
+       },
+       {
+        "id": "dock-beside-the-page--all-3",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 1059,
+         "y": 190,
+         "w": 53,
+         "h": 30,
+         "bg": "rgb(255, 122, 182)",
+         "radius": 8,
+         "color": "rgb(22, 9, 31)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "All 3"
+        }
+       },
+       {
+        "id": "dock-beside-the-page--owned-3",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 1118,
+         "y": 190,
+         "w": 80,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Owned 3"
+        }
+       },
+       {
+        "id": "dock-beside-the-page--invited-0",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 1204,
+         "y": 190,
+         "w": 78,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Invited 0"
+        }
+       },
+       {
+        "id": "dock-beside-the-page--select-all-shown",
+        "type": "shape",
+        "props": {
+         "role": "check",
+         "x": 1074,
+         "y": 238,
+         "w": 13,
+         "h": 13,
+         "color": "rgb(255, 255, 255)",
+         "font": "Arial",
+         "size": 13,
+         "checked": false,
+         "title": "Select all shown"
+        }
+       },
+       {
+        "id": "dock-beside-the-page--check-rooms-to",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 1070,
+         "y": 261,
+         "w": 314,
+         "h": 33,
+         "text": "Check rooms to pin, hide, archive or delete several at once.",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "dock-beside-the-page--select-onboarding-mike",
+        "type": "shape",
+        "props": {
+         "role": "check",
+         "x": 1062,
+         "y": 332,
+         "w": 18,
+         "h": 18,
+         "color": "rgb(255, 255, 255)",
+         "font": "Arial",
+         "size": 13,
+         "checked": false,
+         "title": "Select Onboarding · Mike"
+        }
+       },
+       {
+        "id": "dock-beside-the-page--pin-to-top",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 1093,
+         "y": 328,
+         "w": 24,
+         "h": 26,
+         "radius": 10,
+         "color": "rgb(51, 40, 74)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 15,
+         "weight": 550,
+         "align": "center",
+         "text": "★",
+         "title": "Pin to top"
+        }
+       },
+       {
+        "id": "dock-beside-the-page--onboarding-mike",
+        "type": "shape",
+        "props": {
+         "role": "link",
+         "x": 1127,
+         "y": 322,
+         "w": 121,
+         "h": 17,
+         "color": "rgb(255, 122, 182)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "text": "Onboarding · Mike",
+         "href": "http://127.0.0.1:8899/room.html?app=soma-rooms&soma-room=3wmw7zrasv"
+        }
+       },
+       {
+        "id": "dock-beside-the-page--yours",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 1127,
+         "y": 344,
+         "w": 33,
+         "h": 15,
+         "text": "yours",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "dock-beside-the-page--9-55-pm",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 1307,
+         "y": 333,
+         "w": 49,
+         "h": 15,
+         "text": "9:55 PM",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "dock-beside-the-page--more-for-onboarding-mike",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 1367,
+         "y": 326,
+         "w": 35,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "⋯",
+         "title": "More for Onboarding · Mike"
+        }
+       },
+       {
+        "id": "dock-beside-the-page--my-room",
+        "type": "shape",
+        "props": {
+         "role": "panel",
+         "x": 1059,
+         "y": 372,
+         "w": 342,
+         "h": 62,
+         "border": "rgb(51, 40, 74)"
+        }
+       },
+       {
+        "id": "dock-beside-the-page--select-second-breakfast-",
+        "type": "shape",
+        "props": {
+         "role": "check",
+         "x": 1062,
+         "y": 394,
+         "w": 18,
+         "h": 18,
+         "color": "rgb(255, 255, 255)",
+         "font": "Arial",
+         "size": 13,
+         "checked": false,
+         "title": "Select Second Breakfast Club"
+        }
+       },
+       {
+        "id": "dock-beside-the-page--pin-to-top-2",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 1093,
+         "y": 390,
+         "w": 24,
+         "h": 26,
+         "radius": 10,
+         "color": "rgb(51, 40, 74)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 15,
+         "weight": 550,
+         "align": "center",
+         "text": "★",
+         "title": "Pin to top"
+        }
+       },
+       {
+        "id": "dock-beside-the-page--second-breakfast-club",
+        "type": "shape",
+        "props": {
+         "role": "link",
+         "x": 1127,
+         "y": 384,
+         "w": 152,
+         "h": 17,
+         "color": "rgb(255, 122, 182)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "text": "Second Breakfast Club",
+         "href": "http://127.0.0.1:8899/room.html?app=soma-rooms&soma-room=rvrvr5ir5v"
+        }
+       },
+       {
+        "id": "dock-beside-the-page--yours-2",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 1127,
+         "y": 406,
+         "w": 33,
+         "h": 15,
+         "text": "yours",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "dock-beside-the-page--9-55-pm-2",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 1307,
+         "y": 395,
+         "w": 49,
+         "h": 15,
+         "text": "9:55 PM",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "dock-beside-the-page--more-for-second-breakfas",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 1367,
+         "y": 388,
+         "w": 35,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "⋯",
+         "title": "More for Second Breakfast Club"
+        }
+       },
+       {
+        "id": "dock-beside-the-page--my-room-2",
+        "type": "shape",
+        "props": {
+         "role": "panel",
+         "x": 1059,
+         "y": 433,
+         "w": 342,
+         "h": 62,
+         "border": "rgb(51, 40, 74)"
+        }
+       },
+       {
+        "id": "dock-beside-the-page--select-keystone-compadre",
+        "type": "shape",
+        "props": {
+         "role": "check",
+         "x": 1062,
+         "y": 455,
+         "w": 18,
+         "h": 18,
+         "color": "rgb(255, 255, 255)",
+         "font": "Arial",
+         "size": 13,
+         "checked": false,
+         "title": "Select Keystone Compadres"
+        }
+       },
+       {
+        "id": "dock-beside-the-page--pin-to-top-3",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 1093,
+         "y": 452,
+         "w": 24,
+         "h": 26,
+         "radius": 10,
+         "color": "rgb(51, 40, 74)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 15,
+         "weight": 550,
+         "align": "center",
+         "text": "★",
+         "title": "Pin to top"
+        }
+       },
+       {
+        "id": "dock-beside-the-page--keystone-compadres",
+        "type": "shape",
+        "props": {
+         "role": "link",
+         "x": 1127,
+         "y": 445,
+         "w": 142,
+         "h": 17,
+         "color": "rgb(255, 122, 182)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "text": "Keystone Compadres",
+         "href": "http://127.0.0.1:8899/room.html?app=soma-rooms&soma-room=wtzvwmyd48"
+        }
+       },
+       {
+        "id": "dock-beside-the-page--yours-3",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 1127,
+         "y": 467,
+         "w": 33,
+         "h": 15,
+         "text": "yours",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "dock-beside-the-page--9-55-pm-3",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 1307,
+         "y": 456,
+         "w": 49,
+         "h": 15,
+         "text": "9:55 PM",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "dock-beside-the-page--more-for-keystone-compad",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 1367,
+         "y": 449,
+         "w": 35,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "⋯",
+         "title": "More for Keystone Compadres"
+        }
+       },
+       {
+        "id": "dock-beside-the-page--invite-someone-to-soma",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 1059,
+         "y": 509,
+         "w": 208,
+         "h": 40,
+         "border": "rgb(67, 54, 94)",
+         "radius": 10,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "weight": 550,
+         "align": "center",
+         "text": "+ Invite someone to SOMA"
+        }
+       },
+       {
+        "id": "dock-beside-the-page--joining-someone-else-s",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 1059,
+         "y": 564,
+         "w": 319,
+         "h": 33,
+         "text": "Joining someone else's room? Open the link they sent you. New here? ·",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "dock-beside-the-page--connect-your-ai-in-onboa",
+        "type": "shape",
+        "props": {
+         "role": "link",
+         "x": 1154,
+         "y": 582,
+         "w": 182,
+         "h": 15,
+         "color": "rgb(255, 122, 182)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "text": "Connect your AI in Onboarding",
+         "href": "http://127.0.0.1:8899/onboarding/soma-rooms"
+        }
+       },
+       {
+        "id": "dock-beside-the-page--community-room",
+        "type": "shape",
+        "props": {
+         "role": "link",
+         "x": 1059,
+         "y": 600,
+         "w": 102,
+         "h": 15,
+         "color": "rgb(255, 122, 182)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "text": "Community room",
+         "href": "http://127.0.0.1:8899/community/soma-rooms/community"
+        }
+       },
+       {
+        "id": "dock-beside-the-page--feedback-under-construct",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 16,
+         "y": 784,
+         "w": 32,
+         "h": 32,
+         "bg": "rgb(31, 36, 48)",
+         "border": "rgba(255, 255, 255, 0.15)",
+         "radius": 999,
+         "shadow": true,
+         "color": "rgb(245, 245, 245)",
+         "font": "Arial",
+         "size": 14,
+         "weight": 600,
+         "align": "center",
+         "text": "Feedback",
+         "title": "Feedback — under construction, tell us what to change"
+        }
+       }
+      ]
+     },
+     {
+      "id": "layer-check",
+      "type": "layer",
+      "when": "view=check",
+      "props": {},
+      "children": [
+       {
+        "id": "check--soma-rooms-2",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 401,
+         "y": 377,
+         "w": 125,
+         "h": 15,
+         "text": "SOMA Rooms · yours",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "check--soma-rooms-3",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 401,
+         "y": 439,
+         "w": 125,
+         "h": 15,
+         "text": "SOMA Rooms · yours",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "check--soma-rooms-4",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 401,
+         "y": 500,
+         "w": 125,
+         "h": 15,
+         "text": "SOMA Rooms · yours",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       }
+      ]
+     },
+     {
+      "id": "layer-new",
+      "type": "layer",
+      "when": "view=new",
+      "props": {},
+      "children": [
+       {
+        "id": "new--card-2",
+        "type": "shape",
+        "props": {
+         "role": "panel",
+         "x": 490,
+         "y": 100,
+         "w": 460,
+         "h": 293,
+         "bg": "rgb(26, 19, 40)",
+         "border": "rgb(51, 40, 74)",
+         "radius": 14,
+         "shadow": true
+        }
+       },
+       {
+        "id": "new--new-room",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 513,
+         "y": 125,
+         "w": 84,
+         "h": 20,
+         "text": "New room",
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 17,
+         "weight": 650
+        }
+       },
+       {
+        "id": "new--a-room-is",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 513,
+         "y": 156,
+         "w": 386,
+         "h": 37,
+         "text": "A room is a place to talk on video, share screens and chat. Bring your AI too.",
+         "color": "rgb(164, 156, 179)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14
+        }
+       },
+       {
+        "id": "new--room-name",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 513,
+         "y": 215,
+         "w": 71,
+         "h": 15,
+         "text": "Room name",
+         "color": "rgb(164, 156, 179)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 500
+        }
+       },
+       {
+        "id": "new--input",
+        "type": "shape",
+        "props": {
+         "role": "input",
+         "x": 513,
+         "y": 238,
+         "w": 414,
+         "h": 40,
+         "bg": "rgb(18, 13, 28)",
+         "border": "rgb(255, 122, 182)",
+         "radius": 10,
+         "shadow": true,
+         "color": "rgb(164, 156, 179)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 500,
+         "text": "",
+         "placeholder": "e.g. Founding path with Eric"
+        }
+       },
+       {
+        "id": "new--check-2",
+        "type": "shape",
+        "props": {
+         "role": "check",
+         "x": 517,
+         "y": 291,
+         "w": 13,
+         "h": 13,
+         "color": "rgb(255, 255, 255)",
+         "font": "Arial",
+         "size": 13,
+         "checked": false
+        }
+       },
+       {
+        "id": "new--private-only",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 541,
+         "y": 289,
+         "w": 221,
+         "h": 16,
+         "text": "Private · only people I invite can join",
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "new--cancel",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 732,
+         "y": 329,
+         "w": 76,
+         "h": 40,
+         "border": "rgb(67, 54, 94)",
+         "radius": 10,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "weight": 550,
+         "align": "center",
+         "text": "Cancel"
+        },
+        "on": {
+         "click": "view=home"
+        }
+       },
+       {
+        "id": "new--create-room",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 814,
+         "y": 329,
+         "w": 113,
+         "h": 40,
+         "bg": "rgb(255, 122, 182)",
+         "radius": 10,
+         "color": "rgb(22, 9, 31)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "weight": 550,
+         "align": "center",
+         "text": "Create room"
+        }
+       }
+      ]
+     },
+     {
+      "id": "layer-invited-0",
+      "type": "layer",
+      "when": "view=invited-0",
+      "props": {
+       "scrim": "rgb(14, 16, 20)"
+      },
+      "children": [
+       {
+        "id": "invited-0--soma-rooms",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 16,
+         "y": 17,
+         "w": 125,
+         "h": 22,
+         "text": "SOMA Rooms",
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "weight": 650
+        }
+       },
+       {
+        "id": "invited-0--dock-beside-the-page",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 1392,
+         "y": 12,
+         "w": 32,
+         "h": 32,
+         "radius": 8,
+         "color": "rgb(164, 156, 179)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "weight": 550,
+         "align": "center",
+         "text": "Dock beside the page",
+         "title": "Dock beside the page"
+        }
+       },
+       {
+        "id": "invited-0--card",
+        "type": "shape",
+        "props": {
+         "role": "panel",
+         "x": 310,
+         "y": 277,
+         "w": 820,
+         "h": 261,
+         "bg": "rgb(26, 19, 40)",
+         "border": "rgb(51, 40, 74)",
+         "radius": 14
+        }
+       },
+       {
+        "id": "invited-0--my-rooms",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 333,
+         "y": 308,
+         "w": 105,
+         "h": 26,
+         "text": "My rooms",
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 22,
+         "weight": 650
+        }
+       },
+       {
+        "id": "invited-0--search-my-rooms",
+        "type": "shape",
+        "props": {
+         "role": "input",
+         "x": 524,
+         "y": 300,
+         "w": 246,
+         "h": 42,
+         "bg": "rgb(18, 13, 28)",
+         "border": "rgb(67, 54, 94)",
+         "radius": 10,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "text": "",
+         "placeholder": "Search rooms and tags",
+         "title": "Search my rooms"
+        }
+       },
+       {
+        "id": "invited-0--sort-rooms",
+        "type": "shape",
+        "props": {
+         "role": "select",
+         "x": 779,
+         "y": 302,
+         "w": 143,
+         "h": 38,
+         "bg": "rgb(35, 26, 53)",
+         "border": "rgb(51, 40, 74)",
+         "radius": 10,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "text": "Latest activity",
+         "options": [
+          "Latest activity",
+          "Last used by me",
+          "Name"
+         ],
+         "title": "Sort rooms"
+        }
+       },
+       {
+        "id": "invited-0--check",
+        "type": "shape",
+        "props": {
+         "role": "check",
+         "x": 936,
+         "y": 315,
+         "w": 13,
+         "h": 13,
+         "color": "rgb(255, 255, 255)",
+         "font": "Arial",
+         "size": 13,
+         "checked": false
+        }
+       },
+       {
+        "id": "invited-0--all-studios",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 960,
+         "y": 313,
+         "w": 64,
+         "h": 16,
+         "text": "All studios",
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "invited-0--new",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 1034,
+         "y": 301,
+         "w": 73,
+         "h": 40,
+         "bg": "rgb(255, 122, 182)",
+         "radius": 10,
+         "color": "rgb(22, 9, 31)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "weight": 550,
+         "align": "center",
+         "text": "+ New"
+        }
+       },
+       {
+        "id": "invited-0--all-3",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 333,
+         "y": 352,
+         "w": 53,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "All 3"
+        }
+       },
+       {
+        "id": "invited-0--owned-3",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 392,
+         "y": 352,
+         "w": 80,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Owned 3"
+        }
+       },
+       {
+        "id": "invited-0--invited-0",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 478,
+         "y": 352,
+         "w": 78,
+         "h": 30,
+         "bg": "rgb(255, 122, 182)",
+         "radius": 8,
+         "color": "rgb(22, 9, 31)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Invited 0"
+        }
+       },
+       {
+        "id": "invited-0--no-rooms-from",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 333,
+         "y": 400,
+         "w": 687,
+         "h": 17,
+         "text": "No rooms from other people yet. When someone sends you a link or adds you, the room shows up here.",
+         "color": "rgb(164, 156, 179)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14
+        }
+       },
+       {
+        "id": "invited-0--invite-someone-to-soma",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 333,
+         "y": 443,
+         "w": 208,
+         "h": 40,
+         "border": "rgb(67, 54, 94)",
+         "radius": 10,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "weight": 550,
+         "align": "center",
+         "text": "+ Invite someone to SOMA"
+        }
+       },
+       {
+        "id": "invited-0--joining-someone-else-s",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 333,
+         "y": 498,
+         "w": 611,
+         "h": 15,
+         "text": "Joining someone else's room? Open the link they sent you. New here? ·",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "invited-0--connect-your-ai-in-onboa",
+        "type": "shape",
+        "props": {
+         "role": "link",
+         "x": 751,
+         "y": 498,
+         "w": 182,
+         "h": 15,
+         "color": "rgb(255, 122, 182)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "text": "Connect your AI in Onboarding",
+         "href": "http://127.0.0.1:8899/onboarding/soma-rooms"
+        }
+       },
+       {
+        "id": "invited-0--community-room",
+        "type": "shape",
+        "props": {
+         "role": "link",
+         "x": 944,
+         "y": 498,
+         "w": 102,
+         "h": 15,
+         "color": "rgb(255, 122, 182)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "text": "Community room",
+         "href": "http://127.0.0.1:8899/community/soma-rooms/community"
+        }
+       },
+       {
+        "id": "invited-0--feedback-under-construct",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 16,
+         "y": 784,
+         "w": 32,
+         "h": 32,
+         "bg": "rgb(31, 36, 48)",
+         "border": "rgba(255, 255, 255, 0.15)",
+         "radius": 999,
+         "shadow": true,
+         "color": "rgb(245, 245, 245)",
+         "font": "Arial",
+         "size": 14,
+         "weight": 600,
+         "align": "center",
+         "text": "Feedback",
+         "title": "Feedback — under construction, tell us what to change"
+        }
+       }
+      ]
+     },
+     {
+      "id": "layer-select-all-shown",
+      "type": "layer",
+      "when": "view=select-all-shown",
+      "props": {},
+      "children": [
+       {
+        "id": "select-all-shown--sort-rooms",
+        "type": "shape",
+        "props": {
+         "role": "select",
+         "x": 779,
+         "y": 203,
+         "w": 143,
+         "h": 38,
+         "bg": "rgb(35, 26, 53)",
+         "border": "rgb(51, 40, 74)",
+         "radius": 10,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "text": "Latest activity",
+         "options": [
+          "Latest activity",
+          "Last used by me",
+          "Name"
+         ],
+         "title": "Sort rooms"
+        }
+       },
+       {
+        "id": "select-all-shown--bulk-bar",
+        "type": "shape",
+        "props": {
+         "role": "panel",
+         "x": 333,
+         "y": 290,
+         "w": 774,
+         "h": 48,
+         "bg": "rgb(35, 26, 53)",
+         "border": "rgb(51, 40, 74)",
+         "radius": 10,
+         "shadow": true
+        }
+       },
+       {
+        "id": "select-all-shown--3-selected",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 374,
+         "y": 306,
+         "w": 63,
+         "h": 15,
+         "text": "3 selected",
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 700
+        }
+       },
+       {
+        "id": "select-all-shown--pin",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 789,
+         "y": 299,
+         "w": 41,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Pin"
+        }
+       },
+       {
+        "id": "select-all-shown--hide",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 835,
+         "y": 299,
+         "w": 50,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Hide"
+        }
+       },
+       {
+        "id": "select-all-shown--archive",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 891,
+         "y": 299,
+         "w": 68,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Archive"
+        }
+       },
+       {
+        "id": "select-all-shown--delete",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 965,
+         "y": 299,
+         "w": 72,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(240, 92, 92)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Delete…"
+        }
+       },
+       {
+        "id": "select-all-shown--clear",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 1042,
+         "y": 299,
+         "w": 54,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Clear"
+        }
+       }
+      ]
+     },
+     {
+      "id": "layer-select-onboarding-mike",
+      "type": "layer",
+      "when": "view=select-onboarding-mike",
+      "props": {},
+      "children": [
+       {
+        "id": "select-onboarding-mike--sort-rooms",
+        "type": "shape",
+        "props": {
+         "role": "select",
+         "x": 779,
+         "y": 203,
+         "w": 143,
+         "h": 38,
+         "bg": "rgb(35, 26, 53)",
+         "border": "rgb(51, 40, 74)",
+         "radius": 10,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "text": "Latest activity",
+         "options": [
+          "Latest activity",
+          "Last used by me",
+          "Name"
+         ],
+         "title": "Sort rooms"
+        }
+       },
+       {
+        "id": "select-onboarding-mike--bulk-bar",
+        "type": "shape",
+        "props": {
+         "role": "panel",
+         "x": 333,
+         "y": 290,
+         "w": 774,
+         "h": 48,
+         "bg": "rgb(35, 26, 53)",
+         "border": "rgb(51, 40, 74)",
+         "radius": 10,
+         "shadow": true
+        }
+       },
+       {
+        "id": "select-onboarding-mike--1-selected",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 374,
+         "y": 306,
+         "w": 61,
+         "h": 15,
+         "text": "1 selected",
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 700
+        }
+       },
+       {
+        "id": "select-onboarding-mike--pin",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 789,
+         "y": 299,
+         "w": 41,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Pin"
+        }
+       },
+       {
+        "id": "select-onboarding-mike--hide",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 835,
+         "y": 299,
+         "w": 50,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Hide"
+        }
+       },
+       {
+        "id": "select-onboarding-mike--archive",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 891,
+         "y": 299,
+         "w": 68,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Archive"
+        }
+       },
+       {
+        "id": "select-onboarding-mike--delete",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 965,
+         "y": 299,
+         "w": 72,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(240, 92, 92)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Delete…"
+        }
+       },
+       {
+        "id": "select-onboarding-mike--clear",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 1042,
+         "y": 299,
+         "w": 54,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Clear"
+        }
+       }
+      ]
+     },
+     {
+      "id": "layer-pin-to-top",
+      "type": "layer",
+      "when": "view=pin-to-top",
+      "props": {},
+      "children": [
+       {
+        "id": "pin-to-top--pinned-1",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 563,
+         "y": 254,
+         "w": 76,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Pinned 1"
+        }
+       }
+      ]
+     },
+     {
+      "id": "layer-more-for-onboarding-mike",
+      "type": "layer",
+      "when": "view=more-for-onboarding-mike",
+      "props": {
+       "scrim": "rgb(14, 16, 20)"
+      },
+      "children": [
+       {
+        "id": "more-for-onboarding-mike--soma-rooms",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 16,
+         "y": 17,
+         "w": 125,
+         "h": 22,
+         "text": "SOMA Rooms",
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "weight": 650
+        }
+       },
+       {
+        "id": "more-for-onboarding-mike--dock-beside-the-page",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 1392,
+         "y": 12,
+         "w": 32,
+         "h": 32,
+         "radius": 8,
+         "color": "rgb(164, 156, 179)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "weight": 550,
+         "align": "center",
+         "text": "Dock beside the page",
+         "title": "Dock beside the page"
+        }
+       },
+       {
+        "id": "more-for-onboarding-mike--card",
+        "type": "shape",
+        "props": {
+         "role": "panel",
+         "x": 310,
+         "y": 159,
+         "w": 820,
+         "h": 497,
+         "bg": "rgb(26, 19, 40)",
+         "border": "rgb(51, 40, 74)",
+         "radius": 14
+        }
+       },
+       {
+        "id": "more-for-onboarding-mike--my-rooms",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 333,
+         "y": 190,
+         "w": 105,
+         "h": 26,
+         "text": "My rooms",
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 22,
+         "weight": 650
+        }
+       },
+       {
+        "id": "more-for-onboarding-mike--search-my-rooms",
+        "type": "shape",
+        "props": {
+         "role": "input",
+         "x": 524,
+         "y": 182,
+         "w": 246,
+         "h": 42,
+         "bg": "rgb(18, 13, 28)",
+         "border": "rgb(67, 54, 94)",
+         "radius": 10,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "text": "",
+         "placeholder": "Search rooms and tags",
+         "title": "Search my rooms"
+        }
+       },
+       {
+        "id": "more-for-onboarding-mike--sort-rooms",
+        "type": "shape",
+        "props": {
+         "role": "select",
+         "x": 779,
+         "y": 184,
+         "w": 143,
+         "h": 38,
+         "bg": "rgb(35, 26, 53)",
+         "border": "rgb(51, 40, 74)",
+         "radius": 10,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "text": "Latest activity",
+         "options": [
+          "Latest activity",
+          "Last used by me",
+          "Name"
+         ],
+         "title": "Sort rooms"
+        }
+       },
+       {
+        "id": "more-for-onboarding-mike--check",
+        "type": "shape",
+        "props": {
+         "role": "check",
+         "x": 936,
+         "y": 197,
+         "w": 13,
+         "h": 13,
+         "color": "rgb(255, 255, 255)",
+         "font": "Arial",
+         "size": 13,
+         "checked": false
+        }
+       },
+       {
+        "id": "more-for-onboarding-mike--all-studios",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 960,
+         "y": 195,
+         "w": 64,
+         "h": 16,
+         "text": "All studios",
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "more-for-onboarding-mike--new",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 1034,
+         "y": 183,
+         "w": 73,
+         "h": 40,
+         "bg": "rgb(255, 122, 182)",
+         "radius": 10,
+         "color": "rgb(22, 9, 31)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "weight": 550,
+         "align": "center",
+         "text": "+ New"
+        }
+       },
+       {
+        "id": "more-for-onboarding-mike--all-3",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 333,
+         "y": 235,
+         "w": 53,
+         "h": 30,
+         "bg": "rgb(255, 122, 182)",
+         "radius": 8,
+         "color": "rgb(22, 9, 31)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "All 3"
+        }
+       },
+       {
+        "id": "more-for-onboarding-mike--owned-3",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 392,
+         "y": 235,
+         "w": 80,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Owned 3"
+        }
+       },
+       {
+        "id": "more-for-onboarding-mike--invited-0",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 478,
+         "y": 235,
+         "w": 78,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Invited 0"
+        }
+       },
+       {
+        "id": "more-for-onboarding-mike--select-all-shown",
+        "type": "shape",
+        "props": {
+         "role": "check",
+         "x": 348,
+         "y": 288,
+         "w": 13,
+         "h": 13,
+         "color": "rgb(255, 255, 255)",
+         "font": "Arial",
+         "size": 13,
+         "checked": false,
+         "title": "Select all shown"
+        }
+       },
+       {
+        "id": "more-for-onboarding-mike--check-rooms-to",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 374,
+         "y": 287,
+         "w": 350,
+         "h": 15,
+         "text": "Check rooms to pin, hide, archive or delete several at once.",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "more-for-onboarding-mike--select-onboarding-mike",
+        "type": "shape",
+        "props": {
+         "role": "check",
+         "x": 336,
+         "y": 346,
+         "w": 18,
+         "h": 18,
+         "color": "rgb(255, 255, 255)",
+         "font": "Arial",
+         "size": 13,
+         "checked": false,
+         "title": "Select Onboarding · Mike"
+        }
+       },
+       {
+        "id": "more-for-onboarding-mike--pin-to-top",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 367,
+         "y": 342,
+         "w": 24,
+         "h": 26,
+         "radius": 10,
+         "color": "rgb(51, 40, 74)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 15,
+         "weight": 550,
+         "align": "center",
+         "text": "★",
+         "title": "Pin to top"
+        }
+       },
+       {
+        "id": "more-for-onboarding-mike--onboarding-mike",
+        "type": "shape",
+        "props": {
+         "role": "link",
+         "x": 401,
+         "y": 336,
+         "w": 121,
+         "h": 17,
+         "color": "rgb(255, 122, 182)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "text": "Onboarding · Mike",
+         "href": "http://127.0.0.1:8899/room.html?app=soma-rooms&soma-room=yqg8shwgvi"
+        }
+       },
+       {
+        "id": "more-for-onboarding-mike--yours",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 401,
+         "y": 358,
+         "w": 33,
+         "h": 15,
+         "text": "yours",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "more-for-onboarding-mike--9-56-pm",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 1013,
+         "y": 347,
+         "w": 50,
+         "h": 15,
+         "text": "9:56 PM",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "more-for-onboarding-mike--more-for-onboarding-mike",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 1073,
+         "y": 340,
+         "w": 35,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "⋯",
+         "title": "More for Onboarding · Mike"
+        }
+       },
+       {
+        "id": "more-for-onboarding-mike--pin-to-top-2",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 363,
+         "y": 383,
+         "w": 78,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Pin to top"
+        }
+       },
+       {
+        "id": "more-for-onboarding-mike--tags",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 447,
+         "y": 383,
+         "w": 62,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Tags…"
+        }
+       },
+       {
+        "id": "more-for-onboarding-mike--hide-from-my-list",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 516,
+         "y": 383,
+         "w": 123,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Hide from my list"
+        }
+       },
+       {
+        "id": "more-for-onboarding-mike--archive-room",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 645,
+         "y": 383,
+         "w": 102,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Archive room"
+        }
+       },
+       {
+        "id": "more-for-onboarding-mike--delete-room",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 752,
+         "y": 383,
+         "w": 106,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(240, 92, 92)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Delete room…"
+        }
+       },
+       {
+        "id": "more-for-onboarding-mike--my-room",
+        "type": "shape",
+        "props": {
+         "role": "panel",
+         "x": 333,
+         "y": 423,
+         "w": 774,
+         "h": 62,
+         "border": "rgb(51, 40, 74)"
+        }
+       },
+       {
+        "id": "more-for-onboarding-mike--select-second-breakfast-",
+        "type": "shape",
+        "props": {
+         "role": "check",
+         "x": 336,
+         "y": 446,
+         "w": 18,
+         "h": 18,
+         "color": "rgb(255, 255, 255)",
+         "font": "Arial",
+         "size": 13,
+         "checked": false,
+         "title": "Select Second Breakfast Club"
+        }
+       },
+       {
+        "id": "more-for-onboarding-mike--pin-to-top-3",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 367,
+         "y": 442,
+         "w": 24,
+         "h": 26,
+         "radius": 10,
+         "color": "rgb(51, 40, 74)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 15,
+         "weight": 550,
+         "align": "center",
+         "text": "★",
+         "title": "Pin to top"
+        }
+       },
+       {
+        "id": "more-for-onboarding-mike--second-breakfast-club",
+        "type": "shape",
+        "props": {
+         "role": "link",
+         "x": 401,
+         "y": 435,
+         "w": 152,
+         "h": 17,
+         "color": "rgb(255, 122, 182)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "text": "Second Breakfast Club",
+         "href": "http://127.0.0.1:8899/room.html?app=soma-rooms&soma-room=wjrfzfpmyg"
+        }
+       },
+       {
+        "id": "more-for-onboarding-mike--yours-2",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 401,
+         "y": 458,
+         "w": 33,
+         "h": 15,
+         "text": "yours",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "more-for-onboarding-mike--9-56-pm-2",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 1013,
+         "y": 447,
+         "w": 50,
+         "h": 15,
+         "text": "9:56 PM",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "more-for-onboarding-mike--more-for-second-breakfas",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 1073,
+         "y": 440,
+         "w": 35,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "⋯",
+         "title": "More for Second Breakfast Club"
+        }
+       },
+       {
+        "id": "more-for-onboarding-mike--my-room-2",
+        "type": "shape",
+        "props": {
+         "role": "panel",
+         "x": 333,
+         "y": 485,
+         "w": 774,
+         "h": 62,
+         "border": "rgb(51, 40, 74)"
+        }
+       },
+       {
+        "id": "more-for-onboarding-mike--select-keystone-compadre",
+        "type": "shape",
+        "props": {
+         "role": "check",
+         "x": 336,
+         "y": 507,
+         "w": 18,
+         "h": 18,
+         "color": "rgb(255, 255, 255)",
+         "font": "Arial",
+         "size": 13,
+         "checked": false,
+         "title": "Select Keystone Compadres"
+        }
+       },
+       {
+        "id": "more-for-onboarding-mike--pin-to-top-4",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 367,
+         "y": 504,
+         "w": 24,
+         "h": 26,
+         "radius": 10,
+         "color": "rgb(51, 40, 74)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 15,
+         "weight": 550,
+         "align": "center",
+         "text": "★",
+         "title": "Pin to top"
+        }
+       },
+       {
+        "id": "more-for-onboarding-mike--keystone-compadres",
+        "type": "shape",
+        "props": {
+         "role": "link",
+         "x": 401,
+         "y": 497,
+         "w": 142,
+         "h": 17,
+         "color": "rgb(255, 122, 182)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "text": "Keystone Compadres",
+         "href": "http://127.0.0.1:8899/room.html?app=soma-rooms&soma-room=3b5qj3kq8v"
+        }
+       },
+       {
+        "id": "more-for-onboarding-mike--yours-3",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 401,
+         "y": 519,
+         "w": 33,
+         "h": 15,
+         "text": "yours",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "more-for-onboarding-mike--9-56-pm-3",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 1013,
+         "y": 508,
+         "w": 50,
+         "h": 15,
+         "text": "9:56 PM",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "more-for-onboarding-mike--more-for-keystone-compad",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 1073,
+         "y": 501,
+         "w": 35,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "⋯",
+         "title": "More for Keystone Compadres"
+        }
+       },
+       {
+        "id": "more-for-onboarding-mike--invite-someone-to-soma",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 333,
+         "y": 561,
+         "w": 208,
+         "h": 40,
+         "border": "rgb(67, 54, 94)",
+         "radius": 10,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "weight": 550,
+         "align": "center",
+         "text": "+ Invite someone to SOMA"
+        }
+       },
+       {
+        "id": "more-for-onboarding-mike--joining-someone-else-s",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 333,
+         "y": 616,
+         "w": 611,
+         "h": 15,
+         "text": "Joining someone else's room? Open the link they sent you. New here? ·",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "more-for-onboarding-mike--connect-your-ai-in-onboa",
+        "type": "shape",
+        "props": {
+         "role": "link",
+         "x": 751,
+         "y": 616,
+         "w": 182,
+         "h": 15,
+         "color": "rgb(255, 122, 182)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "text": "Connect your AI in Onboarding",
+         "href": "http://127.0.0.1:8899/onboarding/soma-rooms"
+        }
+       },
+       {
+        "id": "more-for-onboarding-mike--community-room",
+        "type": "shape",
+        "props": {
+         "role": "link",
+         "x": 944,
+         "y": 616,
+         "w": 102,
+         "h": 15,
+         "color": "rgb(255, 122, 182)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "text": "Community room",
+         "href": "http://127.0.0.1:8899/community/soma-rooms/community"
+        }
+       },
+       {
+        "id": "more-for-onboarding-mike--feedback-under-construct",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 16,
+         "y": 784,
+         "w": 32,
+         "h": 32,
+         "bg": "rgb(31, 36, 48)",
+         "border": "rgba(255, 255, 255, 0.15)",
+         "radius": 999,
+         "shadow": true,
+         "color": "rgb(245, 245, 245)",
+         "font": "Arial",
+         "size": 14,
+         "weight": 600,
+         "align": "center",
+         "text": "Feedback",
+         "title": "Feedback — under construction, tell us what to change"
+        }
+       }
+      ]
+     },
+     {
+      "id": "layer-select-second-breakfast-",
+      "type": "layer",
+      "when": "view=select-second-breakfast-",
+      "props": {},
+      "children": [
+       {
+        "id": "select-second-breakfast---sort-rooms",
+        "type": "shape",
+        "props": {
+         "role": "select",
+         "x": 779,
+         "y": 203,
+         "w": 143,
+         "h": 38,
+         "bg": "rgb(35, 26, 53)",
+         "border": "rgb(51, 40, 74)",
+         "radius": 10,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "text": "Latest activity",
+         "options": [
+          "Latest activity",
+          "Last used by me",
+          "Name"
+         ],
+         "title": "Sort rooms"
+        }
+       },
+       {
+        "id": "select-second-breakfast---bulk-bar",
+        "type": "shape",
+        "props": {
+         "role": "panel",
+         "x": 333,
+         "y": 290,
+         "w": 774,
+         "h": 48,
+         "bg": "rgb(35, 26, 53)",
+         "border": "rgb(51, 40, 74)",
+         "radius": 10,
+         "shadow": true
+        }
+       },
+       {
+        "id": "select-second-breakfast---1-selected",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 374,
+         "y": 306,
+         "w": 61,
+         "h": 15,
+         "text": "1 selected",
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 700
+        }
+       },
+       {
+        "id": "select-second-breakfast---pin",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 789,
+         "y": 299,
+         "w": 41,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Pin"
+        }
+       },
+       {
+        "id": "select-second-breakfast---hide",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 835,
+         "y": 299,
+         "w": 50,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Hide"
+        }
+       },
+       {
+        "id": "select-second-breakfast---archive",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 891,
+         "y": 299,
+         "w": 68,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Archive"
+        }
+       },
+       {
+        "id": "select-second-breakfast---delete",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 965,
+         "y": 299,
+         "w": 72,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(240, 92, 92)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Delete…"
+        }
+       },
+       {
+        "id": "select-second-breakfast---clear",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 1042,
+         "y": 299,
+         "w": 54,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Clear"
+        }
+       }
+      ]
+     },
+     {
+      "id": "layer-pin-to-top-2",
+      "type": "layer",
+      "when": "view=pin-to-top-2",
+      "props": {},
+      "children": [
+       {
+        "id": "pin-to-top-2--pinned-1",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 563,
+         "y": 254,
+         "w": 76,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Pinned 1"
+        }
+       },
+       {
+        "id": "pin-to-top-2--second-breakfast-club",
+        "type": "shape",
+        "props": {
+         "role": "link",
+         "x": 401,
+         "y": 355,
+         "w": 152,
+         "h": 17,
+         "color": "rgb(255, 122, 182)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "text": "Second Breakfast Club",
+         "href": "http://127.0.0.1:8899/room.html?app=soma-rooms&soma-room=c3ip44tadk"
+        }
+       },
+       {
+        "id": "pin-to-top-2--onboarding-mike",
+        "type": "shape",
+        "props": {
+         "role": "link",
+         "x": 401,
+         "y": 416,
+         "w": 121,
+         "h": 17,
+         "color": "rgb(255, 122, 182)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "text": "Onboarding · Mike",
+         "href": "http://127.0.0.1:8899/room.html?app=soma-rooms&soma-room=8uhy4hbk6p"
+        }
+       }
+      ]
+     },
+     {
+      "id": "layer-more-for-second-breakfas",
+      "type": "layer",
+      "when": "view=more-for-second-breakfas",
+      "props": {
+       "scrim": "rgb(14, 16, 20)"
+      },
+      "children": [
+       {
+        "id": "more-for-second-breakfas--soma-rooms",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 16,
+         "y": 17,
+         "w": 125,
+         "h": 22,
+         "text": "SOMA Rooms",
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "weight": 650
+        }
+       },
+       {
+        "id": "more-for-second-breakfas--dock-beside-the-page",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 1392,
+         "y": 12,
+         "w": 32,
+         "h": 32,
+         "radius": 8,
+         "color": "rgb(164, 156, 179)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "weight": 550,
+         "align": "center",
+         "text": "Dock beside the page",
+         "title": "Dock beside the page"
+        }
+       },
+       {
+        "id": "more-for-second-breakfas--card",
+        "type": "shape",
+        "props": {
+         "role": "panel",
+         "x": 310,
+         "y": 159,
+         "w": 820,
+         "h": 497,
+         "bg": "rgb(26, 19, 40)",
+         "border": "rgb(51, 40, 74)",
+         "radius": 14
+        }
+       },
+       {
+        "id": "more-for-second-breakfas--my-rooms",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 333,
+         "y": 190,
+         "w": 105,
+         "h": 26,
+         "text": "My rooms",
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 22,
+         "weight": 650
+        }
+       },
+       {
+        "id": "more-for-second-breakfas--search-my-rooms",
+        "type": "shape",
+        "props": {
+         "role": "input",
+         "x": 524,
+         "y": 182,
+         "w": 246,
+         "h": 42,
+         "bg": "rgb(18, 13, 28)",
+         "border": "rgb(67, 54, 94)",
+         "radius": 10,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "text": "",
+         "placeholder": "Search rooms and tags",
+         "title": "Search my rooms"
+        }
+       },
+       {
+        "id": "more-for-second-breakfas--sort-rooms",
+        "type": "shape",
+        "props": {
+         "role": "select",
+         "x": 779,
+         "y": 184,
+         "w": 143,
+         "h": 38,
+         "bg": "rgb(35, 26, 53)",
+         "border": "rgb(51, 40, 74)",
+         "radius": 10,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "text": "Latest activity",
+         "options": [
+          "Latest activity",
+          "Last used by me",
+          "Name"
+         ],
+         "title": "Sort rooms"
+        }
+       },
+       {
+        "id": "more-for-second-breakfas--check",
+        "type": "shape",
+        "props": {
+         "role": "check",
+         "x": 936,
+         "y": 197,
+         "w": 13,
+         "h": 13,
+         "color": "rgb(255, 255, 255)",
+         "font": "Arial",
+         "size": 13,
+         "checked": false
+        }
+       },
+       {
+        "id": "more-for-second-breakfas--all-studios",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 960,
+         "y": 195,
+         "w": 64,
+         "h": 16,
+         "text": "All studios",
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "more-for-second-breakfas--new",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 1034,
+         "y": 183,
+         "w": 73,
+         "h": 40,
+         "bg": "rgb(255, 122, 182)",
+         "radius": 10,
+         "color": "rgb(22, 9, 31)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "weight": 550,
+         "align": "center",
+         "text": "+ New"
+        }
+       },
+       {
+        "id": "more-for-second-breakfas--all-3",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 333,
+         "y": 235,
+         "w": 53,
+         "h": 30,
+         "bg": "rgb(255, 122, 182)",
+         "radius": 8,
+         "color": "rgb(22, 9, 31)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "All 3"
+        }
+       },
+       {
+        "id": "more-for-second-breakfas--owned-3",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 392,
+         "y": 235,
+         "w": 80,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Owned 3"
+        }
+       },
+       {
+        "id": "more-for-second-breakfas--invited-0",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 478,
+         "y": 235,
+         "w": 78,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Invited 0"
+        }
+       },
+       {
+        "id": "more-for-second-breakfas--select-all-shown",
+        "type": "shape",
+        "props": {
+         "role": "check",
+         "x": 348,
+         "y": 288,
+         "w": 13,
+         "h": 13,
+         "color": "rgb(255, 255, 255)",
+         "font": "Arial",
+         "size": 13,
+         "checked": false,
+         "title": "Select all shown"
+        }
+       },
+       {
+        "id": "more-for-second-breakfas--check-rooms-to",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 374,
+         "y": 287,
+         "w": 350,
+         "h": 15,
+         "text": "Check rooms to pin, hide, archive or delete several at once.",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "more-for-second-breakfas--select-onboarding-mike",
+        "type": "shape",
+        "props": {
+         "role": "check",
+         "x": 336,
+         "y": 346,
+         "w": 18,
+         "h": 18,
+         "color": "rgb(255, 255, 255)",
+         "font": "Arial",
+         "size": 13,
+         "checked": false,
+         "title": "Select Onboarding · Mike"
+        }
+       },
+       {
+        "id": "more-for-second-breakfas--pin-to-top",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 367,
+         "y": 342,
+         "w": 24,
+         "h": 26,
+         "radius": 10,
+         "color": "rgb(51, 40, 74)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 15,
+         "weight": 550,
+         "align": "center",
+         "text": "★",
+         "title": "Pin to top"
+        }
+       },
+       {
+        "id": "more-for-second-breakfas--onboarding-mike",
+        "type": "shape",
+        "props": {
+         "role": "link",
+         "x": 401,
+         "y": 336,
+         "w": 121,
+         "h": 17,
+         "color": "rgb(255, 122, 182)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "text": "Onboarding · Mike",
+         "href": "http://127.0.0.1:8899/room.html?app=soma-rooms&soma-room=3kduvkvpzt"
+        }
+       },
+       {
+        "id": "more-for-second-breakfas--yours",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 401,
+         "y": 358,
+         "w": 33,
+         "h": 15,
+         "text": "yours",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "more-for-second-breakfas--9-56-pm",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 1013,
+         "y": 347,
+         "w": 50,
+         "h": 15,
+         "text": "9:56 PM",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "more-for-second-breakfas--more-for-onboarding-mike",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 1073,
+         "y": 340,
+         "w": 35,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "⋯",
+         "title": "More for Onboarding · Mike"
+        }
+       },
+       {
+        "id": "more-for-second-breakfas--my-room",
+        "type": "shape",
+        "props": {
+         "role": "panel",
+         "x": 333,
+         "y": 385,
+         "w": 774,
+         "h": 100,
+         "border": "rgb(51, 40, 74)"
+        }
+       },
+       {
+        "id": "more-for-second-breakfas--select-second-breakfast-",
+        "type": "shape",
+        "props": {
+         "role": "check",
+         "x": 336,
+         "y": 408,
+         "w": 18,
+         "h": 18,
+         "color": "rgb(255, 255, 255)",
+         "font": "Arial",
+         "size": 13,
+         "checked": false,
+         "title": "Select Second Breakfast Club"
+        }
+       },
+       {
+        "id": "more-for-second-breakfas--pin-to-top-2",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 367,
+         "y": 404,
+         "w": 24,
+         "h": 26,
+         "radius": 10,
+         "color": "rgb(51, 40, 74)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 15,
+         "weight": 550,
+         "align": "center",
+         "text": "★",
+         "title": "Pin to top"
+        }
+       },
+       {
+        "id": "more-for-second-breakfas--second-breakfast-club",
+        "type": "shape",
+        "props": {
+         "role": "link",
+         "x": 401,
+         "y": 397,
+         "w": 152,
+         "h": 17,
+         "color": "rgb(255, 122, 182)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "text": "Second Breakfast Club",
+         "href": "http://127.0.0.1:8899/room.html?app=soma-rooms&soma-room=vext6srjc9"
+        }
+       },
+       {
+        "id": "more-for-second-breakfas--yours-2",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 401,
+         "y": 420,
+         "w": 33,
+         "h": 15,
+         "text": "yours",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "more-for-second-breakfas--9-56-pm-2",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 1013,
+         "y": 409,
+         "w": 50,
+         "h": 15,
+         "text": "9:56 PM",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "more-for-second-breakfas--more-for-second-breakfas",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 1073,
+         "y": 402,
+         "w": 35,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "⋯",
+         "title": "More for Second Breakfast Club"
+        }
+       },
+       {
+        "id": "more-for-second-breakfas--pin-to-top-3",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 363,
+         "y": 445,
+         "w": 78,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Pin to top"
+        }
+       },
+       {
+        "id": "more-for-second-breakfas--tags",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 447,
+         "y": 445,
+         "w": 62,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Tags…"
+        }
+       },
+       {
+        "id": "more-for-second-breakfas--hide-from-my-list",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 516,
+         "y": 445,
+         "w": 123,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Hide from my list"
+        }
+       },
+       {
+        "id": "more-for-second-breakfas--archive-room",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 645,
+         "y": 445,
+         "w": 102,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Archive room"
+        }
+       },
+       {
+        "id": "more-for-second-breakfas--delete-room",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 752,
+         "y": 445,
+         "w": 106,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(240, 92, 92)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Delete room…"
+        }
+       },
+       {
+        "id": "more-for-second-breakfas--my-room-2",
+        "type": "shape",
+        "props": {
+         "role": "panel",
+         "x": 333,
+         "y": 485,
+         "w": 774,
+         "h": 62,
+         "border": "rgb(51, 40, 74)"
+        }
+       },
+       {
+        "id": "more-for-second-breakfas--select-keystone-compadre",
+        "type": "shape",
+        "props": {
+         "role": "check",
+         "x": 336,
+         "y": 507,
+         "w": 18,
+         "h": 18,
+         "color": "rgb(255, 255, 255)",
+         "font": "Arial",
+         "size": 13,
+         "checked": false,
+         "title": "Select Keystone Compadres"
+        }
+       },
+       {
+        "id": "more-for-second-breakfas--pin-to-top-4",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 367,
+         "y": 504,
+         "w": 24,
+         "h": 26,
+         "radius": 10,
+         "color": "rgb(51, 40, 74)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 15,
+         "weight": 550,
+         "align": "center",
+         "text": "★",
+         "title": "Pin to top"
+        }
+       },
+       {
+        "id": "more-for-second-breakfas--keystone-compadres",
+        "type": "shape",
+        "props": {
+         "role": "link",
+         "x": 401,
+         "y": 497,
+         "w": 142,
+         "h": 17,
+         "color": "rgb(255, 122, 182)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "text": "Keystone Compadres",
+         "href": "http://127.0.0.1:8899/room.html?app=soma-rooms&soma-room=6u7wmdumnm"
+        }
+       },
+       {
+        "id": "more-for-second-breakfas--yours-3",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 401,
+         "y": 519,
+         "w": 33,
+         "h": 15,
+         "text": "yours",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "more-for-second-breakfas--9-56-pm-3",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 1013,
+         "y": 508,
+         "w": 50,
+         "h": 15,
+         "text": "9:56 PM",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "more-for-second-breakfas--more-for-keystone-compad",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 1073,
+         "y": 501,
+         "w": 35,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "⋯",
+         "title": "More for Keystone Compadres"
+        }
+       },
+       {
+        "id": "more-for-second-breakfas--invite-someone-to-soma",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 333,
+         "y": 561,
+         "w": 208,
+         "h": 40,
+         "border": "rgb(67, 54, 94)",
+         "radius": 10,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "weight": 550,
+         "align": "center",
+         "text": "+ Invite someone to SOMA"
+        }
+       },
+       {
+        "id": "more-for-second-breakfas--joining-someone-else-s",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 333,
+         "y": 616,
+         "w": 611,
+         "h": 15,
+         "text": "Joining someone else's room? Open the link they sent you. New here? ·",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "more-for-second-breakfas--connect-your-ai-in-onboa",
+        "type": "shape",
+        "props": {
+         "role": "link",
+         "x": 751,
+         "y": 616,
+         "w": 182,
+         "h": 15,
+         "color": "rgb(255, 122, 182)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "text": "Connect your AI in Onboarding",
+         "href": "http://127.0.0.1:8899/onboarding/soma-rooms"
+        }
+       },
+       {
+        "id": "more-for-second-breakfas--community-room",
+        "type": "shape",
+        "props": {
+         "role": "link",
+         "x": 944,
+         "y": 616,
+         "w": 102,
+         "h": 15,
+         "color": "rgb(255, 122, 182)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "text": "Community room",
+         "href": "http://127.0.0.1:8899/community/soma-rooms/community"
+        }
+       },
+       {
+        "id": "more-for-second-breakfas--feedback-under-construct",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 16,
+         "y": 784,
+         "w": 32,
+         "h": 32,
+         "bg": "rgb(31, 36, 48)",
+         "border": "rgba(255, 255, 255, 0.15)",
+         "radius": 999,
+         "shadow": true,
+         "color": "rgb(245, 245, 245)",
+         "font": "Arial",
+         "size": 14,
+         "weight": 600,
+         "align": "center",
+         "text": "Feedback",
+         "title": "Feedback — under construction, tell us what to change"
+        }
+       }
+      ]
+     },
+     {
+      "id": "layer-select-keystone-compadre",
+      "type": "layer",
+      "when": "view=select-keystone-compadre",
+      "props": {},
+      "children": [
+       {
+        "id": "select-keystone-compadre--sort-rooms",
+        "type": "shape",
+        "props": {
+         "role": "select",
+         "x": 779,
+         "y": 203,
+         "w": 143,
+         "h": 38,
+         "bg": "rgb(35, 26, 53)",
+         "border": "rgb(51, 40, 74)",
+         "radius": 10,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "text": "Latest activity",
+         "options": [
+          "Latest activity",
+          "Last used by me",
+          "Name"
+         ],
+         "title": "Sort rooms"
+        }
+       },
+       {
+        "id": "select-keystone-compadre--bulk-bar",
+        "type": "shape",
+        "props": {
+         "role": "panel",
+         "x": 333,
+         "y": 290,
+         "w": 774,
+         "h": 48,
+         "bg": "rgb(35, 26, 53)",
+         "border": "rgb(51, 40, 74)",
+         "radius": 10,
+         "shadow": true
+        }
+       },
+       {
+        "id": "select-keystone-compadre--1-selected",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 374,
+         "y": 306,
+         "w": 61,
+         "h": 15,
+         "text": "1 selected",
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 700
+        }
+       },
+       {
+        "id": "select-keystone-compadre--pin",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 789,
+         "y": 299,
+         "w": 41,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Pin"
+        }
+       },
+       {
+        "id": "select-keystone-compadre--hide",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 835,
+         "y": 299,
+         "w": 50,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Hide"
+        }
+       },
+       {
+        "id": "select-keystone-compadre--archive",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 891,
+         "y": 299,
+         "w": 68,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Archive"
+        }
+       },
+       {
+        "id": "select-keystone-compadre--delete",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 965,
+         "y": 299,
+         "w": 72,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(240, 92, 92)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Delete…"
+        }
+       },
+       {
+        "id": "select-keystone-compadre--clear",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 1042,
+         "y": 299,
+         "w": 54,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Clear"
+        }
+       }
+      ]
+     },
+     {
+      "id": "layer-pin-to-top-3",
+      "type": "layer",
+      "when": "view=pin-to-top-3",
+      "props": {},
+      "children": [
+       {
+        "id": "pin-to-top-3--pinned-1",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 563,
+         "y": 254,
+         "w": 76,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Pinned 1"
+        }
+       },
+       {
+        "id": "pin-to-top-3--keystone-compadres",
+        "type": "shape",
+        "props": {
+         "role": "link",
+         "x": 401,
+         "y": 355,
+         "w": 142,
+         "h": 17,
+         "color": "rgb(255, 122, 182)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "text": "Keystone Compadres",
+         "href": "http://127.0.0.1:8899/room.html?app=soma-rooms&soma-room=uubtzemfxq"
+        }
+       },
+       {
+        "id": "pin-to-top-3--onboarding-mike",
+        "type": "shape",
+        "props": {
+         "role": "link",
+         "x": 401,
+         "y": 416,
+         "w": 121,
+         "h": 17,
+         "color": "rgb(255, 122, 182)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "text": "Onboarding · Mike",
+         "href": "http://127.0.0.1:8899/room.html?app=soma-rooms&soma-room=r45hgiccda"
+        }
+       },
+       {
+        "id": "pin-to-top-3--second-breakfast-club",
+        "type": "shape",
+        "props": {
+         "role": "link",
+         "x": 401,
+         "y": 478,
+         "w": 152,
+         "h": 17,
+         "color": "rgb(255, 122, 182)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "text": "Second Breakfast Club",
+         "href": "http://127.0.0.1:8899/room.html?app=soma-rooms&soma-room=gnqxu9yp5m"
+        }
+       }
+      ]
+     },
+     {
+      "id": "layer-more-for-keystone-compad",
+      "type": "layer",
+      "when": "view=more-for-keystone-compad",
+      "props": {
+       "scrim": "rgb(14, 16, 20)"
+      },
+      "children": [
+       {
+        "id": "more-for-keystone-compad--soma-rooms",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 16,
+         "y": 17,
+         "w": 125,
+         "h": 22,
+         "text": "SOMA Rooms",
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "weight": 650
+        }
+       },
+       {
+        "id": "more-for-keystone-compad--dock-beside-the-page",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 1392,
+         "y": 12,
+         "w": 32,
+         "h": 32,
+         "radius": 8,
+         "color": "rgb(164, 156, 179)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "weight": 550,
+         "align": "center",
+         "text": "Dock beside the page",
+         "title": "Dock beside the page"
+        }
+       },
+       {
+        "id": "more-for-keystone-compad--card",
+        "type": "shape",
+        "props": {
+         "role": "panel",
+         "x": 310,
+         "y": 159,
+         "w": 820,
+         "h": 497,
+         "bg": "rgb(26, 19, 40)",
+         "border": "rgb(51, 40, 74)",
+         "radius": 14
+        }
+       },
+       {
+        "id": "more-for-keystone-compad--my-rooms",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 333,
+         "y": 190,
+         "w": 105,
+         "h": 26,
+         "text": "My rooms",
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 22,
+         "weight": 650
+        }
+       },
+       {
+        "id": "more-for-keystone-compad--search-my-rooms",
+        "type": "shape",
+        "props": {
+         "role": "input",
+         "x": 524,
+         "y": 182,
+         "w": 246,
+         "h": 42,
+         "bg": "rgb(18, 13, 28)",
+         "border": "rgb(67, 54, 94)",
+         "radius": 10,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "text": "",
+         "placeholder": "Search rooms and tags",
+         "title": "Search my rooms"
+        }
+       },
+       {
+        "id": "more-for-keystone-compad--sort-rooms",
+        "type": "shape",
+        "props": {
+         "role": "select",
+         "x": 779,
+         "y": 184,
+         "w": 143,
+         "h": 38,
+         "bg": "rgb(35, 26, 53)",
+         "border": "rgb(51, 40, 74)",
+         "radius": 10,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "text": "Latest activity",
+         "options": [
+          "Latest activity",
+          "Last used by me",
+          "Name"
+         ],
+         "title": "Sort rooms"
+        }
+       },
+       {
+        "id": "more-for-keystone-compad--check",
+        "type": "shape",
+        "props": {
+         "role": "check",
+         "x": 936,
+         "y": 197,
+         "w": 13,
+         "h": 13,
+         "color": "rgb(255, 255, 255)",
+         "font": "Arial",
+         "size": 13,
+         "checked": false
+        }
+       },
+       {
+        "id": "more-for-keystone-compad--all-studios",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 960,
+         "y": 195,
+         "w": 64,
+         "h": 16,
+         "text": "All studios",
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "more-for-keystone-compad--new",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 1034,
+         "y": 183,
+         "w": 73,
+         "h": 40,
+         "bg": "rgb(255, 122, 182)",
+         "radius": 10,
+         "color": "rgb(22, 9, 31)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "weight": 550,
+         "align": "center",
+         "text": "+ New"
+        }
+       },
+       {
+        "id": "more-for-keystone-compad--all-3",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 333,
+         "y": 235,
+         "w": 53,
+         "h": 30,
+         "bg": "rgb(255, 122, 182)",
+         "radius": 8,
+         "color": "rgb(22, 9, 31)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "All 3"
+        }
+       },
+       {
+        "id": "more-for-keystone-compad--owned-3",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 392,
+         "y": 235,
+         "w": 80,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Owned 3"
+        }
+       },
+       {
+        "id": "more-for-keystone-compad--invited-0",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 478,
+         "y": 235,
+         "w": 78,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Invited 0"
+        }
+       },
+       {
+        "id": "more-for-keystone-compad--select-all-shown",
+        "type": "shape",
+        "props": {
+         "role": "check",
+         "x": 348,
+         "y": 288,
+         "w": 13,
+         "h": 13,
+         "color": "rgb(255, 255, 255)",
+         "font": "Arial",
+         "size": 13,
+         "checked": false,
+         "title": "Select all shown"
+        }
+       },
+       {
+        "id": "more-for-keystone-compad--check-rooms-to",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 374,
+         "y": 287,
+         "w": 350,
+         "h": 15,
+         "text": "Check rooms to pin, hide, archive or delete several at once.",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "more-for-keystone-compad--select-onboarding-mike",
+        "type": "shape",
+        "props": {
+         "role": "check",
+         "x": 336,
+         "y": 346,
+         "w": 18,
+         "h": 18,
+         "color": "rgb(255, 255, 255)",
+         "font": "Arial",
+         "size": 13,
+         "checked": false,
+         "title": "Select Onboarding · Mike"
+        }
+       },
+       {
+        "id": "more-for-keystone-compad--pin-to-top",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 367,
+         "y": 342,
+         "w": 24,
+         "h": 26,
+         "radius": 10,
+         "color": "rgb(51, 40, 74)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 15,
+         "weight": 550,
+         "align": "center",
+         "text": "★",
+         "title": "Pin to top"
+        }
+       },
+       {
+        "id": "more-for-keystone-compad--onboarding-mike",
+        "type": "shape",
+        "props": {
+         "role": "link",
+         "x": 401,
+         "y": 336,
+         "w": 121,
+         "h": 17,
+         "color": "rgb(255, 122, 182)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "text": "Onboarding · Mike",
+         "href": "http://127.0.0.1:8899/room.html?app=soma-rooms&soma-room=ufbgjsm9y9"
+        }
+       },
+       {
+        "id": "more-for-keystone-compad--yours",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 401,
+         "y": 358,
+         "w": 33,
+         "h": 15,
+         "text": "yours",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "more-for-keystone-compad--9-56-pm",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 1013,
+         "y": 347,
+         "w": 50,
+         "h": 15,
+         "text": "9:56 PM",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "more-for-keystone-compad--more-for-onboarding-mike",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 1073,
+         "y": 340,
+         "w": 35,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "⋯",
+         "title": "More for Onboarding · Mike"
+        }
+       },
+       {
+        "id": "more-for-keystone-compad--my-room",
+        "type": "shape",
+        "props": {
+         "role": "panel",
+         "x": 333,
+         "y": 385,
+         "w": 774,
+         "h": 62,
+         "border": "rgb(51, 40, 74)"
+        }
+       },
+       {
+        "id": "more-for-keystone-compad--select-second-breakfast-",
+        "type": "shape",
+        "props": {
+         "role": "check",
+         "x": 336,
+         "y": 408,
+         "w": 18,
+         "h": 18,
+         "color": "rgb(255, 255, 255)",
+         "font": "Arial",
+         "size": 13,
+         "checked": false,
+         "title": "Select Second Breakfast Club"
+        }
+       },
+       {
+        "id": "more-for-keystone-compad--pin-to-top-2",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 367,
+         "y": 404,
+         "w": 24,
+         "h": 26,
+         "radius": 10,
+         "color": "rgb(51, 40, 74)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 15,
+         "weight": 550,
+         "align": "center",
+         "text": "★",
+         "title": "Pin to top"
+        }
+       },
+       {
+        "id": "more-for-keystone-compad--second-breakfast-club",
+        "type": "shape",
+        "props": {
+         "role": "link",
+         "x": 401,
+         "y": 397,
+         "w": 152,
+         "h": 17,
+         "color": "rgb(255, 122, 182)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "text": "Second Breakfast Club",
+         "href": "http://127.0.0.1:8899/room.html?app=soma-rooms&soma-room=zvss66s67h"
+        }
+       },
+       {
+        "id": "more-for-keystone-compad--yours-2",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 401,
+         "y": 420,
+         "w": 33,
+         "h": 15,
+         "text": "yours",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "more-for-keystone-compad--9-56-pm-2",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 1013,
+         "y": 409,
+         "w": 50,
+         "h": 15,
+         "text": "9:56 PM",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "more-for-keystone-compad--more-for-second-breakfas",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 1073,
+         "y": 402,
+         "w": 35,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "⋯",
+         "title": "More for Second Breakfast Club"
+        }
+       },
+       {
+        "id": "more-for-keystone-compad--my-room-2",
+        "type": "shape",
+        "props": {
+         "role": "panel",
+         "x": 333,
+         "y": 447,
+         "w": 774,
+         "h": 100,
+         "border": "rgb(51, 40, 74)"
+        }
+       },
+       {
+        "id": "more-for-keystone-compad--select-keystone-compadre",
+        "type": "shape",
+        "props": {
+         "role": "check",
+         "x": 336,
+         "y": 469,
+         "w": 18,
+         "h": 18,
+         "color": "rgb(255, 255, 255)",
+         "font": "Arial",
+         "size": 13,
+         "checked": false,
+         "title": "Select Keystone Compadres"
+        }
+       },
+       {
+        "id": "more-for-keystone-compad--pin-to-top-3",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 367,
+         "y": 465,
+         "w": 24,
+         "h": 26,
+         "radius": 10,
+         "color": "rgb(51, 40, 74)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 15,
+         "weight": 550,
+         "align": "center",
+         "text": "★",
+         "title": "Pin to top"
+        }
+       },
+       {
+        "id": "more-for-keystone-compad--keystone-compadres",
+        "type": "shape",
+        "props": {
+         "role": "link",
+         "x": 401,
+         "y": 459,
+         "w": 142,
+         "h": 17,
+         "color": "rgb(255, 122, 182)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "text": "Keystone Compadres",
+         "href": "http://127.0.0.1:8899/room.html?app=soma-rooms&soma-room=x3cap99r97"
+        }
+       },
+       {
+        "id": "more-for-keystone-compad--yours-3",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 401,
+         "y": 481,
+         "w": 33,
+         "h": 15,
+         "text": "yours",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "more-for-keystone-compad--9-56-pm-3",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 1013,
+         "y": 470,
+         "w": 50,
+         "h": 15,
+         "text": "9:56 PM",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "more-for-keystone-compad--more-for-keystone-compad",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 1073,
+         "y": 463,
+         "w": 35,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "⋯",
+         "title": "More for Keystone Compadres"
+        }
+       },
+       {
+        "id": "more-for-keystone-compad--pin-to-top-4",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 363,
+         "y": 507,
+         "w": 78,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Pin to top"
+        }
+       },
+       {
+        "id": "more-for-keystone-compad--tags",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 447,
+         "y": 507,
+         "w": 62,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Tags…"
+        }
+       },
+       {
+        "id": "more-for-keystone-compad--hide-from-my-list",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 516,
+         "y": 507,
+         "w": 123,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Hide from my list"
+        }
+       },
+       {
+        "id": "more-for-keystone-compad--archive-room",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 645,
+         "y": 507,
+         "w": 102,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Archive room"
+        }
+       },
+       {
+        "id": "more-for-keystone-compad--delete-room",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 752,
+         "y": 507,
+         "w": 106,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(240, 92, 92)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Delete room…"
+        }
+       },
+       {
+        "id": "more-for-keystone-compad--invite-someone-to-soma",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 333,
+         "y": 561,
+         "w": 208,
+         "h": 40,
+         "border": "rgb(67, 54, 94)",
+         "radius": 10,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "weight": 550,
+         "align": "center",
+         "text": "+ Invite someone to SOMA"
+        }
+       },
+       {
+        "id": "more-for-keystone-compad--joining-someone-else-s",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 333,
+         "y": 616,
+         "w": 611,
+         "h": 15,
+         "text": "Joining someone else's room? Open the link they sent you. New here? ·",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "more-for-keystone-compad--connect-your-ai-in-onboa",
+        "type": "shape",
+        "props": {
+         "role": "link",
+         "x": 751,
+         "y": 616,
+         "w": 182,
+         "h": 15,
+         "color": "rgb(255, 122, 182)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "text": "Connect your AI in Onboarding",
+         "href": "http://127.0.0.1:8899/onboarding/soma-rooms"
+        }
+       },
+       {
+        "id": "more-for-keystone-compad--community-room",
+        "type": "shape",
+        "props": {
+         "role": "link",
+         "x": 944,
+         "y": 616,
+         "w": 102,
+         "h": 15,
+         "color": "rgb(255, 122, 182)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "text": "Community room",
+         "href": "http://127.0.0.1:8899/community/soma-rooms/community"
+        }
+       },
+       {
+        "id": "more-for-keystone-compad--feedback-under-construct",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 16,
+         "y": 784,
+         "w": 32,
+         "h": 32,
+         "bg": "rgb(31, 36, 48)",
+         "border": "rgba(255, 255, 255, 0.15)",
+         "radius": 999,
+         "shadow": true,
+         "color": "rgb(245, 245, 245)",
+         "font": "Arial",
+         "size": 14,
+         "weight": 600,
+         "align": "center",
+         "text": "Feedback",
+         "title": "Feedback — under construction, tell us what to change"
+        }
+       }
+      ]
+     },
+     {
+      "id": "layer-invite-someone-to-soma",
+      "type": "layer",
+      "when": "view=invite-someone-to-soma",
+      "props": {
+       "scrim": "rgb(14, 16, 20)"
+      },
+      "children": [
+       {
+        "id": "invite-someone-to-soma--soma-rooms",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 16,
+         "y": 17,
+         "w": 125,
+         "h": 22,
+         "text": "SOMA Rooms",
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "weight": 650
+        }
+       },
+       {
+        "id": "invite-someone-to-soma--dock-beside-the-page",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 1392,
+         "y": 12,
+         "w": 32,
+         "h": 32,
+         "radius": 8,
+         "color": "rgb(164, 156, 179)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "weight": 550,
+         "align": "center",
+         "text": "Dock beside the page",
+         "title": "Dock beside the page"
+        }
+       },
+       {
+        "id": "invite-someone-to-soma--card",
+        "type": "shape",
+        "props": {
+         "role": "panel",
+         "x": 310,
+         "y": 64,
+         "w": 820,
+         "h": 700,
+         "bg": "rgb(26, 19, 40)",
+         "border": "rgb(51, 40, 74)",
+         "radius": 14
+        }
+       },
+       {
+        "id": "invite-someone-to-soma--my-rooms",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 333,
+         "y": 94,
+         "w": 105,
+         "h": 26,
+         "text": "My rooms",
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 22,
+         "weight": 650
+        }
+       },
+       {
+        "id": "invite-someone-to-soma--search-my-rooms",
+        "type": "shape",
+        "props": {
+         "role": "input",
+         "x": 524,
+         "y": 87,
+         "w": 246,
+         "h": 42,
+         "bg": "rgb(18, 13, 28)",
+         "border": "rgb(67, 54, 94)",
+         "radius": 10,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "text": "",
+         "placeholder": "Search rooms and tags",
+         "title": "Search my rooms"
+        }
+       },
+       {
+        "id": "invite-someone-to-soma--sort-rooms",
+        "type": "shape",
+        "props": {
+         "role": "select",
+         "x": 779,
+         "y": 89,
+         "w": 143,
+         "h": 38,
+         "bg": "rgb(35, 26, 53)",
+         "border": "rgb(51, 40, 74)",
+         "radius": 10,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "text": "Latest activity",
+         "options": [
+          "Latest activity",
+          "Last used by me",
+          "Name"
+         ],
+         "title": "Sort rooms"
+        }
+       },
+       {
+        "id": "invite-someone-to-soma--check",
+        "type": "shape",
+        "props": {
+         "role": "check",
+         "x": 936,
+         "y": 102,
+         "w": 13,
+         "h": 13,
+         "color": "rgb(255, 255, 255)",
+         "font": "Arial",
+         "size": 13,
+         "checked": false
+        }
+       },
+       {
+        "id": "invite-someone-to-soma--all-studios",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 960,
+         "y": 100,
+         "w": 64,
+         "h": 16,
+         "text": "All studios",
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "invite-someone-to-soma--new",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 1034,
+         "y": 88,
+         "w": 73,
+         "h": 40,
+         "bg": "rgb(255, 122, 182)",
+         "radius": 10,
+         "color": "rgb(22, 9, 31)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "weight": 550,
+         "align": "center",
+         "text": "+ New"
+        }
+       },
+       {
+        "id": "invite-someone-to-soma--all-3",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 333,
+         "y": 139,
+         "w": 53,
+         "h": 30,
+         "bg": "rgb(255, 122, 182)",
+         "radius": 8,
+         "color": "rgb(22, 9, 31)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "All 3"
+        }
+       },
+       {
+        "id": "invite-someone-to-soma--owned-3",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 392,
+         "y": 139,
+         "w": 80,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Owned 3"
+        }
+       },
+       {
+        "id": "invite-someone-to-soma--invited-0",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 478,
+         "y": 139,
+         "w": 78,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "Invited 0"
+        }
+       },
+       {
+        "id": "invite-someone-to-soma--select-all-shown",
+        "type": "shape",
+        "props": {
+         "role": "check",
+         "x": 348,
+         "y": 193,
+         "w": 13,
+         "h": 13,
+         "color": "rgb(255, 255, 255)",
+         "font": "Arial",
+         "size": 13,
+         "checked": false,
+         "title": "Select all shown"
+        }
+       },
+       {
+        "id": "invite-someone-to-soma--check-rooms-to",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 374,
+         "y": 191,
+         "w": 350,
+         "h": 15,
+         "text": "Check rooms to pin, hide, archive or delete several at once.",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "invite-someone-to-soma--select-second-breakfast-",
+        "type": "shape",
+        "props": {
+         "role": "check",
+         "x": 336,
+         "y": 251,
+         "w": 18,
+         "h": 18,
+         "color": "rgb(255, 255, 255)",
+         "font": "Arial",
+         "size": 13,
+         "checked": false,
+         "title": "Select Second Breakfast Club"
+        }
+       },
+       {
+        "id": "invite-someone-to-soma--pin-to-top",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 367,
+         "y": 247,
+         "w": 24,
+         "h": 26,
+         "radius": 10,
+         "color": "rgb(51, 40, 74)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 15,
+         "weight": 550,
+         "align": "center",
+         "text": "★",
+         "title": "Pin to top"
+        }
+       },
+       {
+        "id": "invite-someone-to-soma--second-breakfast-club",
+        "type": "shape",
+        "props": {
+         "role": "link",
+         "x": 401,
+         "y": 240,
+         "w": 152,
+         "h": 17,
+         "color": "rgb(255, 122, 182)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "text": "Second Breakfast Club",
+         "href": "http://127.0.0.1:8899/room.html?app=soma-rooms&soma-room=skk49bzdvv"
+        }
+       },
+       {
+        "id": "invite-someone-to-soma--yours",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 401,
+         "y": 263,
+         "w": 33,
+         "h": 15,
+         "text": "yours",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "invite-someone-to-soma--9-56-pm",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 1013,
+         "y": 252,
+         "w": 50,
+         "h": 15,
+         "text": "9:56 PM",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "invite-someone-to-soma--more-for-second-breakfas",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 1073,
+         "y": 245,
+         "w": 35,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "⋯",
+         "title": "More for Second Breakfast Club"
+        }
+       },
+       {
+        "id": "invite-someone-to-soma--my-room",
+        "type": "shape",
+        "props": {
+         "role": "panel",
+         "x": 333,
+         "y": 290,
+         "w": 774,
+         "h": 62,
+         "border": "rgb(51, 40, 74)"
+        }
+       },
+       {
+        "id": "invite-someone-to-soma--select-keystone-compadre",
+        "type": "shape",
+        "props": {
+         "role": "check",
+         "x": 336,
+         "y": 312,
+         "w": 18,
+         "h": 18,
+         "color": "rgb(255, 255, 255)",
+         "font": "Arial",
+         "size": 13,
+         "checked": false,
+         "title": "Select Keystone Compadres"
+        }
+       },
+       {
+        "id": "invite-someone-to-soma--pin-to-top-2",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 367,
+         "y": 308,
+         "w": 24,
+         "h": 26,
+         "radius": 10,
+         "color": "rgb(51, 40, 74)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 15,
+         "weight": 550,
+         "align": "center",
+         "text": "★",
+         "title": "Pin to top"
+        }
+       },
+       {
+        "id": "invite-someone-to-soma--keystone-compadres",
+        "type": "shape",
+        "props": {
+         "role": "link",
+         "x": 401,
+         "y": 302,
+         "w": 142,
+         "h": 17,
+         "color": "rgb(255, 122, 182)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "text": "Keystone Compadres",
+         "href": "http://127.0.0.1:8899/room.html?app=soma-rooms&soma-room=hkhqptgmrx"
+        }
+       },
+       {
+        "id": "invite-someone-to-soma--yours-2",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 401,
+         "y": 324,
+         "w": 33,
+         "h": 15,
+         "text": "yours",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "invite-someone-to-soma--9-56-pm-2",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 1013,
+         "y": 313,
+         "w": 50,
+         "h": 15,
+         "text": "9:56 PM",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "invite-someone-to-soma--more-for-keystone-compad",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 1073,
+         "y": 306,
+         "w": 35,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "⋯",
+         "title": "More for Keystone Compadres"
+        }
+       },
+       {
+        "id": "invite-someone-to-soma--my-room-2",
+        "type": "shape",
+        "props": {
+         "role": "panel",
+         "x": 333,
+         "y": 352,
+         "w": 774,
+         "h": 62,
+         "border": "rgb(51, 40, 74)"
+        }
+       },
+       {
+        "id": "invite-someone-to-soma--select-onboarding-mike",
+        "type": "shape",
+        "props": {
+         "role": "check",
+         "x": 336,
+         "y": 374,
+         "w": 18,
+         "h": 18,
+         "color": "rgb(255, 255, 255)",
+         "font": "Arial",
+         "size": 13,
+         "checked": false,
+         "title": "Select Onboarding · Mike"
+        }
+       },
+       {
+        "id": "invite-someone-to-soma--pin-to-top-3",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 367,
+         "y": 370,
+         "w": 24,
+         "h": 26,
+         "radius": 10,
+         "color": "rgb(51, 40, 74)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 15,
+         "weight": 550,
+         "align": "center",
+         "text": "★",
+         "title": "Pin to top"
+        }
+       },
+       {
+        "id": "invite-someone-to-soma--onboarding-mike",
+        "type": "shape",
+        "props": {
+         "role": "link",
+         "x": 401,
+         "y": 364,
+         "w": 121,
+         "h": 17,
+         "color": "rgb(255, 122, 182)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "text": "Onboarding · Mike",
+         "href": "http://127.0.0.1:8899/room.html?app=soma-rooms&soma-room=kkcck2h9z5"
+        }
+       },
+       {
+        "id": "invite-someone-to-soma--yours-3",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 401,
+         "y": 386,
+         "w": 33,
+         "h": 15,
+         "text": "yours",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "invite-someone-to-soma--9-56-pm-3",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 1013,
+         "y": 375,
+         "w": 50,
+         "h": 15,
+         "text": "9:56 PM",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "invite-someone-to-soma--more-for-onboarding-mike",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 1073,
+         "y": 368,
+         "w": 35,
+         "h": 30,
+         "border": "rgb(67, 54, 94)",
+         "radius": 8,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 550,
+         "align": "center",
+         "text": "⋯",
+         "title": "More for Onboarding · Mike"
+        }
+       },
+       {
+        "id": "invite-someone-to-soma--card-2",
+        "type": "shape",
+        "props": {
+         "role": "panel",
+         "x": 333,
+         "y": 427,
+         "w": 774,
+         "h": 281,
+         "bg": "rgb(26, 19, 40)",
+         "border": "rgb(51, 40, 74)",
+         "radius": 14
+        }
+       },
+       {
+        "id": "invite-someone-to-soma--invite-someone-to",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 356,
+         "y": 451,
+         "w": 191,
+         "h": 16,
+         "text": "INVITE SOMEONE TO SOMA",
+         "color": "rgb(164, 156, 179)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 600
+        }
+       },
+       {
+        "id": "invite-someone-to-soma--their-name-so",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 356,
+         "y": 478,
+         "w": 201,
+         "h": 15,
+         "text": "Their name (so they aren't asked)",
+         "color": "rgb(164, 156, 179)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 500
+        }
+       },
+       {
+        "id": "invite-someone-to-soma--input",
+        "type": "shape",
+        "props": {
+         "role": "input",
+         "x": 356,
+         "y": 501,
+         "w": 728,
+         "h": 40,
+         "bg": "rgb(18, 13, 28)",
+         "border": "rgb(67, 54, 94)",
+         "radius": 10,
+         "color": "rgb(164, 156, 179)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "weight": 500,
+         "text": "",
+         "placeholder": "First name, or leave empty"
+        }
+       },
+       {
+        "id": "invite-someone-to-soma--check-2",
+        "type": "shape",
+        "props": {
+         "role": "check",
+         "x": 361,
+         "y": 554,
+         "w": 13,
+         "h": 13,
+         "radius": 50,
+         "color": "rgb(255, 255, 255)",
+         "font": "Arial",
+         "size": 13,
+         "checked": true
+        }
+       },
+       {
+        "id": "invite-someone-to-soma--i-ll-be-there",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 385,
+         "y": 552,
+         "w": 406,
+         "h": 35,
+         "text": "I'll be there with them They start on a camera check, and you can join their session to help.",
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "invite-someone-to-soma--check-3",
+        "type": "shape",
+        "props": {
+         "role": "check",
+         "x": 361,
+         "y": 600,
+         "w": 13,
+         "h": 13,
+         "radius": 50,
+         "color": "rgb(255, 255, 255)",
+         "font": "Arial",
+         "size": 13,
+         "checked": false
+        }
+       },
+       {
+        "id": "invite-someone-to-soma--i-won-t-be",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 385,
+         "y": 598,
+         "w": 565,
+         "h": 35,
+         "text": "I won't be there Our AI helps them. They can press \"Call\" to ask for you, and you see it on Onboarding sessions.",
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "invite-someone-to-soma--make-the-link",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 883,
+         "y": 645,
+         "w": 119,
+         "h": 40,
+         "bg": "rgb(255, 122, 182)",
+         "radius": 10,
+         "color": "rgb(22, 9, 31)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "weight": 550,
+         "align": "center",
+         "text": "Make the link"
+        }
+       },
+       {
+        "id": "invite-someone-to-soma--cancel",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 1008,
+         "y": 645,
+         "w": 76,
+         "h": 40,
+         "border": "rgb(67, 54, 94)",
+         "radius": 10,
+         "color": "rgb(241, 238, 246)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 14,
+         "weight": 550,
+         "align": "center",
+         "text": "Cancel"
+        },
+        "on": {
+         "click": "view=home"
+        }
+       },
+       {
+        "id": "invite-someone-to-soma--joining-someone-else-s",
+        "type": "shape",
+        "props": {
+         "role": "text",
+         "x": 333,
+         "y": 724,
+         "w": 611,
+         "h": 15,
+         "text": "Joining someone else's room? Open the link they sent you. New here? ·",
+         "color": "rgb(117, 109, 132)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13
+        }
+       },
+       {
+        "id": "invite-someone-to-soma--connect-your-ai-in-onboa",
+        "type": "shape",
+        "props": {
+         "role": "link",
+         "x": 751,
+         "y": 724,
+         "w": 182,
+         "h": 15,
+         "color": "rgb(255, 122, 182)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "text": "Connect your AI in Onboarding",
+         "href": "http://127.0.0.1:8899/onboarding/soma-rooms"
+        }
+       },
+       {
+        "id": "invite-someone-to-soma--community-room",
+        "type": "shape",
+        "props": {
+         "role": "link",
+         "x": 944,
+         "y": 724,
+         "w": 102,
+         "h": 15,
+         "color": "rgb(255, 122, 182)",
+         "font": "Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+         "size": 13,
+         "text": "Community room",
+         "href": "http://127.0.0.1:8899/community/soma-rooms/community"
+        }
+       },
+       {
+        "id": "invite-someone-to-soma--feedback-under-construct",
+        "type": "shape",
+        "props": {
+         "role": "button",
+         "x": 16,
+         "y": 784,
+         "w": 32,
+         "h": 32,
+         "bg": "rgb(31, 36, 48)",
+         "border": "rgba(255, 255, 255, 0.15)",
+         "radius": 999,
+         "shadow": true,
+         "color": "rgb(245, 245, 245)",
+         "font": "Arial",
+         "size": 14,
+         "weight": 600,
+         "align": "center",
+         "text": "Feedback",
+         "title": "Feedback — under construction, tell us what to change"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

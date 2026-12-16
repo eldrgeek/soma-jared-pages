@@ -1,0 +1,9 @@
+{
+ "app": "New design",
+ "rev": 0,
+ "vars": {},
+ "branches": {},
+ "notes": [],
+ "steps": [],
+ "root": { "id": "root", "type": "desktop", "props": { "w": 1440, "h": 900, "wallpaper": "linear-gradient(160deg,#2b3a67,#18213d)", "menubar": true }, "children": [] }
+}

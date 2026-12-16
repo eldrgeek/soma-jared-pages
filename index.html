@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Jared — Puppet Prototyper</title><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="vendor/rrweb-player.css"><style>
+  .prototype .app-shell,.prototype .dialog{background:var(--theme-background);color:var(--theme-text);font-family:var(--theme-font);border-radius:var(--theme-radius)}.prototype .screen-content{padding:calc(var(--theme-spacing) * 1.75)}.prototype .navbar,.prototype .sidebar,.prototype .toolbar{background:var(--theme-background);border-color:color-mix(in srgb,var(--theme-text) 14%,transparent)}.prototype .logo,.prototype .nav-item.active,.prototype .btn.ghost{color:var(--theme-primary)}.prototype .sidebar-item:first-child,.prototype .badge{background:color-mix(in srgb,var(--theme-primary) 13%,var(--theme-background));color:var(--theme-primary)}.prototype .hero{background:color-mix(in srgb,var(--theme-primary) 9%,var(--theme-background));border-radius:var(--theme-radius)}.prototype .hero p,.prototype .muted{color:color-mix(in srgb,var(--theme-text) 63%,var(--theme-background))}.prototype .btn.primary{background:var(--theme-primary);border-color:var(--theme-primary)}.prototype .card,.prototype .host-panel,.prototype .field-input{background:var(--theme-background);color:var(--theme-text);border-color:color-mix(in srgb,var(--theme-text) 17%,transparent);border-radius:var(--theme-radius)}.prototype .field-input{padding:calc(var(--theme-spacing) * .55)}
+  </style>
+</head>
+<body>
+  <header class="studio-header"><div><strong>Jared</strong><span>Puppet Prototyper · v0.1</span></div><div class="header-actions"><select id="example-select" aria-label="Example"><option value="simple">Simple example</option><option value="membership">Multi-screen example</option></select><button id="render-button" class="primary">Render sketch</button></div></header>
+  <main class="studio">
+    <section class="editor-pane"><label for="source">Puppet Script</label><textarea id="source" spellcheck="false" aria-label="Puppet Script source"></textarea><div id="diagnostics" aria-live="polite"></div>
+      <details class="theme-workbench" open><summary>Theme gallery <span id="active-theme-name"></span></summary><div id="theme-gallery" class="theme-gallery"></div><div class="theme-actions"><input id="theme-url" type="url" placeholder="Abstract their theme — https://…"><button id="abstract-theme" type="button">Abstract</button></div><div class="theme-actions"><input id="theme-prompt" placeholder="Build a new theme — warm literary studio"><button id="build-theme" type="button">Build</button></div><div id="theme-status" class="theme-status" aria-live="polite"></div><div id="theme-editor" class="theme-editor"></div></details>
+      <section class="demonstrate-desk" aria-label="Demonstrate this prototype">
+        <div class="demonstrate-heading"><strong>Demonstrate</strong><span>Record a clickable run, or let Yeshie drive the parsed model.</span></div>
+        <div class="demonstrate-controls"><input id="demo-name" maxlength="80" placeholder="Name this demo"><button id="record-demo" type="button" class="primary">Record</button><button id="stop-demo" type="button" disabled>Stop &amp; save</button><button id="yeshie-demo" type="button">Yeshie: demonstrate this app</button></div>
+        <p id="demo-status" class="demo-status" aria-live="polite">Recordings stay in this browser.</p>
+        <div id="demo-gallery" class="demo-gallery" aria-live="polite"></div>
+        <div id="demo-replay" class="demo-replay" hidden></div>
+      </section>
+    </section>
+    <section class="preview-pane"><div class="preview-label"><div class="inspector-tabs" role="tablist"><button class="inspector-tab active" data-inspector="sketch" role="tab" aria-selected="true">Clickable sketch</button><button class="inspector-tab" data-inspector="state" role="tab" aria-selected="false">State</button></div><span id="screen-name"></span></div>
+      <nav id="dev-rail" class="dev-rail" hidden aria-label="Dev panels">
+        <button type="button" class="rail-btn active" data-rail="sketch" aria-pressed="true" title="Clickable sketch (canvas)">🖼</button>
+        <button type="button" class="rail-btn" data-rail="state" aria-pressed="false" title="State">▤</button>
+        <button type="button" class="rail-btn" data-rail="logic" aria-pressed="false" title="Logic">⇄</button>
+        <button type="button" class="rail-btn" data-rail="editor" aria-pressed="false" title="Script editor">✎</button>
+        <button type="button" class="rail-btn" data-rail="theme" aria-pressed="false" title="Theme gallery">🎨</button>
+        <button type="button" class="rail-btn" data-rail="demo" aria-pressed="false" title="Demonstrate">●</button>
+      </nav>
+      <div id="canvas-toolbar" class="canvas-toolbar" hidden>
+        <button type="button" id="layout-mode-toggle" aria-pressed="false">Edit layout</button>
+        <button type="button" id="ask-jared-layout" hidden>Ask Jared to lay this out</button>
+        <span id="layout-status" class="layout-status" aria-live="polite"></span>
+      </div>
+      <div id="prototype" class="prototype" aria-label="Prototype preview"></div><div id="state-inspector" class="state-inspector" hidden aria-live="polite"></div></section>
+  </main>
+  <section class="jared-desk" aria-label="Talk to Jared">
+    <div class="jared-mark"><strong>Jared</strong><span>Your conversational sketch builder</span><div class="jared-modes" role="tablist" aria-label="Jared mode"><button type="button" class="jared-mode active" data-jared-mode="edit" role="tab" aria-selected="true">Edit this sketch</button><button type="button" class="jared-mode" data-jared-mode="elicit" role="tab" aria-selected="false">Start from a conversation</button></div></div>
+    <div id="jared-conversation" class="jared-conversation" aria-live="polite"><p>Tell me what to change. I’ll use the screen you’re viewing as context, unless you’re changing the app itself.</p></div>
+    <aside id="elicited-stories" class="elicited-stories" hidden aria-live="polite"><div><strong>What Jared has understood</strong><span id="story-count">0 stories</span></div><ol id="story-list"><li class="muted">Your user stories will take shape here as you talk.</li></ol><button id="build-sketch" type="button" class="primary" disabled>Build the sketch</button></aside>
+    <form id="jared-form" class="jared-form"><label class="sr-only" for="jared-instruction">Tell Jared what you want</label><input id="jared-instruction" placeholder="Tell Jared what you want…" autocomplete="off"><button class="primary" type="submit">Ask Jared</button><button id="jared-design-ideas" type="button" title="Get a few genuinely different directions for what's in the box above">Design ideas</button></form>
+    <div id="jared-review" class="jared-review" hidden><span>Was that what you meant?</span><button type="button" data-verdict="accepted">Great</button><button type="button" data-verdict="rejected">No, that wasn’t what I meant</button></div>
+    <p id="coaching-hint" class="coaching-hint">Feedback improves Jared’s builder and coaches the DIRECTOR toward clearer directions.</p>
+  </section>
+  <button id="jared-chip" class="jared-chip" type="button" aria-expanded="false" aria-controls="jared-desk">J<span>ared</span><b>Ask Jared</b></button>
+  <button id="dev-toggle" class="dev-toggle" type="button" aria-pressed="false" title="Show Jared development tools">dev</button>
+  <template id="default-source">puppet "Welcome sketch" version "0.1"
+theme: soma-sketch
+
+app "SOMA" {
+  logo: "SOMA"
+  items: ["Home", "About"]
+}
+
+screen "Home" {
+  hero { title: "A live sketch", subtitle: "Write intent. Jared supplies the familiar UI." }
+  button "Say hello" @primary -> opens dialog "Hello"
+}
+
+dialog "Hello" {
+  text "This is a standard dialog, including its close control."
+  button "Done" @primary -> closes self
+}</template>
+  <script src="config.js"></script><script src="puppet.js"></script><script src="vendor/rrweb.min.js"></script><script src="vendor/rrweb-player.min.js"></script><script src="vendor/interact.min.js"></script><script src="vendor/rough.js"></script><script src="app.js"></script>
+</body>
+</html>

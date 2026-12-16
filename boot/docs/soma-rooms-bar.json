@@ -1,0 +1,272 @@
+{
+ "app": "SOMA Rooms: control bar",
+ "rooms": {
+  "live": null
+ },
+ "vars": {},
+ "steps": [],
+ "root": {
+  "id": "root",
+  "type": "desktop",
+  "props": {
+   "w": 1440,
+   "h": 900,
+   "menubar": false,
+   "wallpaper": "#120d1c"
+  },
+  "children": [
+   {
+    "id": "room",
+    "type": "window",
+    "props": {
+     "x": 40,
+     "y": 60,
+     "w": 1360,
+     "h": 520,
+     "title": "SOMA Room",
+     "url": "SOMA Rooms · control bar"
+    },
+    "children": [
+     {
+      "id": "page",
+      "type": "column",
+      "props": {
+       "gap": 18,
+       "pad": 24
+      },
+      "children": [
+       {
+        "id": "hint",
+        "type": "text",
+        "props": {
+         "text": "The room’s control bar. Drag a button into another group or menu, double-click to rename it, delete it to hide it, or tell Jared. Say “ship it” to show everyone, “put back” to undo the last ship.",
+         "style": "muted"
+        }
+       },
+       {
+        "id": "bar",
+        "type": "row",
+        "act": "bar",
+        "props": {
+         "gap": 14,
+         "pad": 12,
+         "align": "start"
+        },
+        "children": [
+         {
+          "id": "group-1",
+          "type": "row",
+          "act": "group",
+          "props": {
+           "gap": 6
+          },
+          "children": [
+           {
+            "id": "ctl-mic",
+            "type": "button",
+            "act": "mic",
+            "props": {
+             "label": "Mic",
+             "title": "Mute or unmute your microphone",
+             "variant": "secondary"
+            }
+           },
+           {
+            "id": "ctl-cam",
+            "type": "button",
+            "act": "cam",
+            "props": {
+             "label": "Camera",
+             "title": "Start or stop your camera",
+             "variant": "secondary"
+            }
+           },
+           {
+            "id": "ctl-share",
+            "type": "button",
+            "act": "share",
+            "props": {
+             "label": "Share",
+             "title": "Share your screen",
+             "variant": "secondary"
+            }
+           },
+           {
+            "id": "ctl-hand",
+            "type": "button",
+            "act": "hand",
+            "props": {
+             "label": "Hand",
+             "title": "Raise or lower your hand",
+             "variant": "secondary"
+            }
+           }
+          ]
+         },
+         {
+          "id": "spacer-1",
+          "type": "text",
+          "act": "spacer",
+          "props": {
+           "text": "↔",
+           "style": "muted"
+          }
+         },
+         {
+          "id": "group-2",
+          "type": "row",
+          "act": "group",
+          "props": {
+           "gap": 6
+          },
+          "children": [
+           {
+            "id": "ctl-view",
+            "type": "button",
+            "act": "view",
+            "props": {
+             "label": "View",
+             "title": "Switch between grid and speaker view",
+             "variant": "secondary"
+            }
+           },
+           {
+            "id": "ctl-works",
+            "type": "button",
+            "act": "works",
+            "props": {
+             "label": "Works",
+             "title": "The room's work panels (one button each)",
+             "variant": "secondary"
+            }
+           },
+           {
+            "id": "ctl-make",
+            "type": "button",
+            "act": "make",
+            "props": {
+             "label": "Make",
+             "title": "Make something in this room",
+             "variant": "secondary"
+            }
+           },
+           {
+            "id": "ctl-music",
+            "type": "button",
+            "act": "music",
+            "props": {
+             "label": "Music",
+             "title": "Music",
+             "variant": "secondary"
+            }
+           },
+           {
+            "id": "ctl-rec",
+            "type": "button",
+            "act": "rec",
+            "props": {
+             "label": "Record",
+             "title": "Recording and transcript",
+             "variant": "secondary"
+            }
+           },
+           {
+            "id": "ctl-voiceai",
+            "type": "button",
+            "act": "voiceai",
+            "props": {
+             "label": "Voice AI",
+             "title": "Talk to the AIs here by voice",
+             "variant": "secondary"
+            }
+           },
+           {
+            "id": "ctl-chat",
+            "type": "button",
+            "act": "chat",
+            "props": {
+             "label": "Chat",
+             "title": "Chat",
+             "variant": "secondary"
+            }
+           },
+           {
+            "id": "ctl-people",
+            "type": "button",
+            "act": "people",
+            "props": {
+             "label": "People",
+             "title": "People",
+             "variant": "secondary"
+            }
+           },
+           {
+            "id": "ctl-myai",
+            "type": "button",
+            "act": "myai",
+            "props": {
+             "label": "My AI",
+             "title": "Bring my AI",
+             "variant": "secondary"
+            }
+           },
+           {
+            "id": "ctl-guide",
+            "type": "button",
+            "act": "guide",
+            "props": {
+             "label": "Guide",
+             "title": "Guide window (onboarding rooms)",
+             "variant": "secondary"
+            }
+           },
+           {
+            "id": "ctl-settings",
+            "type": "button",
+            "act": "settings",
+            "props": {
+             "label": "Settings",
+             "title": "Room settings (hosts)",
+             "variant": "secondary"
+            }
+           }
+          ]
+         },
+         {
+          "id": "spacer-2",
+          "type": "text",
+          "act": "spacer",
+          "props": {
+           "text": "↔",
+           "style": "muted"
+          }
+         },
+         {
+          "id": "group-3",
+          "type": "row",
+          "act": "group",
+          "props": {
+           "gap": 6
+          },
+          "children": [
+           {
+            "id": "ctl-leave",
+            "type": "button",
+            "act": "leave",
+            "props": {
+             "label": "Leave",
+             "title": "Leave the room",
+             "variant": "primary"
+            }
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

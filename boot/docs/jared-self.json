@@ -1,0 +1,58 @@
+{
+  "app": "Jared itself",
+  "rev": 0,
+  "vars": { "drawer": "closed", "capture": "idle" },
+  "branches": {},
+  "notes": [
+    "This is Jared boot drawn in Jared boot. Point at a part of Jared, say what it should do, Play the flow, then download the Build brief and hand it to a builder session. That is the loop that improves Jared.",
+    "First feature to design here: a Library drawer, so the person can drag a component onto the stage instead of asking for it."
+  ],
+  "root": {
+    "id": "root", "type": "desktop", "props": { "w": 1440, "h": 900, "menubar": true, "app": "Chrome", "wallpaper": "linear-gradient(160deg,#1d2b4f,#0f1528)" },
+    "children": [
+      { "id": "jared", "type": "window", "props": { "x": 20, "y": 34, "w": 1400, "h": 850, "title": "Jared", "url": "soma-jared.netlify.app/boot/", "focused": true },
+        "children": [
+          { "id": "j-col", "type": "column", "props": { "gap": 10 }, "children": [
+            { "id": "j-top", "type": "row", "props": { "gap": 8 }, "children": [
+              { "id": "j-name", "type": "text", "props": { "text": "Jared", "style": "h2" } },
+              { "id": "j-edit", "type": "button", "props": { "label": "Edit", "variant": "primary" } },
+              { "id": "j-point", "type": "button", "props": { "label": "Point", "variant": "secondary" } },
+              { "id": "j-try", "type": "button", "props": { "label": "Try", "variant": "secondary" } },
+              { "id": "j-play", "type": "button", "props": { "label": "Play", "variant": "secondary" } },
+              { "id": "j-library", "type": "button", "on": { "click": "drawer=open" }, "props": { "label": "+ Library", "variant": "secondary" } },
+              { "id": "j-brief", "type": "button", "props": { "label": "Build brief", "variant": "ghost" } }
+            ] },
+            { "id": "j-main", "type": "row", "props": { "gap": 10 }, "children": [
+              { "id": "j-drawer", "type": "column", "when": "drawer=open", "props": { "gap": 6, "pad": 8 }, "children": [
+                { "id": "j-drawer-t", "type": "text", "props": { "text": "Library: drag one onto the stage", "style": "small" } },
+                { "id": "j-c-window", "type": "button", "props": { "label": "Window", "variant": "ghost" } },
+                { "id": "j-c-popup", "type": "button", "props": { "label": "Guide pop-up", "variant": "ghost" } },
+                { "id": "j-c-dialog", "type": "button", "props": { "label": "Chrome box", "variant": "ghost" } },
+                { "id": "j-c-target", "type": "button", "props": { "label": "Target spot", "variant": "ghost" } },
+                { "id": "j-drawer-close", "type": "button", "on": { "click": "drawer=closed" }, "props": { "label": "Close", "variant": "secondary" } }
+              ] },
+              { "id": "j-stage", "type": "image", "props": { "alt": "the stage: the pretend desktop being designed", "h": 560 } },
+              { "id": "j-steps", "type": "column", "props": { "gap": 6 }, "children": [
+                { "id": "j-steps-t", "type": "text", "props": { "text": "Steps", "style": "h2" } },
+                { "id": "j-step-1", "type": "text", "props": { "text": "1. Person lane · Computer lane", "style": "small" } }
+              ] }
+            ] },
+            { "id": "j-tell", "type": "row", "props": { "gap": 8 }, "children": [
+              { "id": "j-mic", "type": "button", "props": { "label": "🎙", "variant": "secondary" } },
+              { "id": "j-say", "type": "text", "props": { "text": "Point at something, then tell Jared what you mean…", "style": "muted" } },
+              { "id": "j-send", "type": "button", "props": { "label": "Tell" } }
+            ] }
+          ] }
+        ] }
+    ]
+  },
+  "steps": [
+    { "id": "open-library", "title": "Open the library",
+      "person": { "say": "Press + Library.", "point": "j-library", "action": "opens the drawer" },
+      "computer": { "does": "Shows every component in the library", "advance": { "on": "click", "node": "j-library" } } },
+    { "id": "drag-in", "title": "Drag a component onto the stage",
+      "person": { "say": "Drag Guide pop-up onto the stage.", "point": "j-c-popup", "action": "drags a component card onto the stage" },
+      "computer": { "does": "Inserts the component where it was dropped, with its default props", "advance": { "on": "confirm" } },
+      "notes": ["NEEDS CODE: library drawer: drag a card from the drawer, drop on the stage, insert op at the drop point."] }
+  ]
+}

@@ -1,0 +1,57 @@
+[
+ {
+  "name": "parts",
+  "title": "Library parts (new: basics, PlayMaker, app chrome)",
+  "about": "The parts added 2026-11-30: field, list, table, card, composer with the SOMA mic, toast, badge and tabs, under the SOMA catalog's names; and PlayMaker's script view, Stage Read, run-lines and Print, mounted from soma-play. Play mode types, talks and reads aloud. A third tab has PlayMaker's app chrome: the menu bar, the command palette, the usage chip, the document drop zone, inline rename and tooltips."
+ },
+ {
+  "name": "seesay",
+  "title": "Seesay (Howard Shane's AAC app)",
+  "about": "Seesay v2 as it is today: four big home buttons, Saved photos, the learner camera with its corner confirmation, five fading levels, Meet V'Howard, voice settings, and Howard's guided tour as a narrated walk. Play mode speaks."
+ },
+ {
+  "name": "soma-signin",
+  "title": "SOMA sign-in (SOMA Auth)",
+  "about": "The SOMA Auth sign-in as one part: Google, the email link, password and recovery, as PlayMaker has it. Play acts out the whole flow with no email sent."
+ },
+ {
+  "name": "soma-rooms",
+  "title": "SOMA Rooms (copied from the real app)",
+  "about": "My rooms, a room's join screen and the call with its panels, copied from SOMA Rooms run locally and wired together: open a room, join, leave."
+ },
+ {
+  "name": "soma-rooms-onboarding",
+  "title": "SOMA Rooms onboarding (from its own setup script)",
+  "about": "The whole onboarding walk, step by step as SOMA Rooms' setup script runs it, over the real onboarding room: add SOMA Guide (with practice), arrange the windows, switch the Guide on, add the connector in Claude, say hello, get the desktop app. Play walks it."
+ },
+ {
+  "name": "soma-rooms-bar",
+  "title": "SOMA Rooms control bar (live from a room)",
+  "about": "The room's control bar as Rooms keeps it: groups, menus and submenus. Opened from a room (Edit in Jared, in the Change line), every move, rename or Tell shows in that room at once as your draft, using Rooms' own recipe and checker; say \"ship it\" to show everyone."
+ },
+ {
+  "name": "store-install",
+  "title": "Onboarding: add SOMA Guide from the store",
+  "about": "The onboarding flow: the Guide pop-up, the Web Store and Chrome's install boxes."
+ },
+ {
+  "name": "extension-install",
+  "title": "Add any extension, with practice first",
+  "about": "The SOMA Guide install made general: one part for any extension. Practice in a pretend store, then the real one; our own extensions are noticed by themselves, any other is checked under the puzzle piece."
+ },
+ {
+  "name": "jared-live",
+  "title": "Jared's own screen (live: changes Jared)",
+  "about": "Jared's real screen as a design: the top bar, the side panel's tabs and Tell box, the main Tell box. Change it here and Jared changes at once."
+ },
+ {
+  "name": "jared-self",
+  "title": "Jared itself (design Jared in Jared)",
+  "about": "A mock of Jared's own screen, for designing Jared in Jared."
+ },
+ {
+  "name": "blank",
+  "title": "New (blank)",
+  "about": ""
+ }
+]

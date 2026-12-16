@@ -1,0 +1,217 @@
+{
+ "app": "Add an extension (any extension)",
+ "rev": 0,
+ "vars": {
+  "view": "guide"
+ },
+ "branches": {},
+ "notes": [
+  "Mike, 2026-11-28: the SOMA Guide install from SOMA Rooms, made general so it works for any extension. One part, extinstall; a real page imports boot/extension-install.js and calls mountExtensionInstall(el, { ext }).",
+  "A page can see only our own extensions arrive (they answer a hello). For any other, the person checks under the puzzle piece; No goes back to the store with the practice offered.",
+  "The practice is a pretend store and Chrome's boxes, where nothing is installed. The arrow shows after 8 s (on a real page), after two wrong clicks, or on Show me.",
+  "NEEDS CODE: yeshie: a hello that answers a page with its version and does nothing else, so Yeshie's install can tick by itself like SOMA Guide's. Yeshie is not in the store yet, so its flow ends after the practice."
+ ],
+ "steps": [
+  {
+   "id": "guide",
+   "title": "SOMA Guide (ours: noticed by itself)",
+   "person": {
+    "say": "Say No, let me practice, then do the real store. SOMA Guide is noticed as soon as you press Add extension.",
+    "point": "x-guide"
+   },
+   "computer": {
+    "does": "Practice, then the stand-in store; the hello ticks Add by itself. Sets ext=in and view=yeshie.",
+    "advance": {
+     "on": "click",
+     "node": "x-guide"
+    }
+   }
+  },
+  {
+   "id": "yeshie",
+   "title": "Yeshie (ours, not in the store yet)",
+   "person": {
+    "say": "Practice the clicks; the flow says Yeshie isn't in the store yet.",
+    "point": "x-yeshie"
+   },
+   "computer": {
+    "does": "Practice only.",
+    "advance": {
+     "on": "click",
+     "node": "tab-any"
+    }
+   }
+  },
+  {
+   "id": "any",
+   "title": "Any other extension (person checks)",
+   "person": {
+    "say": "Say Yes, I know how, add it in the store, press It's in, then check the puzzle piece.",
+    "point": "x-any"
+   },
+   "computer": {
+    "does": "Can't see it: asks them to check under the puzzle piece, then to pin it.",
+    "advance": {
+     "on": "click",
+     "node": "x-any"
+    }
+   }
+  }
+ ],
+ "states": [],
+ "root": {
+  "id": "root",
+  "type": "desktop",
+  "props": {
+   "w": 1440,
+   "h": 900,
+   "menubar": true,
+   "app": "Chrome"
+  },
+  "children": [
+   {
+    "id": "app",
+    "type": "window",
+    "props": {
+     "x": 40,
+     "y": 40,
+     "w": 1360,
+     "h": 830,
+     "title": "Welcome",
+     "url": "vps.mike-wolf.com/soma-rooms/onboarding"
+    },
+    "children": [
+     {
+      "id": "tabs",
+      "type": "row",
+      "props": {
+       "gap": 8,
+       "align": "start",
+       "pad": 6
+      },
+      "children": [
+       {
+        "id": "tab-guide",
+        "type": "button",
+        "on": {
+         "click": "view=guide"
+        },
+        "props": {
+         "label": "SOMA Guide",
+         "variant": "ghost"
+        }
+       },
+       {
+        "id": "tab-yeshie",
+        "type": "button",
+        "on": {
+         "click": "view=yeshie"
+        },
+        "props": {
+         "label": "Yeshie",
+         "variant": "ghost"
+        }
+       },
+       {
+        "id": "tab-any",
+        "type": "button",
+        "on": {
+         "click": "view=any"
+        },
+        "props": {
+         "label": "Any other extension",
+         "variant": "ghost"
+        }
+       }
+      ]
+     },
+     {
+      "id": "v-guide",
+      "type": "column",
+      "when": "view=guide",
+      "props": {
+       "gap": 12,
+       "pad": 24
+      },
+      "children": [
+       {
+        "id": "h-guide",
+        "type": "text",
+        "props": {
+         "text": "First we add a small helper to Chrome, called SOMA Guide.",
+         "style": "h1"
+        }
+       },
+       {
+        "id": "x-guide",
+        "type": "extinstall",
+        "props": {
+         "ext": "soma-guide",
+         "then": "view=yeshie"
+        }
+       }
+      ]
+     },
+     {
+      "id": "v-yeshie",
+      "type": "column",
+      "when": "view=yeshie",
+      "props": {
+       "gap": 12,
+       "pad": 24
+      },
+      "children": [
+       {
+        "id": "h-yeshie",
+        "type": "text",
+        "props": {
+         "text": "Next, Yeshie: it can do steps on websites for you.",
+         "style": "h1"
+        }
+       },
+       {
+        "id": "x-yeshie",
+        "type": "extinstall",
+        "props": {
+         "ext": "yeshie",
+         "then": "view=any"
+        }
+       }
+      ]
+     },
+     {
+      "id": "v-any",
+      "type": "column",
+      "when": "view=any",
+      "props": {
+       "gap": 12,
+       "pad": 24
+      },
+      "children": [
+       {
+        "id": "h-any",
+        "type": "text",
+        "props": {
+         "text": "Any extension works the same way. This one is made up.",
+         "style": "h1"
+        }
+       },
+       {
+        "id": "x-any",
+        "type": "extinstall",
+        "props": {
+         "name": "Big Pointer",
+         "maker": "example.com",
+         "what": "a helper that makes your mouse pointer easy to see",
+         "storeUrl": "https://chromewebstore.google.com/detail/big-pointer/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+         "can": "Read and change your data on all websites",
+         "then": "view=guide"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

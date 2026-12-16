@@ -1,0 +1,108 @@
+{
+  "app": "Onboarding: add SOMA Guide from the store",
+  "rev": 0,
+  "vars": { "store": "listing", "storeOpen": "no", "pop": "open", "knows": "", "guide": "none" },
+  "branches": { "knows": ["", "no", "yes"] },
+  "notes": [
+    "From soma-rooms onboarding v2 (PRs #75, #76) and Mike's notes of 2026-11-22 to 24.",
+    "The pop-up's position cannot be set by the page; only the person moves it. The page can read where it is.",
+    "One click opens one window: the welcome's button opens the pop-up, the pop-up's button opens the store."
+  ],
+  "root": {
+    "id": "root", "type": "desktop", "props": { "w": 1440, "h": 900, "menubar": true, "app": "Chrome" },
+    "children": [
+      { "id": "room", "type": "window", "props": { "x": 0, "y": 24, "w": 1440, "h": 876, "title": "SOMA Rooms: Welcome", "url": "vps.mike-wolf.com/soma-rooms/onboarding" },
+        "children": [
+          { "id": "room-col", "type": "column", "props": { "gap": 14, "align": "center", "pad": 80 }, "children": [
+            { "id": "room-hi", "type": "text", "props": { "text": "Welcome to SOMA, Ana. Mike invited you.", "style": "h1" } },
+            { "id": "room-line", "type": "text", "props": { "text": "First we add a small helper to Chrome, called SOMA Guide.", "style": "muted" } }
+          ] }
+        ] },
+      { "id": "store", "type": "window", "when": "storeOpen=yes", "props": { "x": 0, "y": 24, "w": 1440, "h": 876, "title": "SOMA Guide - Chrome Web Store", "url": "chromewebstore.google.com/detail/soma-guide/odllmfmcgajeofmfjjbffodhaljfdmbk", "focused": true },
+        "children": [
+          { "id": "store-row", "type": "row", "props": { "gap": 18, "align": "between", "pad": 24 }, "children": [
+            { "id": "store-name", "type": "column", "props": { "gap": 4 }, "children": [
+              { "id": "store-title", "type": "text", "props": { "text": "SOMA Guide", "style": "h1" } },
+              { "id": "store-by", "type": "text", "props": { "text": "somastudios.ai · Productivity · 12 users", "style": "muted" } }
+            ] },
+            { "id": "store-add", "type": "button", "when": "store=listing", "on": { "click": "store=caution" }, "props": { "label": "Add to Chrome", "variant": "chrome", "big": true } },
+            { "id": "store-added", "type": "button", "when": "store=added", "props": { "label": "Remove from Chrome", "variant": "secondary" } }
+          ] },
+          { "id": "store-shot", "type": "image", "props": { "alt": "store screenshots carousel", "h": 300 } },
+          { "id": "caution", "type": "dialog", "when": "store=caution", "props": { "title": "Proceed with caution", "text": "This extension is not trusted by Enhanced Safe Browsing.", "anchor": "center", "w": 440 }, "children": [
+            { "id": "caution-cancel", "type": "button", "on": { "click": "store=listing" }, "props": { "label": "Cancel", "variant": "secondary" } },
+            { "id": "caution-continue", "type": "button", "on": { "click": "store=adding" }, "props": { "label": "Continue to install", "variant": "chrome" } }
+          ] },
+          { "id": "add-box", "type": "dialog", "when": "store=adding", "props": { "title": "Add \"SOMA Guide\"?", "text": "It can: Read and change your data on vps.mike-wolf.com", "anchor": "top", "w": 400 }, "children": [
+            { "id": "add-cancel", "type": "button", "on": { "click": "store=listing" }, "props": { "label": "Cancel", "variant": "secondary" } },
+            { "id": "add-ext", "type": "button", "on": { "click": "store=added, guide=in" }, "props": { "label": "Add extension", "variant": "chrome" } }
+          ] }
+        ] },
+      { "id": "spot", "type": "target", "when": "pop=move", "props": { "x": 24, "y": 520, "w": 380, "h": 360, "label": "Move the Guide here" } },
+      { "id": "guide", "type": "popup", "props": { "x": 1040, "y": 520, "w": 380, "h": 360, "title": "SOMA Guide" },
+        "children": [
+          { "id": "pop-open", "type": "column", "when": "pop=open", "props": { "gap": 10 }, "children": [
+            { "id": "pop-open-t", "type": "text", "props": { "text": "I'll open the Chrome Web Store for you.", "style": "h2" } },
+            { "id": "pop-open-b", "type": "button", "on": { "click": "storeOpen=yes, next" }, "props": { "label": "Open the store", "big": true } }
+          ] },
+          { "id": "pop-ask", "type": "column", "when": "pop=ask", "props": { "gap": 10 }, "children": [
+            { "id": "pop-ask-t", "type": "text", "props": { "text": "Do you know how to add an extension?", "style": "h2" } },
+            { "id": "pop-map-1", "type": "screenmap", "props": { "h": 110 } },
+            { "id": "pop-ask-row", "type": "row", "props": { "gap": 8 }, "children": [
+              { "id": "pop-yes", "type": "button", "on": { "click": "knows=yes, next" }, "props": { "label": "Yes, I'll do it" } },
+              { "id": "pop-help", "type": "button", "on": { "click": "knows=no, next" }, "props": { "label": "Show me", "variant": "secondary" } }
+            ] }
+          ] },
+          { "id": "pop-move", "type": "column", "when": "pop=move", "props": { "gap": 8 }, "children": [
+            { "id": "pop-move-grab", "type": "text", "props": { "text": "✥ Drag me by my top bar into the yellow box.", "style": "h2" } },
+            { "id": "pop-map-2", "type": "screenmap", "props": { "h": 140, "highlight": "spot" } }
+          ] },
+          { "id": "pop-install", "type": "column", "when": "pop=install", "props": { "gap": 8 }, "children": [
+            { "id": "pop-install-t", "type": "text", "props": { "text": "Click the blue Add to Chrome button, then Continue to install.", "style": "h2" } },
+            { "id": "pop-map-3", "type": "screenmap", "props": { "h": 120, "highlight": "store" } }
+          ] },
+          { "id": "pop-add", "type": "column", "when": "pop=add", "props": { "gap": 8 }, "children": [
+            { "id": "pop-add-t", "type": "text", "props": { "text": "Now click Add extension at the top.", "style": "h2" } }
+          ] },
+          { "id": "pop-self", "type": "column", "when": "pop=self", "props": { "gap": 8 }, "children": [
+            { "id": "pop-self-t", "type": "text", "props": { "text": "Go ahead. I'll notice as soon as SOMA Guide is in.", "style": "h2" } },
+            { "id": "pop-self-help", "type": "button", "on": { "click": "knows=no, next" }, "props": { "label": "Actually, show me", "variant": "secondary" } }
+          ] },
+          { "id": "pop-done", "type": "column", "when": "pop=done", "props": { "gap": 8 }, "children": [
+            { "id": "pop-done-t", "type": "text", "props": { "text": "SOMA Guide is in. Nice work.", "style": "h2" } },
+            { "id": "pop-done-b", "type": "button", "on": { "click": "next" }, "props": { "label": "Next: your AI" } }
+          ] }
+        ] },
+      { "id": "note-pop", "type": "note", "props": { "x": 1060, "y": 300, "w": 300, "text": "Chrome picks where the pop-up first appears (lower right), then reopens it where the person left it." } }
+    ]
+  },
+  "steps": [
+    { "id": "open", "title": "Open the store",
+      "person": { "say": "Press Open the store.", "point": "pop-open-b", "action": "clicks Open the store in the pop-up" },
+      "computer": { "does": "Opens the Chrome Web Store full screen, from the pop-up's click", "set": "pop=open", "advance": { "on": "click", "node": "pop-open-b" } },
+      "notes": ["The welcome's last button spent its click opening the pop-up, so the store opens from here."] },
+    { "id": "ask", "title": "Ask if they know how",
+      "person": { "say": "Do you know how to add an extension?", "point": "pop-ask-row", "action": "picks Yes or Show me" },
+      "computer": { "does": "Draws the screen map: the store and the pop-up", "set": "pop=ask", "advance": { "on": "click", "node": "pop-ask-row" } } },
+    { "id": "self", "title": "They add it themselves", "only": "knows=yes",
+      "person": { "say": "Go ahead. I'll notice as soon as it's in.", "action": "adds the extension" },
+      "computer": { "does": "Waits for the Guide to say hello; offers help after 90 s", "set": "pop=self", "advance": { "on": "signal", "signal": "Guide says hello" } },
+      "goto": { "step": "done", "when": "knows=yes" },
+      "notes": ["After 90 s with no signal, the pop-up offers the walk-through."] },
+    { "id": "move", "title": "Teach the drag", "only": "knows=no",
+      "person": { "say": "Drag me by my top bar into the yellow box.", "point": "guide", "action": "drags the pop-up to the box" },
+      "computer": { "does": "Reads the pop-up's position every second; moves on when it reaches the box", "set": "pop=move", "advance": { "on": "reach", "node": "guide", "target": "spot" } },
+      "notes": ["If it never moves: show how to drag at 20 s, offer to skip at 45 s.", "Moving it proves the person can see and use the pop-up."] },
+    { "id": "install", "title": "Add to Chrome and the safety box", "only": "knows=no",
+      "person": { "say": "Click Add to Chrome, then Continue to install.", "point": "store-add", "action": "clicks Add to Chrome, then Continue" },
+      "computer": { "does": "Can't see the store page; waits for the person", "set": "pop=install", "advance": { "on": "click", "node": "caution-continue" } },
+      "notes": ["Extensions can't see the Web Store, so the pop-up shows the steps and the person confirms."] },
+    { "id": "add", "title": "Add extension", "only": "knows=no",
+      "person": { "say": "Now click Add extension at the top.", "point": "add-ext", "action": "clicks Add extension" },
+      "computer": { "does": "Waits for the Guide to say hello (the install signal)", "set": "pop=add", "advance": { "on": "click", "node": "add-ext" } },
+      "notes": ["The real Add extension box is Chrome's own, not a web page; only a native app can see it."] },
+    { "id": "done", "title": "Guide is in",
+      "person": { "say": "SOMA Guide is in. Nice work.", "point": "pop-done-b", "action": "presses Next" },
+      "computer": { "does": "Closes the store window; the Guide now leads", "set": "pop=done, storeOpen=no", "advance": { "on": "click", "node": "pop-done-b" } } }
+  ]
+}

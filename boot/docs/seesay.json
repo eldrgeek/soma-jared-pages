@@ -1,0 +1,1938 @@
+{
+ "app": "Seesay (Howard Shane)",
+ "version": 3,
+ "rev": 1,
+ "vars": {
+  "view": "home",
+  "tour": "off",
+  "cam": "want"
+ },
+ "branches": {},
+ "steps": [],
+ "states": [],
+ "notes": [
+  "Seesay v2 as it is on main (eldrgeek/seesay 3d47cd2, 2026-11-29): home is four big buttons with a row for adults; Saved photos first asks how photos speak; the learner camera shows what it saw small in the corner; fading has five levels by default; Guided tour is Howard's narration.",
+  "Built from Seesay's own parts (ssmode, livecamera, savedphoto, aaccell, aacgrid, sentencestrip, sshero, sscard, boardcard, psfladder) and the SOMA voice parts (voiceline, voiceconsent, voicepicker, narration).",
+  "Play mode talks: a saved photo says “I want the apple”, a tap on the camera stands for pointing it, and Guided tour runs Howard's tour as a narrated walk with captions. His lines show as captions until he approves them in the SOMA Voice Booth.",
+  "Symbols: Mulberry Symbols by Steve Lee, CC BY-SA 4.0. Words with no library symbol show the word, as in Seesay.",
+  "Puppet plays the real Seesay (appUrl: its fullest web build, on the VPS) in a window beside Jared through Yeshie: each click here clicks the same words there."
+ ],
+ "root": {
+  "id": "root",
+  "type": "desktop",
+  "props": {
+   "w": 1440,
+   "h": 900,
+   "menubar": false,
+   "wallpaper": "#d9ded6"
+  },
+  "children": [
+   {
+    "id": "app",
+    "type": "window",
+    "props": {
+     "x": 40,
+     "y": 20,
+     "w": 1360,
+     "h": 860,
+     "title": "Seesay",
+     "url": "seesay (web build)",
+     "bg": "#F4F6F2",
+     "color": "#1B2220",
+     "font": "'Atkinson Hyperlegible', sans-serif"
+    },
+    "children": [
+     {
+      "id": "home",
+      "type": "column",
+      "props": {
+       "gap": 18,
+       "pad": 28,
+       "align": "start"
+      },
+      "children": [
+       {
+        "id": "home-top",
+        "type": "row",
+        "props": {
+         "gap": 10,
+         "align": "between"
+        },
+        "children": [
+         {
+          "id": "home-logo",
+          "type": "text",
+          "props": {
+           "text": "▮▮▮ Seesay",
+           "style": "h1"
+          }
+         },
+         {
+          "id": "home-acts",
+          "type": "row",
+          "props": {
+           "gap": 6,
+           "align": "start"
+          },
+          "children": [
+           {
+            "id": "home-learner",
+            "type": "button",
+            "props": {
+             "label": "👤 Sam",
+             "variant": "seesay-icon"
+            },
+            "on": {
+             "click": "view=learners"
+            }
+           },
+           {
+            "id": "home-settings",
+            "type": "button",
+            "props": {
+             "label": "⚙",
+             "variant": "seesay-icon"
+            },
+            "on": {
+             "click": "view=settings"
+            }
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": "modes-1",
+        "type": "row",
+        "props": {
+         "gap": 16,
+         "align": "start"
+        },
+        "children": [
+         {
+          "id": "mode-want",
+          "type": "ssmode",
+          "props": {
+           "title": "I want that",
+           "help": "Camera: ask for it",
+           "icon": "📷",
+           "color": "#F7A457",
+           "w": 460,
+           "h": 290
+          },
+          "on": {
+           "click": "view=live, cam=want"
+          }
+         },
+         {
+          "id": "mode-thats",
+          "type": "ssmode",
+          "props": {
+           "title": "That’s a",
+           "help": "Camera: name it",
+           "icon": "👁",
+           "color": "#7DB3EC",
+           "w": 460,
+           "h": 290
+          },
+          "on": {
+           "click": "view=live, cam=thats"
+          }
+         }
+        ]
+       },
+       {
+        "id": "modes-2",
+        "type": "row",
+        "props": {
+         "gap": 16,
+         "align": "start"
+        },
+        "children": [
+         {
+          "id": "mode-fade",
+          "type": "ssmode",
+          "props": {
+           "title": "Progressive symbol fading",
+           "help": "Fade the saved photos",
+           "icon": "🌓",
+           "color": "#7BC67E",
+           "w": 460,
+           "h": 290
+          },
+          "on": {
+           "click": "view=psf"
+          }
+         },
+         {
+          "id": "mode-saved",
+          "type": "ssmode",
+          "props": {
+           "title": "Saved photos",
+           "help": "The learner’s request board",
+           "icon": "🖼",
+           "color": "#F6D447",
+           "w": 460,
+           "h": 290
+          },
+          "on": {
+           "click": "view=pick"
+          }
+         }
+        ]
+       },
+       {
+        "id": "adult-label",
+        "type": "text",
+        "props": {
+         "text": "For adults",
+         "style": "small"
+        }
+       },
+       {
+        "id": "adult-row",
+        "type": "row",
+        "props": {
+         "gap": 10,
+         "align": "start"
+        },
+        "children": [
+         {
+          "id": "adult-boards",
+          "type": "button",
+          "props": {
+           "label": "▦ Boards",
+           "variant": "seesay-icon"
+          },
+          "on": {
+           "click": "view=boards"
+          }
+         },
+         {
+          "id": "adult-vh",
+          "type": "button",
+          "props": {
+           "label": "🔈 Meet V’Howard",
+           "variant": "seesay-icon"
+          },
+          "on": {
+           "click": "view=vhoward"
+          }
+         },
+         {
+          "id": "adult-queue",
+          "type": "button",
+          "props": {
+           "label": "☰ Change queue",
+           "variant": "seesay-icon"
+          },
+          "on": {
+           "click": "view=queue"
+          }
+         },
+         {
+          "id": "adult-tour",
+          "type": "button",
+          "props": {
+           "label": "✨ Guided tour",
+           "variant": "seesay-icon"
+          },
+          "on": {
+           "click": "tour=on"
+          }
+         }
+        ]
+       },
+       {
+        "id": "home-credits",
+        "type": "text",
+        "props": {
+         "text": "Symbols: Mulberry Symbols by Steve Lee, CC BY-SA 4.0. Progressive Symbol Fading: Howard C. Shane, PhD.",
+         "style": "small"
+        }
+       }
+      ],
+      "when": "view=home"
+     },
+     {
+      "id": "pick",
+      "type": "column",
+      "props": {
+       "gap": 18,
+       "pad": 28,
+       "align": "start"
+      },
+      "children": [
+       {
+        "id": "pick-1",
+        "type": "row",
+        "props": {
+         "gap": 16,
+         "align": "start"
+        },
+        "children": [
+         {
+          "id": "pick-want",
+          "type": "ssmode",
+          "props": {
+           "title": "I want that",
+           "help": "Camera: ask for it",
+           "icon": "📷",
+           "color": "#F7A457",
+           "w": 460,
+           "h": 290
+          },
+          "on": {
+           "click": "view=saved, cam=want"
+          }
+         },
+         {
+          "id": "pick-thats",
+          "type": "ssmode",
+          "props": {
+           "title": "That’s a",
+           "help": "Camera: name it",
+           "icon": "👁",
+           "color": "#7DB3EC",
+           "w": 460,
+           "h": 290
+          },
+          "on": {
+           "click": "view=saved, cam=thats"
+          }
+         }
+        ]
+       },
+       {
+        "id": "pick-2",
+        "type": "row",
+        "props": {
+         "gap": 16,
+         "align": "start"
+        },
+        "children": [
+         {
+          "id": "pick-fade",
+          "type": "ssmode",
+          "props": {
+           "title": "Progressive symbol fading",
+           "help": "Fade the saved photos",
+           "icon": "🌓",
+           "color": "#7BC67E",
+           "w": 460,
+           "h": 290,
+           "dim": true
+          },
+          "on": {
+           "click": "view=pick"
+          }
+         },
+         {
+          "id": "pick-saved",
+          "type": "ssmode",
+          "props": {
+           "title": "Saved photos",
+           "help": "The learner’s request board",
+           "icon": "🖼",
+           "color": "#F6D447",
+           "w": 460,
+           "h": 290,
+           "dim": true
+          },
+          "on": {
+           "click": "view=pick"
+          }
+         }
+        ]
+       },
+       {
+        "id": "pick-legend",
+        "type": "sscard",
+        "props": {
+         "title": "Saved photos: choose how they speak.",
+         "text": "“I want that” says “I want the cup”. “That’s a” says “That’s a cup”.",
+         "badge": "🖼"
+        }
+       },
+       {
+        "id": "pick-back",
+        "type": "button",
+        "props": {
+         "label": "←",
+         "variant": "seesay-icon",
+         "title": "Back"
+        },
+        "on": {
+         "click": "view=home"
+        }
+       }
+      ],
+      "when": "view=pick"
+     },
+     {
+      "id": "saved",
+      "type": "column",
+      "props": {
+       "gap": 14,
+       "pad": 24,
+       "align": "start"
+      },
+      "children": [
+       {
+        "id": "saved-top",
+        "type": "row",
+        "props": {
+         "gap": 10,
+         "align": "between"
+        },
+        "children": [
+         {
+          "id": "saved-back",
+          "type": "button",
+          "props": {
+           "label": "←",
+           "variant": "seesay-icon",
+           "title": "Back"
+          },
+          "on": {
+           "click": "view=home"
+          }
+         },
+         {
+          "id": "saved-heads",
+          "type": "column",
+          "props": {
+           "gap": 0,
+           "pad": 0,
+           "align": "center"
+          },
+          "children": [
+           {
+            "id": "saved-title",
+            "type": "text",
+            "props": {
+             "text": "Saved photos",
+             "style": "h2"
+            }
+           },
+           {
+            "id": "saved-sub",
+            "type": "text",
+            "props": {
+             "text": "I want that · Sam",
+             "style": "muted"
+            }
+           }
+          ]
+         },
+         {
+          "id": "saved-edit",
+          "type": "button",
+          "props": {
+           "label": "✎ Edit",
+           "variant": "seesay-icon"
+          }
+         }
+        ]
+       },
+       {
+        "id": "saved-help",
+        "type": "text",
+        "props": {
+         "text": "Tap a photo and it asks for that thing.",
+         "style": "muted"
+        }
+       },
+       {
+        "id": "saved-tools",
+        "type": "row",
+        "props": {
+         "gap": 10,
+         "align": "start"
+        },
+        "children": [
+         {
+          "id": "saved-sort",
+          "type": "button",
+          "props": {
+           "label": "Group ▾",
+           "variant": "seesay-icon"
+          }
+         },
+         {
+          "id": "saved-level-label",
+          "type": "text",
+          "props": {
+           "text": "Fading level",
+           "style": "small"
+          }
+         },
+         {
+          "id": "saved-level",
+          "type": "button",
+          "props": {
+           "label": "Photo ▾",
+           "variant": "seesay-icon"
+          }
+         },
+         {
+          "id": "saved-fade",
+          "type": "button",
+          "props": {
+           "label": "◐ Fade these",
+           "variant": "seesay-icon"
+          },
+          "on": {
+           "click": "view=psf"
+          }
+         }
+        ]
+       },
+       {
+        "id": "g-food",
+        "type": "text",
+        "props": {
+         "text": "Food",
+         "style": "h2"
+        }
+       },
+       {
+        "id": "row-food",
+        "type": "row",
+        "props": {
+         "gap": 12,
+         "align": "start"
+        },
+        "children": [
+         {
+          "id": "saved-apple",
+          "type": "savedphoto",
+          "props": {
+           "word": "apple",
+           "photo": "assets/seesay/apple.svg",
+           "mode": "want",
+           "size": 150
+          }
+         },
+         {
+          "id": "saved-banana",
+          "type": "savedphoto",
+          "props": {
+           "word": "banana",
+           "photo": "assets/seesay/banana.svg",
+           "mode": "want",
+           "size": 150
+          }
+         },
+         {
+          "id": "saved-bread",
+          "type": "savedphoto",
+          "props": {
+           "word": "bread",
+           "photo": "assets/seesay/bread.svg",
+           "mode": "want",
+           "size": 150
+          }
+         }
+        ]
+       },
+       {
+        "id": "g-drinks",
+        "type": "text",
+        "props": {
+         "text": "Drinks",
+         "style": "h2"
+        }
+       },
+       {
+        "id": "row-drinks",
+        "type": "row",
+        "props": {
+         "gap": 12,
+         "align": "start"
+        },
+        "children": [
+         {
+          "id": "saved-milk",
+          "type": "savedphoto",
+          "props": {
+           "word": "milk",
+           "photo": "assets/seesay/milk.svg",
+           "mode": "want",
+           "size": 150
+          }
+         },
+         {
+          "id": "saved-water",
+          "type": "savedphoto",
+          "props": {
+           "word": "water",
+           "photo": "assets/seesay/water.svg",
+           "mode": "want",
+           "size": 150
+          }
+         }
+        ]
+       },
+       {
+        "id": "g-toys",
+        "type": "text",
+        "props": {
+         "text": "Toys and play",
+         "style": "h2"
+        }
+       },
+       {
+        "id": "row-toys",
+        "type": "row",
+        "props": {
+         "gap": 12,
+         "align": "start"
+        },
+        "children": [
+         {
+          "id": "saved-ball",
+          "type": "savedphoto",
+          "props": {
+           "word": "ball",
+           "photo": "⚽",
+           "mode": "want",
+           "size": 150
+          }
+         },
+         {
+          "id": "saved-bubbles",
+          "type": "savedphoto",
+          "props": {
+           "word": "bubbles",
+           "photo": "🫧",
+           "mode": "want",
+           "size": 150
+          }
+         }
+        ]
+       },
+       {
+        "id": "saved-acts",
+        "type": "row",
+        "props": {
+         "gap": 10,
+         "align": "start"
+        },
+        "children": [
+         {
+          "id": "saved-cam",
+          "type": "button",
+          "props": {
+           "label": "📷 I want that",
+           "variant": "seesay"
+          },
+          "on": {
+           "click": "view=live, cam=want"
+          }
+         },
+         {
+          "id": "saved-add",
+          "type": "button",
+          "props": {
+           "label": "＋ Add a photo",
+           "variant": "seesay-icon"
+          }
+         }
+        ]
+       }
+      ],
+      "when": "view=saved"
+     },
+     {
+      "id": "live",
+      "type": "column",
+      "props": {
+       "gap": 10,
+       "pad": 16,
+       "align": "start"
+      },
+      "children": [
+       {
+        "id": "live-top",
+        "type": "row",
+        "props": {
+         "gap": 10,
+         "align": "start"
+        },
+        "children": [
+         {
+          "id": "live-back",
+          "type": "button",
+          "props": {
+           "label": "←",
+           "variant": "seesay-icon",
+           "title": "Back"
+          },
+          "on": {
+           "click": "view=home"
+          }
+         },
+         {
+          "id": "live-mode",
+          "type": "text",
+          "props": {
+           "text": "I want that · hold still",
+           "style": "muted"
+          },
+          "when": "cam=want"
+         },
+         {
+          "id": "live-mode-thats",
+          "type": "text",
+          "props": {
+           "text": "That’s a · hold still",
+           "style": "muted"
+          },
+          "when": "cam=thats"
+         }
+        ]
+       },
+       {
+        "id": "camera-want",
+        "type": "livecamera",
+        "props": {
+         "mode": "want",
+         "word": "apple",
+         "symbol": "assets/seesay/apple.svg",
+         "shown": false,
+         "hold": true,
+         "h": 680
+        },
+        "when": "cam=want"
+       },
+       {
+        "id": "camera-thats",
+        "type": "livecamera",
+        "props": {
+         "mode": "thats",
+         "word": "cup",
+         "symbol": "🥤",
+         "shown": false,
+         "hold": true,
+         "h": 680
+        },
+        "when": "cam=thats"
+       }
+      ],
+      "when": "view=live"
+     },
+     {
+      "id": "psf",
+      "type": "column",
+      "when": "view=psf",
+      "props": {
+       "gap": 16,
+       "pad": 24
+      },
+      "children": [
+       {
+        "id": "psf-top",
+        "type": "row",
+        "props": {
+         "gap": 10
+        },
+        "children": [
+         {
+          "id": "psf-back",
+          "type": "button",
+          "props": {
+           "label": "← Back",
+           "variant": "seesay-icon"
+          },
+          "on": {
+           "click": "view=saved"
+          }
+         },
+         {
+          "id": "psf-title",
+          "type": "text",
+          "props": {
+           "text": "Fading · apple · Sam",
+           "style": "h2"
+          }
+         }
+        ]
+       },
+       {
+        "id": "psf-help",
+        "type": "text",
+        "props": {
+         "text": "Howard Shane’s five stages (a sixth, the line drawing, is in Settings). Size, position and orientation stay the same; each learner keeps their own stage per word.",
+         "style": "muted"
+        }
+       },
+       {
+        "id": "psf-ladder",
+        "type": "psfladder",
+        "props": {
+         "word": "apple",
+         "symbol": "assets/seesay/apple.svg",
+         "photo": "🍎",
+         "stage": "flat",
+         "levels": 5
+        }
+       },
+       {
+        "id": "psf-acts",
+        "type": "row",
+        "props": {
+         "gap": 8
+        },
+        "children": [
+         {
+          "id": "psf-down",
+          "type": "button",
+          "props": {
+           "label": "◀ Easier",
+           "variant": "seesay-icon"
+          }
+         },
+         {
+          "id": "psf-up",
+          "type": "button",
+          "props": {
+           "label": "Harder ▶",
+           "variant": "seesay"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "boards",
+      "type": "column",
+      "props": {
+       "gap": 16,
+       "pad": 24,
+       "align": "start"
+      },
+      "children": [
+       {
+        "id": "boards-top",
+        "type": "row",
+        "props": {
+         "gap": 10,
+         "align": "between"
+        },
+        "children": [
+         {
+          "id": "boards-back",
+          "type": "button",
+          "props": {
+           "label": "←",
+           "variant": "seesay-icon",
+           "title": "Back"
+          },
+          "on": {
+           "click": "view=home"
+          }
+         },
+         {
+          "id": "boards-heads",
+          "type": "column",
+          "props": {
+           "gap": 0,
+           "pad": 0,
+           "align": "center"
+          },
+          "children": [
+           {
+            "id": "boards-title",
+            "type": "text",
+            "props": {
+             "text": "Boards",
+             "style": "h2"
+            }
+           }
+          ]
+         },
+         {
+          "id": "boards-gap",
+          "type": "text",
+          "props": {
+           "text": "",
+           "style": "small"
+          }
+         }
+        ]
+       },
+       {
+        "id": "hero",
+        "type": "sshero",
+        "props": {
+         "title": "See it. Say it.",
+         "text": "Make a board. Take a photo of something the learner cares about, and Seesay builds the words to talk about it."
+        },
+        "children": [
+         {
+          "id": "hero-take",
+          "type": "button",
+          "props": {
+           "label": "📷 Take photo",
+           "variant": "seesay-white"
+          }
+         },
+         {
+          "id": "hero-choose",
+          "type": "button",
+          "props": {
+           "label": "🖼 Choose photo",
+           "variant": "seesay-outline"
+          }
+         },
+         {
+          "id": "hero-words",
+          "type": "button",
+          "props": {
+           "label": "☰ From a word list",
+           "variant": "seesay-outline"
+          }
+         }
+        ]
+       },
+       {
+        "id": "boards-head",
+        "type": "row",
+        "props": {
+         "gap": 10,
+         "align": "between"
+        },
+        "children": [
+         {
+          "id": "boards-list",
+          "type": "text",
+          "props": {
+           "text": "Your boards",
+           "style": "h2"
+          }
+         },
+         {
+          "id": "boards-import",
+          "type": "button",
+          "props": {
+           "label": "Import a board",
+           "variant": "seesay-icon"
+          }
+         }
+        ]
+       },
+       {
+        "id": "boards-row",
+        "type": "row",
+        "props": {
+         "gap": 14,
+         "align": "start"
+        },
+        "children": [
+         {
+          "id": "board-snack",
+          "type": "boardcard",
+          "props": {
+           "title": "Snack time",
+           "words": 24,
+           "colors": [
+            "#F6D447",
+            "#7BC67E",
+            "#7BC67E",
+            "#7BC67E",
+            "#F29AC6",
+            "#F7A457",
+            "#F7A457",
+            "#F7A457",
+            "#7DB3EC",
+            "#FFFFFF",
+            "#B9A3E3",
+            "#F29AC6"
+           ]
+          },
+          "on": {
+           "click": "view=board"
+          }
+         },
+         {
+          "id": "board-park",
+          "type": "boardcard",
+          "props": {
+           "title": "At the park",
+           "words": 18
+          }
+         },
+         {
+          "id": "board-hablemos",
+          "type": "boardcard",
+          "props": {
+           "title": "Hablemos",
+           "words": 20,
+           "lang": "es"
+          }
+         }
+        ]
+       }
+      ],
+      "when": "view=boards"
+     },
+     {
+      "id": "board",
+      "type": "column",
+      "when": "view=board",
+      "props": {
+       "gap": 12,
+       "pad": 16
+      },
+      "children": [
+       {
+        "id": "board-top",
+        "type": "row",
+        "props": {
+         "gap": 8,
+         "align": "between"
+        },
+        "children": [
+         {
+          "id": "board-left",
+          "type": "row",
+          "props": {
+           "gap": 10
+          },
+          "children": [
+           {
+            "id": "board-back",
+            "type": "button",
+            "props": {
+             "label": "← Back",
+             "variant": "seesay-icon"
+            },
+            "on": {
+             "click": "view=boards"
+            }
+           },
+           {
+            "id": "board-title",
+            "type": "text",
+            "props": {
+             "text": "Snack time · Sam",
+             "style": "h2"
+            }
+           }
+          ]
+         },
+         {
+          "id": "board-acts",
+          "type": "row",
+          "props": {
+           "gap": 6
+          },
+          "children": [
+           {
+            "id": "board-print",
+            "type": "button",
+            "props": {
+             "label": "🖨 Print",
+             "variant": "seesay-icon"
+            }
+           },
+           {
+            "id": "board-fade",
+            "type": "button",
+            "props": {
+             "label": "◐ Fading",
+             "variant": "seesay-icon"
+            },
+            "on": {
+             "click": "view=psf"
+            }
+           },
+           {
+            "id": "board-share",
+            "type": "button",
+            "props": {
+             "label": "⇪ Share",
+             "variant": "seesay-icon"
+            }
+           },
+           {
+            "id": "board-edit",
+            "type": "button",
+            "props": {
+             "label": "✎ Edit",
+             "variant": "seesay-icon"
+            }
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": "strip",
+        "type": "sentencestrip",
+        "props": {
+         "hint": "Tap the buttons to build a sentence."
+        }
+       },
+       {
+        "id": "grid",
+        "type": "aacgrid",
+        "props": {
+         "columns": 6,
+         "gap": 8
+        },
+        "children": [
+         {
+          "id": "cell-i",
+          "type": "aaccell",
+          "props": {
+           "word": "I",
+           "category": "people",
+           "size": 96,
+           "symbol": "assets/seesay/i.svg"
+          }
+         },
+         {
+          "id": "cell-want",
+          "type": "aaccell",
+          "props": {
+           "word": "want",
+           "category": "verbs",
+           "size": 96,
+           "symbol": "assets/seesay/want.svg"
+          }
+         },
+         {
+          "id": "cell-eat",
+          "type": "aaccell",
+          "props": {
+           "word": "eat",
+           "category": "verbs",
+           "size": 96,
+           "symbol": "assets/seesay/eat.svg"
+          }
+         },
+         {
+          "id": "cell-drink",
+          "type": "aaccell",
+          "props": {
+           "word": "drink",
+           "category": "verbs",
+           "size": 96,
+           "symbol": "assets/seesay/drink.svg"
+          }
+         },
+         {
+          "id": "cell-more",
+          "type": "aaccell",
+          "props": {
+           "word": "more",
+           "category": "describing",
+           "size": 96,
+           "symbol": "assets/seesay/more.svg"
+          }
+         },
+         {
+          "id": "cell-help",
+          "type": "aaccell",
+          "props": {
+           "word": "help",
+           "category": "verbs",
+           "size": 96,
+           "symbol": "assets/seesay/help.svg"
+          }
+         },
+         {
+          "id": "cell-apple",
+          "type": "aaccell",
+          "props": {
+           "word": "apple",
+           "category": "nouns",
+           "size": 96,
+           "symbol": "assets/seesay/apple.svg"
+          }
+         },
+         {
+          "id": "cell-banana",
+          "type": "aaccell",
+          "props": {
+           "word": "banana",
+           "category": "nouns",
+           "size": 96,
+           "symbol": "assets/seesay/banana.svg"
+          }
+         },
+         {
+          "id": "cell-bread",
+          "type": "aaccell",
+          "props": {
+           "word": "bread",
+           "category": "nouns",
+           "size": 96,
+           "symbol": "assets/seesay/bread.svg"
+          }
+         },
+         {
+          "id": "cell-milk",
+          "type": "aaccell",
+          "props": {
+           "word": "milk",
+           "category": "nouns",
+           "size": 96,
+           "symbol": "assets/seesay/milk.svg"
+          }
+         },
+         {
+          "id": "cell-water",
+          "type": "aaccell",
+          "props": {
+           "word": "water",
+           "category": "nouns",
+           "size": 96,
+           "symbol": "assets/seesay/water.svg"
+          }
+         },
+         {
+          "id": "cell-spoon",
+          "type": "aaccell",
+          "props": {
+           "word": "spoon",
+           "category": "nouns",
+           "size": 96,
+           "symbol": "assets/seesay/spoon.svg"
+          }
+         },
+         {
+          "id": "cell-hot",
+          "type": "aaccell",
+          "props": {
+           "word": "hot",
+           "category": "describing",
+           "size": 96,
+           "symbol": "assets/seesay/hot.svg"
+          }
+         },
+         {
+          "id": "cell-hungry",
+          "type": "aaccell",
+          "props": {
+           "word": "hungry",
+           "category": "describing",
+           "size": 96,
+           "symbol": "assets/seesay/hungry.svg"
+          }
+         },
+         {
+          "id": "cell-thirsty",
+          "type": "aaccell",
+          "props": {
+           "word": "thirsty",
+           "category": "describing",
+           "size": 96,
+           "symbol": "assets/seesay/thirsty.svg"
+          }
+         },
+         {
+          "id": "cell-open",
+          "type": "aaccell",
+          "props": {
+           "word": "open",
+           "category": "verbs",
+           "size": 96,
+           "symbol": "assets/seesay/open.svg"
+          }
+         },
+         {
+          "id": "cell-plate",
+          "type": "aaccell",
+          "props": {
+           "word": "plate",
+           "category": "nouns",
+           "size": 96,
+           "symbol": "assets/seesay/plate.svg"
+          }
+         },
+         {
+          "id": "cell-empty",
+          "type": "aaccell",
+          "props": {
+           "word": "cup",
+           "category": "nouns",
+           "size": 96,
+           "hidden": true
+          }
+         },
+         {
+          "id": "cell-yes",
+          "type": "aaccell",
+          "props": {
+           "word": "yes",
+           "category": "social",
+           "size": 96
+          }
+         },
+         {
+          "id": "cell-no",
+          "type": "aaccell",
+          "props": {
+           "word": "no",
+           "category": "social",
+           "size": 96
+          }
+         },
+         {
+          "id": "cell-please",
+          "type": "aaccell",
+          "props": {
+           "word": "please",
+           "category": "social",
+           "size": 96
+          }
+         },
+         {
+          "id": "cell-that",
+          "type": "aaccell",
+          "props": {
+           "word": "that",
+           "category": "misc",
+           "size": 96
+          }
+         },
+         {
+          "id": "cell-all-done",
+          "type": "aaccell",
+          "props": {
+           "word": "all done",
+           "category": "phrases",
+           "size": 96,
+           "symbol": "assets/seesay/all-done.svg"
+          }
+         },
+         {
+          "id": "cell-my-turn",
+          "type": "aaccell",
+          "props": {
+           "word": "my turn",
+           "category": "phrases",
+           "size": 96,
+           "symbol": "assets/seesay/my-turn.svg"
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "vhoward",
+      "type": "column",
+      "props": {
+       "gap": 14,
+       "pad": 24,
+       "align": "start"
+      },
+      "children": [
+       {
+        "id": "vh-top",
+        "type": "row",
+        "props": {
+         "gap": 10,
+         "align": "between"
+        },
+        "children": [
+         {
+          "id": "vh-back",
+          "type": "button",
+          "props": {
+           "label": "←",
+           "variant": "seesay-icon",
+           "title": "Back"
+          },
+          "on": {
+           "click": "view=home"
+          }
+         },
+         {
+          "id": "vh-heads",
+          "type": "column",
+          "props": {
+           "gap": 0,
+           "pad": 0,
+           "align": "center"
+          },
+          "children": [
+           {
+            "id": "vh-title",
+            "type": "text",
+            "props": {
+             "text": "Meet V’Howard",
+             "style": "h2"
+            }
+           }
+          ]
+         },
+         {
+          "id": "vh-gap",
+          "type": "text",
+          "props": {
+           "text": "",
+           "style": "small"
+          }
+         }
+        ]
+       },
+       {
+        "id": "vh-card",
+        "type": "sscard",
+        "props": {
+         "title": "V’Howard",
+         "text": "A digital guide to Seesay, built from the work of Howard C. Shane, PhD.",
+         "badge": "V’H"
+        }
+       },
+       {
+        "id": "vh-ai",
+        "type": "sscard",
+        "props": {
+         "title": "V’Howard is an AI, not Howard.",
+         "text": "When you hear Howard’s voice here, it is saying a line Howard listened to and approved, one by one, in the SOMA Voice Booth. He can switch it off at any time, and it stops here at once. Written answers come from the AI and Howard has not reviewed them."
+        }
+       },
+       {
+        "id": "vh-consent",
+        "type": "voiceconsent",
+        "props": {
+         "speaker": "Howard",
+         "state": "unknown",
+         "approved": 0,
+         "total": 8
+        }
+       },
+       {
+        "id": "vh-tour-title",
+        "type": "text",
+        "props": {
+         "text": "A short tour",
+         "style": "h2"
+        }
+       },
+       {
+        "id": "vh-line-hello",
+        "type": "voiceline",
+        "props": {
+         "title": "Hello",
+         "text": "Hi, I'm Vhoward, a digital guide built from Howard Shane's work. I'm an AI, not Howard, but Howard approved every word you hear me say in his voice.",
+         "speaker": "Howard",
+         "voice": "approved",
+         "approved": true,
+         "consent": "unknown"
+        }
+       },
+       {
+        "id": "vh-line-what",
+        "type": "voiceline",
+        "props": {
+         "title": "What Seesay does",
+         "text": "Seesay turns a photo into a talking board. Take a picture of something in your day, and Seesay finds the words to talk about it: the people, the things, what is happening, and a few short phrases.",
+         "speaker": "Howard",
+         "voice": "approved",
+         "approved": true,
+         "consent": "unknown"
+        }
+       },
+       {
+        "id": "vh-line-photo",
+        "type": "voiceline",
+        "props": {
+         "title": "Why a photo",
+         "text": "A photo of the learner's own world is the easiest place to start. The real cup, the real dog, the real kitchen. Tap the thing in the photo and it says its word.",
+         "speaker": "Howard",
+         "voice": "approved",
+         "approved": true,
+         "consent": "unknown"
+        }
+       },
+       {
+        "id": "vh-ask",
+        "type": "sscard",
+        "props": {
+         "title": "Ask V’Howard",
+         "text": "Type a question about Seesay or symbol fading. The answer is written, never spoken in Howard’s voice."
+        },
+        "children": [
+         {
+          "id": "vh-ask-btn",
+          "type": "button",
+          "props": {
+           "label": "Ask",
+           "variant": "seesay"
+          }
+         }
+        ]
+       }
+      ],
+      "when": "view=vhoward"
+     },
+     {
+      "id": "settings",
+      "type": "column",
+      "props": {
+       "gap": 12,
+       "pad": 24,
+       "align": "start"
+      },
+      "children": [
+       {
+        "id": "settings-top",
+        "type": "row",
+        "props": {
+         "gap": 10,
+         "align": "between"
+        },
+        "children": [
+         {
+          "id": "settings-back",
+          "type": "button",
+          "props": {
+           "label": "←",
+           "variant": "seesay-icon",
+           "title": "Back"
+          },
+          "on": {
+           "click": "view=home"
+          }
+         },
+         {
+          "id": "settings-heads",
+          "type": "column",
+          "props": {
+           "gap": 0,
+           "pad": 0,
+           "align": "center"
+          },
+          "children": [
+           {
+            "id": "settings-title",
+            "type": "text",
+            "props": {
+             "text": "Settings",
+             "style": "h2"
+            }
+           }
+          ]
+         },
+         {
+          "id": "settings-gap",
+          "type": "text",
+          "props": {
+           "text": "",
+           "style": "small"
+          }
+         }
+        ]
+       },
+       {
+        "id": "set-voice-title",
+        "type": "text",
+        "props": {
+         "text": "Voice",
+         "style": "h2"
+        }
+       },
+       {
+        "id": "set-voice",
+        "type": "voicepicker",
+        "props": {
+         "voice": "natural",
+         "rate": 1,
+         "sample": "I want the apple.",
+         "lang": "en"
+        }
+       },
+       {
+        "id": "set-fade-title",
+        "type": "text",
+        "props": {
+         "text": "Fading levels",
+         "style": "h2"
+        }
+       },
+       {
+        "id": "set-fade",
+        "type": "row",
+        "props": {
+         "gap": 8,
+         "align": "start"
+        },
+        "children": [
+         {
+          "id": "set-fade-5",
+          "type": "button",
+          "props": {
+           "label": "Five levels",
+           "variant": "seesay"
+          }
+         },
+         {
+          "id": "set-fade-6",
+          "type": "button",
+          "props": {
+           "label": "Six (adds line drawing)",
+           "variant": "seesay-icon"
+          }
+         }
+        ]
+       },
+       {
+        "id": "set-fade-help",
+        "type": "text",
+        "props": {
+         "text": "Five levels end at the simple symbol. Six adds the line drawing.",
+         "style": "muted"
+        }
+       },
+       {
+        "id": "set-cam-title",
+        "type": "text",
+        "props": {
+         "text": "Learner camera",
+         "style": "h2"
+        }
+       },
+       {
+        "id": "set-cam",
+        "type": "row",
+        "props": {
+         "gap": 8,
+         "align": "start"
+        },
+        "children": [
+         {
+          "id": "set-cam-hold",
+          "type": "button",
+          "props": {
+           "label": "Hold still · 500 ms",
+           "variant": "seesay"
+          }
+         },
+         {
+          "id": "set-cam-touch",
+          "type": "button",
+          "props": {
+           "label": "Touch to choose",
+           "variant": "seesay-icon"
+          }
+         }
+        ]
+       }
+      ],
+      "when": "view=settings"
+     },
+     {
+      "id": "queue",
+      "type": "column",
+      "props": {
+       "gap": 12,
+       "pad": 24,
+       "align": "start"
+      },
+      "children": [
+       {
+        "id": "queue-top",
+        "type": "row",
+        "props": {
+         "gap": 10,
+         "align": "between"
+        },
+        "children": [
+         {
+          "id": "queue-back",
+          "type": "button",
+          "props": {
+           "label": "←",
+           "variant": "seesay-icon",
+           "title": "Back"
+          },
+          "on": {
+           "click": "view=home"
+          }
+         },
+         {
+          "id": "queue-heads",
+          "type": "column",
+          "props": {
+           "gap": 0,
+           "pad": 0,
+           "align": "center"
+          },
+          "children": [
+           {
+            "id": "queue-title",
+            "type": "text",
+            "props": {
+             "text": "Change queue",
+             "style": "h2"
+            }
+           },
+           {
+            "id": "queue-sub",
+            "type": "text",
+            "props": {
+             "text": "Ideas from the team, built and shipped by the builder",
+             "style": "muted"
+            }
+           }
+          ]
+         },
+         {
+          "id": "queue-gap",
+          "type": "text",
+          "props": {
+           "text": "",
+           "style": "small"
+          }
+         }
+        ]
+       },
+       {
+        "id": "q-1",
+        "type": "sscard",
+        "props": {
+         "title": "Home: four buttons only",
+         "text": "Howard · shipped",
+         "badge": "✓"
+        }
+       },
+       {
+        "id": "q-2",
+        "type": "sscard",
+        "props": {
+         "title": "Saved photos: group by food, drinks, toys",
+         "text": "Howard · shipped",
+         "badge": "✓"
+        }
+       },
+       {
+        "id": "q-3",
+        "type": "sscard",
+        "props": {
+         "title": "Guided tour narrated by Howard",
+         "text": "Mike · live, waiting on Howard’s voice approval",
+         "badge": "…"
+        },
+        "children": [
+         {
+          "id": "q-3-edit",
+          "type": "button",
+          "props": {
+           "label": "Edit",
+           "variant": "seesay-icon"
+          }
+         },
+         {
+          "id": "q-3-del",
+          "type": "button",
+          "props": {
+           "label": "Delete",
+           "variant": "seesay-icon"
+          }
+         }
+        ]
+       },
+       {
+        "id": "q-new",
+        "type": "button",
+        "props": {
+         "label": "＋ Suggest a change",
+         "variant": "seesay"
+        }
+       }
+      ],
+      "when": "view=queue"
+     },
+     {
+      "id": "learners",
+      "type": "column",
+      "props": {
+       "gap": 12,
+       "pad": 24,
+       "align": "start"
+      },
+      "children": [
+       {
+        "id": "learners-top",
+        "type": "row",
+        "props": {
+         "gap": 10,
+         "align": "between"
+        },
+        "children": [
+         {
+          "id": "learners-back",
+          "type": "button",
+          "props": {
+           "label": "←",
+           "variant": "seesay-icon",
+           "title": "Back"
+          },
+          "on": {
+           "click": "view=home"
+          }
+         },
+         {
+          "id": "learners-heads",
+          "type": "column",
+          "props": {
+           "gap": 0,
+           "pad": 0,
+           "align": "center"
+          },
+          "children": [
+           {
+            "id": "learners-title",
+            "type": "text",
+            "props": {
+             "text": "Learners",
+             "style": "h2"
+            }
+           }
+          ]
+         },
+         {
+          "id": "learners-gap",
+          "type": "text",
+          "props": {
+           "text": "",
+           "style": "small"
+          }
+         }
+        ]
+       },
+       {
+        "id": "l-sam",
+        "type": "sscard",
+        "props": {
+         "title": "Sam",
+         "text": "Active learner · English",
+         "badge": "S"
+        }
+       },
+       {
+        "id": "l-ana",
+        "type": "sscard",
+        "props": {
+         "title": "Ana",
+         "text": "Spanish",
+         "badge": "A"
+        }
+       },
+       {
+        "id": "l-add",
+        "type": "button",
+        "props": {
+         "label": "＋ Add a learner",
+         "variant": "seesay"
+        }
+       }
+      ],
+      "when": "view=learners"
+     },
+     {
+      "id": "tour",
+      "type": "narration",
+      "when": "tour=on",
+      "props": {
+       "speaker": "Howard",
+       "consent": "unknown",
+       "steps": [
+        {
+         "say": "Hello, I'm Howard Shane. I'll show you how to ask for something with Seesay, one step at a time. Then you can try it yourself.",
+         "spot": "",
+         "voice": "approved",
+         "approved": false
+        },
+        {
+         "say": "This is the home screen. It has four big buttons.",
+         "spot": "modes-1",
+         "voice": "approved",
+         "approved": false
+        },
+        {
+         "say": "This one is I want. A learner uses it to ask for something.",
+         "spot": "mode-want",
+         "voice": "approved",
+         "approved": false
+        },
+        {
+         "say": "This one is That's a. It names something you see, so you can talk about it together.",
+         "spot": "mode-thats",
+         "voice": "approved",
+         "approved": false
+        },
+        {
+         "say": "This one is Progressive symbol fading. It fades each photo, step by step, into a symbol.",
+         "spot": "mode-fade",
+         "voice": "approved",
+         "approved": false
+        },
+        {
+         "say": "And this one is Saved photos. It keeps the things the learner asks for in one place.",
+         "spot": "mode-saved",
+         "voice": "approved",
+         "approved": false
+        },
+        {
+         "say": "Watch. I'm going to press I want.",
+         "spot": "mode-want",
+         "voice": "approved",
+         "approved": false
+        },
+        {
+         "say": "The camera opens. It fills the whole screen, with nothing else on it to distract the learner.",
+         "spot": "camera-want",
+         "set": "view=live, cam=want",
+         "voice": "approved",
+         "approved": false
+        },
+        {
+         "say": "Point the camera at the thing you want. Here, it's the apple.",
+         "spot": "camera-want",
+         "voice": "approved",
+         "approved": false
+        },
+        {
+         "say": "Now hold the camera still. See the circle grow? When it fills, Seesay takes the picture.",
+         "spot": "camera-want",
+         "voice": "approved",
+         "approved": false
+        },
+        {
+         "say": "The picture shows up small, here in the corner. The camera keeps running, so the learner can ask for something else.",
+         "spot": "camera-want",
+         "voice": "approved",
+         "approved": false
+        },
+        {
+         "say": "To leave the camera, press the back arrow, up here in the corner.",
+         "spot": "live-back",
+         "voice": "approved",
+         "approved": false
+        },
+        {
+         "say": "Seesay also keeps the picture in Saved photos, so you can fade it into a symbol later.",
+         "spot": "row-food",
+         "set": "view=saved",
+         "voice": "approved",
+         "approved": false
+        }
+       ],
+       "exit": "tour=off, view=home"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "appUrl": "https://vps.mike-wolf.com/seesay/"
+}
